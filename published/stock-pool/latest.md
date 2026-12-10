@@ -1,17 +1,14 @@
-# 股票池重要新闻日报 — 2026-11-22
+# 股票池重要新闻日报 — 2026-12-09
 
-> 生成模式：`hy4flash-free` · 新闻窗口：前一天（2026-11-22，自然日）· 生成时间：2026-11-23 · AI去重：开
+> 生成模式：`hy4flash-free` · 新闻窗口：前一天（2026-12-09，自然日）· 生成时间：2026-12-10 · AI去重：开
 > 新闻链接可能受订阅或付费墙限制。
 
 ## 1. 中国海洋石油 (0883.HK)
-- [中国海油拟以8亿美元开发卡塔尔油田](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnN0RVTjk4R19nYk1mbEF5SFVXRVFwOVV5cUNmbmhJZzVBRFpwOTRqMUx3UTd3UkJvc3pFNlVhWExrOWJsME1iZzRrTi0?oc=5) — سانا · 2026-11-22
-  中国海油与卡塔尔达成约8亿美元的油气田开发协议，属重大海外扩张交易，将补充上游储量并支撑长期产量增长。
-- [中海油渤海海域获新油田发现，恰逢油气价格走弱](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUHk0bGdXYm1TcEUzMXk3VWM4MzhsYXpTMjNhNEF4azVrRFJjanZtR0R0UVpvaXZndkJDdnBzU3RNM1QxZm5LZ2szNUhKQ1NobXM0dTBudzlDQk5vMjFGZFRVajA0b1Z0QjFVMGJlV015MjN3Zi1aZG0xSWtpUzZjcEhqNGRRU0xNTVFQVVo5dTdEV0wzUGJXTVNENk5zY1JhVmgwb01SN0JicVhGUkJiaUxOYTRFZFBhUEpR?oc=5) — TipRanks · 2026-11-22
-  公司在渤海取得新的油气勘探发现，有望增厚储量，但在原油与天然气价格疲软背景下，短期业绩弹性或受限。
+暂无重要新闻
 
 ## 2. 中国移动 (0941.HK)
-- [美方拟禁止中国电信运营商直接获取美国互联网电话号码资源，商务部回应](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DdFlhYUJUdXBtMFBxcnVMT2tSZHZtOGt3QUN0ZWM0VjVBemVXOUZmZFJ2MHVGN0Nuempha3dfVU42eGw5UUYtcHNFaUhORUk4aHcyN3RxYTlDTTFnYW5rNEFoRTBOQQ?oc=5) — 东方财富网 · 2026-11-22
-  美国FCC拟限制中国移动等运营商获取美国号码资源，商务部表示坚决反对并敦促撤销。该监管举措直接涉及公司海外通信资源，构成地缘政策风险；多家媒体围绕同一事件报道，此处保留最具代表性的一条。
+- [中国移动某省份16.13亿施工集采：8家企业中有7家的报价居然一模一样！连小数点之后的数字都相同](https://news.google.com/rss/articles/CBMidkFVX3lxTE5rbVA1MU5QN2UxR1FhRzJON0ZnUTdqN3I2UElhdG9Xdm13V2JNd3Q2S2U4MXpKOGFrYkJsWmhocVB2TXNFUzg3WTQtU3hUdy1qLXRHVkYtRXo5MW1WQnc0YXVzYU1CM2d5dkM3amtvMXBiNkRGc1E?oc=5) — 新浪财经 · 2026-12-09
+  涉及16.13亿元大额集采中出现7家投标人报价完全一致，疑似围标串标，暴露公司采购与治理合规风险，属重大公司事件。
 
 ## 3. 万洲国际 (0288.HK)
 暂无重要新闻
@@ -20,35 +17,40 @@
 暂无重要新闻
 
 ## 5. 中联重科 (000157.SZ / 1157.HK)
-暂无重要新闻
+- [中联重科温哥华网点盛大开业，深化北美市场布局](https://news.google.com/rss/articles/CBMieEFVX3lxTE1Hd3BsbGxiRVJfYWlhYy1mNmowWDNNSjMtaDhFTUd0RTBMWjNfNUlqQ0tFMXJSTjAwMnI1WXJmZ1NsaVozZlQ5cnRPODNsa2ttYm1QTnVueUl2SmJmN3l2eWp4cVY5TUVmZDhod3RBNURid1d1aXFwUA?oc=5) — 新浪财经 · 2026-12-09
+  公司新设温哥华网点，推进北美市场布局，属海外业务拓展的实质性进展，可能影响未来海外业绩。
 
 ## 6. 腾讯 (0700.HK)
-- [腾讯不"佛"了：每天砸7亿，全力搞AI](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YWTMtSXM1RlVXN0ZtRWg0VVNBRmp6MlhvS0JBbTlXRUkyMXpSaF9iVDBIWF9fTVlKOGszdzJTbXNNMlJhWjlkbHY3ZHh3UWRGNTNXaVdDeVFjaTFz?oc=5) — Moomoo · 2026-11-22
-  腾讯大幅加码AI资本开支（约每日7亿元），显示AI战略投入显著提速，将影响成本结构与长期增长预期。
-- [美国半导体出口管制下，腾讯等"支援中军企业"获批87万块芯片](https://news.google.com/rss/articles/CBMikgFBVV95cUxOWkVEQ0lJeGJROWp1eUJwaU1WcVRhTUt3QmhyZmNQbVFwamRIcnduR0pNcHdYQUFDZmIyMFpZY2dJMzNDdWl3a0xqMlZMUktZNi1ONXUxdkhoeGdDZXJLbHo5YWU5cWIyN3dMMDhGM0ZvRk1UQlZqeHB3OVUxMXBfSHotbmRtN3F3SDBiLWlGeGUwdw?oc=5) — 朝鮮日報中文版 · 2026-11-22
-  在美方出口管制背景下腾讯获批采购大量芯片，缓解AI算力约束，对其AI业务推进具有直接重大影响。
-- [腾讯WorkBuddy开放平台上线，Agent向更多工作场景延伸](https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyTEpIWk0wMks4WmFWLXk5a2pocmJRdTN0dEVGOWs2SDh0ME5LcHlTQklJbVdzdjQxTk9zRGExY0kwbEpfdWIwZkN0UlRNZw?oc=5) — 36氪 · 2026-11-22
-  腾讯推出AI Agent开放平台，扩展其AI应用生态，属业务战略层面的重要产品布局。
+- [育碧宣布获得腾讯约4.5亿欧元投资。](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrQ2hMV2Y5dXZRMHlyYWVLLW5TUlB6VFV6ME1hSV82UHRDdkg5WHA3emR2UEZJa3BWY2ZHUzJfQ1lxOW5JVDJEekluaw?oc=5) — 新浪网 · 2026-12-09
+  腾讯对育碧进行约4.5亿欧元大额战略投资，属重大对外投资事件，影响公司投资组合与海外游戏战略布局。
+- [腾讯、阿里同时下注，小鹏机器人凭什么值 430 亿元](https://news.google.com/rss/articles/CBMiTkFVX3lxTE53ZndrYXBWZWFsV3M2NFhCcmJOSEswUTdIQV9wQndJN3Bpay1PRExMLTZwNUxVVGtPN3Vxby1zamJiX0dvb202YkRGdFdCdw?oc=5) — 36Kr · 2026-12-09
+  腾讯参与小鹏机器人430亿元估值融资，反映其在AI/机器人赛道的持续投资布局。
+- [AI浪潮重塑管理逻辑 一图速览腾讯、字节、阿里组织大变革](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hZUtQQnVjR1Fyc2VWWWNCNm5fQVI0bUNCSks3MEhhZndDU1IxN243T0x2V0VUbzZHbVZFbml3Znp0WGRqOHQ3UU9xY2lweW5JQTBVaGNJRGVnNVlRSU9pQw?oc=5) — 东方财富网 · 2026-12-09
+  腾讯在AI浪潮下进行重大组织架构调整，涉及公司治理与管理逻辑变化，属重大公司事件。
 
 ## 7. 阿里巴巴 (9988.HK)
-- [阿里巴巴三季度财报发布，数据中心建设目标或下调](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQmNyVjVldTl1elNLXy0ydWhHaWNBTDZDTGJvNnNtRHNWLVY2OTJrZ3FLV2M2M0RvVGY3UXotVGpZdXNsY3JtY0tlUHZpNzVyLVctTFNSSjItSzJsc3drTGN5TFpQYTRleDhoUF92a1k2SHJUaTdlbVQ2UV91TFEtb2NVT3lSVHJiRm1n?oc=5) — Sohu · 2026-11-22
-  阿里发布季度财报并传出数据中心建设目标下调，反映AI资本开支节奏调整，直接影响业绩与投入预期。
-- [花旗下调阿里巴巴目标价至160美元](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUXdCOFhDV0twaXhFRjBhY0Y0RUhvendmTGRVRDZWSXFSQ2FNYlNnN3gxOVVYOEpLTVdrRUhzdG9lSFFONktUeV9FR3RNc2phNTd2eXN4NmxOOHRJTURRa1YxbXpLSW1xalNqVzFTRlUtamxnQ3ByQjlaeUduRUFuSTVCRHVoU1V3ekdEX2g1eWRaVGtXUXdQMnNVanByOWRuU2c?oc=5) — TIKR.com · 2026-11-22
-  大行下调目标价引发估值关注，属影响市场预期的评级调整。
+- [阿里成立企业AI事业部，90后高管陈宇森再扩权](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ0xqOTRIalhRcWdjc2NQenY2bFN0XzlxWl9Td0o1WEFGRU5lZ2pneU82V3dET25JUVM1bk0yX0FORzhNZks4V1lpXzJ4VW9LZUhGX0tNX1JaWUdFWmtzTTZaUml0QnNWYXV6T1NwLVRMZDM0OXNaUVlGY1h4MEl4LWdoekh6c0VSTWtYTUJGQQ?oc=5) — 21财经 · 2026-12-09
+  阿里新设企业AI事业部，整合千问办公、钉钉、Qoder、瓴羊四大产品线，并由90后高管统筹，属重大组织架构与业务整合调整。
+- [阿里发新视频模型 有创作平台称字节方面要求其不予首发](https://news.google.com/rss/articles/CBMiZEFVX3lxTE53QkgzQXhtTTRrbEE5VzY5ZThRS0lGMG4xM1BQWmtWQkpaMkJpdmw0bmx3eTNaWER2UFV4d1UydnNmNl9wYWlyLW1LdGVkbzNQaXlmc2xxRFZIU3U5QTRoODFRYWM?oc=5) — 财新 · 2026-12-09
+  阿里发布新视频模型却遭遇字节跳动的排他性压力，反映AI视频领域的激烈竞争，影响公司AI产品推广节奏。
+- [腾讯、阿里同时下注小鹏机器人](https://news.google.com/rss/articles/CBMiTkFVX3lxTE53ZndrYXBWZWFsV3M2NFhCcmJOSEswUTdIQV9wQndJN3Bpay1PRExMLTZwNUxVVGtPN3Vxby1zamJiX0dvb202YkRGdFdCdw?oc=5) — 36Kr · 2026-12-09
+  阿里同为小鹏机器人投资方，该投资事件已在腾讯小节列出。
 
 ## 8. 五粮液 (000858.SZ)
-暂无重要新闻
+- [Yeloworld raises $89.9M Series C led by Wuliangye Fund, Desay SV](https://news.google.com/rss/articles/CBMinAFBVV95cUxOTjJCbXltTnpjZm9rRVRwNXRZSEFoUmR2Ml90N1dvSU90Ym5XZXlDYzdFV1Y3OXp4SEhjUWVTOE5nMWxBY2ZjWEYxRmVWRUN0YXhMTy1HY2VXaDZQd2JUNnhOZmMtVWY2S3p2WnRQSUpaTXlzeEhCaFBycXFwU3ZQUDdEQU9DOHNuQUxQMXRkcDJOMWhuQkVUVy1YN0k?oc=5) — Dealroom · 2026-12-09
+  五粮液基金领投Yeloworld 8990万美元C轮融资，体现公司对外股权投资布局。
 
 ## 9. Sea (SE)
-- [Sea Limited 提交Form 144文件（11月22日）](https://news.google.com/rss/articles/CBMingFBVV95cUxOUmFCX3NpcmdGQjFpdXlNcXVqUzVWNXAxUG9EUVFQNzIxVW1XSTAyX2ZHaF91bi12MTZDeUFPTmdBZGZyWlpDLVROeUFUMFR2cy04SWhVV3plNUNiYWI3c0dXSUZwSHJtNGhQZ2YwaXMtNk90YlFGMWFBYTV0WnpKU1UxeFdxZVVpaVRGZElVLVJTV1M5Qm14bVR1V2NxQQ?oc=5) — Investing.com South Africa · 2026-11-22
-  Sea Limited提交拟出售证券的Form 144申报，涉及内部人股份减持计划，属官方披露的股权变动信息。
+- [4 — 4（SEC EDGAR 官方披露）](https://www.sec.gov/Archives/edgar/data/1703399/000119312526491420/xslF345X06/ownership.xml) — SEC EDGAR · 2026-12-09
+  公司向美国SEC提交的官方披露文件，属权威一级信源，信息效力高于媒体报道，需重点关注文件具体内容。
 
 ## 10. 中国人民保险集团 (01339.HK)
-暂无重要新闻
+- [中国人民保险集团(01339)向特定对象发行A股获中国证监会同意注册](https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tcTdtT1psbXl1U3R0QnJaVUtLeDQxSnNBejViS1hoY1lnY3ZNRUdwQ0pTM3N3ajhZN01LV2k3TVdmTWVOSFB0VWRpanFONkJxekJBbE5XZ0xIOFBQNXpMVA?oc=5) — 证券之星 · 2026-12-09
+  证监会同意公司向特定对象发行A股，属重大股权融资事件，将影响公司股本结构与资本补充能力。
 
 ## 11. 泡泡玛特 (09992.HK)
-- [Zsiga新品补货门店排长龙，上半年收入增逾四成](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdDR4RGpxZndIUmY2T1hWVW5mSmdzaFk0elBpU2RFQV9QeVJVTGVCdVI3TTdvRkJSTkZ6UXc5bUVKMlVwQmtEUXpDZVY5bTk3cmx0Vlp6SjFxUGQ5UGNBbmhvMFRWSlIxUXp6STYwUVktNEdmaHpGWVMyZHlDcDBYSjlfbG1Cb0ZveEE?oc=5) — 广州日报新花城 · 2026-11-22
-  泡泡玛特新品持续热销、门店排长队，且上半年相关收入增长逾四成，反映强劲的产品力与业绩增长动能。
+- [泡泡玛特(09992)12月9日斥资3964.04万港元回购30万股](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wZ05feWFQLTJHZDlBVlJXbnFlVVRtakJqS041clNiUlZrTDFVUGNVNmJ6WEdWcGQ5VkVqbExpamEwUXQ1VzBsUzJoaWw?oc=5) — 凤凰网 · 2026-12-09
+  公司当日斥资约3964万港元回购30万股，为连续回购的一部分，体现管理层对估值的信心，属重大股东回报事件。
 
 ## 12. 周黑鸭 (01458.HK)
 暂无重要新闻
@@ -87,77 +89,92 @@
 暂无重要新闻
 
 ## 24. 招商局港口 (00144.HK)
-暂无重要新闻
+- [招商局港口终止5.96亿美元收购巴西石油码头Vast](https://news.google.com/rss/articles/CBMiowFBVV95cUxQQmVVRkgyTDNjeTFBZFVLVF8zRmlKbGVkai1uT1h5Ynh0MXF3NEZQZ0VjOHA3b29IRFhCUTE3NGtIWGFQWEpOa2lUekZmMGNFRUp1X0szU0oyNE54VTYwNE5MQUlNQnFiQzU2VjBWNkZuRG4za0dxUGpjeG96SXJLUy11WENCTFhmVlRId1ZQOXVPSmxzSlJDYzNFeE5OOFZQbDMw?oc=5) — DredgeWire · 2026-12-09
+  招商局港口放弃斥资约5.96亿美元收购巴西石油码头Vast的交易。并购终止属重大公司事件，直接影响公司海外港口布局与资本开支计划。
 
 ## 25. 中远海运港口 (01199.HK)
 暂无重要新闻
 
 ## 26. 香港小轮 (00050.HK)
-暂无重要新闻
+- [港府概述提升渡轮运营商非票务收入的进展](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaUNhQllQYUdTM2dTT3BqalZsMG8tcU5HOVlUNWNPNXFWQWxqdXNkYU5GVTZJejdrdHFlVkpYbEpFOWZnWnJWNG51cU8xRUp2M091RTVtT2ZneG9mSVBQQU9BVFI2c3FOcFF0bGZpSFByRVR6MjlocFRaVDZGRkJZelRibl9NaFdJQlhHVnE3Y2lnRWVTQzMwb0t2RjQwQVNDYzZmMnFSUVJadWZkQjBqV0pJNlhmWVBGVFE?oc=5) — Dimsum Daily · 2026-12-09
+  香港政府推进为渡轮运营商拓展非票务收入，直接影响香港小轮的收入结构与盈利能力。
 
 ## 27. 华润啤酒 (00291.HK)
 暂无重要新闻
 
 ## 28. 李宁 (02331.HK)
-暂无重要新闻
+- [李宁战略投资、好时收购动作：全球行业巨头转向高增长蛋白业务](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6VGw2dTg4dHY1MjlvQjdqYkF0UVdlOTRXUmFHTlZPbkgyU1hQNXJZV0cwbTJNYnFoeXhoTkZiVUcyWDFHODU2Rkp4TG8zbU5pRUdJ?oc=5) — 36Kr · 2026-12-09
+  报道指李宁正推进战略投资、布局高增长蛋白业务，属业务拓展动向，关乎长期成长预期。
 
 ## 29. 中国石油股份 (00857.HK)
-- [中石油高管遭调查，中国石油治理再受审视](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRjlqUDV1dm96VnI5RlBpT2NxdzBHVUhLaVg4OXpxOGJmRE5GZlEzZ0NKdjFxQmx6WkF5YWNiMmk2MVRmNUd5ZDNwLWFtRHpVdVhlbXJkazNXdkdDQjZrUXRMMTNVNmpkMFJhWDgwZjBHeTJqMWswNXlkTUp2SUowOTk4cDZoXzR1T0JZQ0V0LVFtRmF1anc?oc=5) — Traders Union · 2026-11-22
-  中石油一名高管被调查，令公司治理再度受到审视。属重大高管/监管事件，可能冲击投资者对公司治理的信心，直接影响估值。（S29-2 为同一事件的英文报道，已去重）
+暂无重要新闻
 
 ## 30. 中国石油化工股份 (00386.HK)
-暂无重要新闻
+- [中国石油化工股份(00386.HK)连续10日回购，累计斥资2.37亿港元](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXU0FfbS05WkhNeDg0OUNiVEs5ZUVnVFAzQVp2RzhvZExCZlNXY2M1VGF5WDV0ZlVucC1NWHY1c2oxUk11RkJjS1VQSWFWQTBj?oc=5) — 凤凰网 · 2026-12-09
+  公司连续10日实施回购、累计耗资2.37亿港元，彰显管理层信心并提升股东回报。
+- [中国石化将俄罗斯Nipigas 4.4%股权由塞浦路斯转至香港](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWW96UjA1SDB0aXhwZUhBRnhjOVRSamVDcmJCLVlmdFgwV1NYUnlTRWVrM1hheVdoNE10aE1DYnA1NG15dlA4aVBBb2liWHlud1NlV2U3QS01QlEzTHNOejFrNGxlam1vb0hZVmxCdXlROG91MkwxcFhXdGRsMVBXSXRiS1gtTjROM1psYk1SUGs4VVBCU2tGenhVbGF1RzA3UGF2aC14bzRzdTg?oc=5) — russia's pivot to asia · 2026-12-09
+  公司调整俄罗斯天然气项目Nipigas的持股架构（4.4%股权转至香港），属海外资产布局重组。
 
 ## 31. 中国神华 (601088.SS / 01088.HK)
 暂无重要新闻
 
 ## 32. 埃氏金业 (EGO)
-暂无重要新闻
+- [加拿大丰业银行维持埃氏金业"跑赢行业"评级，目标价由55美元下调至47美元](https://news.google.com/rss/articles/CBMibEFVX3lxTE5YTU85MDB3THlBQnJRb2NBaFdKbWtvcDcxS3ZtcG9zV21ZdjJhSmZJdDhXdE1ER00xalVBZHFDMVlDWmZBSkVraTJIdnhROXpDbHUyaHBnM0s2RDNud2ZuM0JsYzV1RHBvRTRxbg?oc=5) — TradingView · 2026-12-09
+  丰业银行维持跑赢评级但大幅下调目标价约15%，反映市场对公司估值与盈利预期的修正。
 
 ## 33. 巴里克黄金 (GOLD)
-- [巴里克拒绝每股26.40美元收购要约，捍卫Hercules股权并维持2026年目标](https://news.google.com/rss/articles/CBMigAJBVV95cUxQQzAwd2tYYkpGTkRjQW5Gbmk5dmpEUERpYXpUWUxuanA0LUNueWVBZUhyTTBGMC02VmNiMGdTME00TVdPTERGbWM1QXVkdVJqS1FzWHQ2dE9jbTBkUGw1WER6ckZteVRSSk9DM0dtZDdZSG1vd2g1NVcza0hCZFRoalpHbFAzdlZ2bjFjWnJ0RDhZZ1ZidFNsSGlQUjBkcjNRY2hGQ21rbGhWc3kyS3JBd0RPWloxT2dsbGVCY3hyZ3Z3ZnZiRHVVYnktY051bGk4Zml6WXc1aFhrYUhYeGZjRnd2OWtlVW9UTTdGeTNYZ0hyT3FfOWsyZFVCdlV6Slpn?oc=5) — ad-hoc-news.de · 2026-11-22
-  巴里克否决一份每股26.40美元的收购报价，同时坚守其在Hercules矿山的权益并维持2026年产量目标。涉及并购、核心资产保卫与业绩指引，直接影响公司战略与估值。（S33-5、S33-6 为同一事件的重复报道，已去重）
-- [巴里克将北美资产分拆命名为 American Barrick Gold](https://news.google.com/rss/articles/CBMingFBVV95cUxNMUg2RFdIOUFRelJyOWNOV05fRFZ1bWQ1cnRnYm1SR042MlVkU3Z6b0pjQjlSdWxzSHU1Tms1QlFLcGl6M04xUVoyLXpIV29UaF85VDFNQW43OFBrQkNLNldabXhnbUdFZEdTUjdvZ25lSVprRVhmVlJDcU9GRzltTXA2bWJaczFYZHBsRzdieVdVSXlRbFdDQXBSNlVtUQ?oc=5) — scanx.trade · 2026-11-22
-  巴里克公布北美分拆公司定名为 American Barrick Gold。属重大公司分拆事件，将改变公司资产结构与估值逻辑。
+- [巴基斯坦Reko Diq致命袭击后与投资者商讨安保事宜](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeHZ3dTNxdk9MX0tLaTNDOUNEdVQyZkRRcWtCV3pwUmFRZW1BTE1QLXYzWUFhaThHLU1XSEpKTmdrbGc2M1NxYXNfcmczVTQ1WnRhQ203eWpja3RYZXpYTkF1ZlRXSEJpczVRUWMwbHZEU2tObzdjdDFjWmVYVUstcFNBbF83RGxrMG1OVkZIREpZWXJrU2c2YWJBcGhRbnZoay1kR3VLbndOdmJWbVJPa1I5ajhpNDQ1OWJETHpaUk14MWM?oc=5) — Arab News PK · 2026-12-09
+  Reko Diq是巴里克在巴基斯坦的大型铜金项目，袭击后巴方与投资者磋商安保，项目安全与地缘风险直接上升。
 
 ## 34. 美国美盛 (MOS)
-暂无重要新闻
+- [密苏里州对顶级化肥制造商提起反垄断诉讼](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaHZETnprN3N3N2NTLUFLYlVSSnh5VnFnVzJEUU5tVlZETm9jcEtabmxPNVRkYTdMb0lWcGJXbkFuQk93dWlZc0gwQWQ1VlNSRmtUdVdieUdtVWtLNWpNZW9qU3NsVVRmay11dmluY2VpZGExeHE0aFJhTEluOFMzQVRjVnBjdnM1UGxicWFfcDZRMkRzbjNwam5uOEtKMnItcHJHOS13eFQ4MGdtdFFZVDZPTUZ6cW8wVXVMSWNBQ3dIMXdiNGxrRHowNE5UQkRuUHkxNkRtY2ZidmRxMlE?oc=5) — Bloomberg · 2026-12-09
+  密苏里州起诉包括美盛在内的顶级化肥商，属重大监管诉讼事件，或影响公司经营与合规成本。
 
 ## 35. 阿特斯太阳能 (CSIQ)
-暂无重要新闻
+- [阿特斯太阳能第三季度净亏损3.21亿美元，Recurrent Energy困境拖累业绩](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV0ZnOF9ndGVCM0M5bUxXM1ZuV2pGd0tSVnpiSVVzN2p5Q1RhcHN4U2x1RG1YUThqWkcxV2VKRkE4ZE1sZnc0XzByYmJTdzZYYk5zcjA1czFoclRZZk1mUWtXdm5IcnNQMDJmbS1DY0ZZLXdDem5ZVk1PM1BGaEZIVEFQM3JXX0dDTHQ2dmROYVJKcmROVkt3X0ptYzVyV2JucF9qYUtPZHNuZnRiMkFON0RuUENBaGJtLVk4bVlFWWJjNTFPcXZMSTRqaTFlX0E0S2c?oc=5) — pv magazine India · 2026-12-09
+  公司Q3净亏损3.21亿美元，受开发子公司Recurrent Energy拖累；尽管BESS订单积压达31亿美元、出货增长29%，整体业绩仍承压。
 
 ## 36. 微博 (WB)
 暂无重要新闻
 
 ## 37. 携程网 (TCOM)
-- [每周回顾：三季度财报将于12月1日发布，2027年Trip.Best榜单扩容](https://news.google.com/rss/articles/CBMizwFBVV95cUxNT1FiTnVuTldGYjJWSE55eHRjbVZxUEhZa2FpWGI3ZC1ubXlHbXZxNzVXclBuR0hyTl9KWXotZG9nek1vdWJGRWI0OFltODN2N0JnRGdDSDk1NWRMZDdBQmpqVzZrQ29kZXpaWGJwS3dPMjV5NDJLaGJqQWR2TTZ0YVI4VHZMdlRRYXN6cjQzMHJYQzJ3a0VYZmpRVEtQcjZzTFF6STBNbWhheHNQMTU3OElWMHluRm1Jbi0zeHpUdmlOZUkwT3UwQ016YkpYQjg?oc=5) — TradingView · 2026-11-22
-  携程确认第三季度业绩定于12月1日公布，为近期核心财务节点，市场将关注其营收与盈利表现。
+- [同程旅行重续关连交易协议 支付服务年度上限13亿元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NNDQ0eHQ2QWtRVDBOaVRhdlRvUjNLbzY2RWJyZkNlYzYxQUFMbjlGZGoxN21GSjlYWTl4SE5mUkdWMlhBWEYyTDlEeU1BRnFwM3BMT0FEVGV0dTdpcUd4YnNR?oc=5) — 观点网 · 2026-12-09
+  同程旅行重续持续关连交易协议，支付服务年度上限设为13亿元。携程作为同程主要股东及关连交易对方，该协议直接涉及双方支付服务安排，属需披露的重大持续关连交易。
 
 ## 38. 霍顿房屋 (DHI)
-暂无重要新闻
+- [SEC Form 4：证券受益所有权变动声明](https://www.sec.gov/Archives/edgar/data/882184/000088218426000192/xslF345X06/form4.xml) — SEC EDGAR · 2026-12-09
+  美国证交会披露的受益所有权变动申报，属权威一级信源，反映内部人或大股东持股变动，可能影响外界对公司治理及增减持的判断。
+- [富国银行维持D.R. Horton"中性"评级，目标价从140美元上调至160美元](https://news.google.com/rss/articles/CBMibEFVX3lxTE5LZllIVlpvODY1T05sSk5BbzlzRzd3N0ZydWR3NGVkekwwYlRtZWs3RjlhY0dXdnRPSWt4SW50NVVqdGdlaXdLbV80ZkROSzUybi1lQVczbXg2UW95dEpEYjFuWmZzbXlQSTRaOA?oc=5) — TradingView · 2026-12-09
+  富国银行将目标价上调约14%，显示机构对DHI估值中枢上移的判断，构成估值层面的积极信号。
+- [花旗集团将D.R. Horton目标价从152美元上调至160美元](https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ1FKZVZORHh0Z04yQ2t5N2NsSmcwVmZQRnZyeHduTk1NUzh0X29mU2hvT2tjQ0htWXVTblo2cGRnbUxlcXpZbkpiVGk2QXREOFN0S3JOWXlKajMzZ3lUMU5QVDhJU0V4SW9PUjE4OXZOU0dTdl92UG51YjBCNGFncTJIVVg3TENnTU1Hak1Tblc4SHpaZUtoLUo5V1Y?oc=5) — 富途牛牛 · 2026-12-09
+  花旗维持"中性"评级并上调目标价，与富国银行行动形成共振，反映华尔街对美国住宅建筑板块前景的重新定价。
 
 ## 39. 汽车之家 (ATHM)
 暂无重要新闻
 
 ## 40. 卡夫亨氏 (KHC)
-- [卡夫亨氏提拔Preeti Naval Kumar出任印度全球能力中心（GCC）负责人](https://news.google.com/rss/articles/CBMirAFBVV95cUxQSEUwd0JWWUJLYi03Tk5ZZTJlRzIxTkM4aFJVLTNOYlRmcV93aWdkOXdyRkpfRHN6bC1iNVpWaEV0SVpZVWhlQ1podHVUYnRkUGlOaWRnTzJmU2pVd1ZpUnFqQUdScGlyLU5KcGJJTm92RkJWc1RJWVc2WDNUakJjNGFlZ2FNNGdlNl9uRmlIaVMtMEozS0JDaDBXM2sySHhoOVg0ZXRJWmk3TWNx?oc=5) — https://hrtoday.in/ · 2026-11-22
-  公司宣布印度GCC新负责人，属管理层人事调整，反映其全球能力中心布局的推进。
+- [卡夫亨氏CEO就超加工食品（UPF）监管发出警告](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZGNVZXA0VEhSUUY3UVh3Y0lHejF0eXRlLWpxc0RxSTdScXI2LS1xS1VWczY0ajQzS0NFS19PUTJnYW5RcDFTRXprbFpJX3Z6dmRNUXM4a3A5b2d6X2pUTEo2SFRjMHR6Q25zaVdKLXJpdWl5MEZQV2k5UFl6ZkVqN1VYSVFLMlF5VTlxd1FWRE9hN0hDLVcwMDdocGQ?oc=5) — Food Business News · 2026-12-09
+  CEO公开警告超加工食品监管趋严，此类政策若落地将直接冲击公司核心产品线与盈利前景，属对基本面有潜在重大影响的行业政策信号。
 
 ## 41. 达仁堂 (T14.SI)
-暂无重要新闻
+- [达仁堂关于2026年第三次临时股东会增加临时提案](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNMXJFRzFKT2VUZktsUC1rTkhXdWF0Z2szTktXWGVFdU1SVnBoNnBIcnZnVFFxcm5CbUJxRzRCOEhmQTFraEpBNTBuTldvc1hGQ1gwN3lR?oc=5) — 中财网 · 2026-12-09
+  公司公告将为第三次临时股东大会增加临时提案，属公司治理层面的正式披露，提案内容可能影响股东决策及后续公司行动。
 
 ## 42. 云顶新加坡 (G13.SI)
-暂无重要新闻
+- [新加坡警方在圣淘沙名胜世界赌场洗钱案中查获1100万新元](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSC04aXdobnNXbklPMGI0NHZZT3c3WTdlOXl4ZHZiNmkzQTFGRE5rclBiN0U5M3RoYlI2NGp0RmdkSzFmb2R3STIxVVlnelVBMk9mTm5xWG83azVGX3k1bDJPLUxfWHAwZWhDR1dXV1BBdDY2OW1sVmZzbGJ3dnpvanFDVXhsVF85eHdSTnhscExSNVhwYnJqNHNWYzVWRG5SaElLUTBFdw?oc=5) — World Casino News · 2026-12-09
+  赌场为公司核心资产，执法部门在RWS赌场洗钱案中查获巨款，涉及合规与监管风险，可能引发处罚、牌照审查及声誉冲击。
+- [惠誉：纽约名胜世界爬坡放缓及云顶业务疲软或推迟集团去杠杆进程](https://news.google.com/rss/articles/CBMivgFBVV95cUxOa19RVVRmd2R0S1lHUUFZZlAybHV0WE5zcFByRnZXRzI5Ynp3bjdNcnUxNVFXZkF6c1BNeFMweXdycHF5U2xIYno0S19jbU5LdkFNb05vX3Y4cnI1VFNVdzNTQVJWaDlncHlMRTdiU3pPemZCMktRTHp5cUk0Unk2Q056UFluVVduY09hcmttVUU0eFYtY0hVekJPZzdTOGEwWklOblVGU1ZFVkNkNXdqT191bWtvLVdVZ2JGcjlB?oc=5) — GGRAsia · 2026-12-09
+  惠誉指出云顶集团经营疲软及美国项目爬坡不及预期，或延迟降杠杆进程，对云顶新加坡的信用状况与财务弹性构成直接压力。
 
 ## 43. 珍宝餐饮集团 (42R.SI)
 暂无重要新闻
 
 ## 44. 星展集团控股 (D05.SI)
-暂无重要新闻
+- [星展银行拟将香港财富管理（Treasures）顾问团队扩充20%](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWnpROG1ER2dJZ2FIbnhlbk1mT3VKYXJUR1RfX0JsRmJhc05HVTFpNlFnMDdVZDNrREV6VFdnUEtRakNYWXpGYnJyYmNXZTJDamt5bXU4a3VuaHRrWmMtNUxMMkRXUGdPQ3pGMmd6RG8tN1VMZDlmMnRIS2MwVXdGQVlkUFlBTjFiVm1qcA?oc=5) — Private Banker International · 2026-12-09
+  星展计划扩充香港私人财富顾问团队20%，体现其在财富管理业务上的扩张动作，对相关收入增长构成基本面利好。
 
 ## 45. 大华银行 (U11.SI)
-- [大华银行探索采用A*STAR的MERaLiON AI模型以支持客户交互](https://news.google.com/rss/articles/CBMiogFBVV95cUxPQU9PYVZpR0VBRGVtc0tFRTQ2WVliUDBiXzFkVmcyajduZkxZNkdNck9HMmxtOUc1Y0RrLWpDbVFfa3ZRNFFzdFpuR1RCMG0xQWx2OWZhLURNRnhTTnFrREFkOXduaDJzaVNMYUQ5MUdWYW5VaDNOQ3pHOUxmRGJsRkxMcHpnUmVFQmNCVk9waTZXbU1CS1Z3REdhM0FLZElGeVE?oc=5) — Hubbis · 2026-11-22
-  大华银行测试本土AI大模型用于客户服务，属数字化布局的公司层面举措，关乎长期运营效率与客户体验。
+暂无重要新闻
 
 ## 46. 扬子江船业 (BS6.SI)
 暂无重要新闻
@@ -166,12 +183,12 @@
 暂无重要新闻
 
 ## 48. 牧原股份 (002714.SZ)
-- [有经济学者预测：12月份起，猪肉价格或将重演2015年历史](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWUNQejhrdmZnbC1BNzBUYnJoT3lpaVo4cWIxNWJFMmhva1dVYmgzT0JEZUEzZnhBY0F5OHh0LUpCZXN4QUdMSnNzYk9JNU5DUXRqTDRGdW9xaVpFX0N2T1lmUTM5SGpsM2prbzFMRkpxTGhtVkY3clZzWTdJU2ozQzZKQ3FTY0xVYXBsRQ?oc=5) — Sohu · 2026-11-22
-  猪价是牧原盈利的核心变量，若12月起猪价如2015年般大幅上行，将直接提振公司业绩预期，属对其影响重大的行业价格判断。
+- [牧原股份H股公告（翌日披露报表）](https://data.eastmoney.com/notices/detail/002714/AN202612081832488282.html) — 公告-其他 · 2026-12-09
+  公司H股发布翌日披露报表，属交易所权威信源，通常涉及股本变动、回购或增发等事项，直接关系到股东权益与股本结构。
 
 ## 49. 海尔智家 (600690.SS)
-- [海尔智家发布以集中竞价方式回购A股股份的进展公告](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcmlFZ1pIa0lIZG83Z2hodUM4dEh4WkFJdGpSdFBDb3RDZjZQWXpFeDhGOHBWYXFEYlVXT1hRUFN6YnVVMmxVVEdmSUV2SzdyM1ZUYks1ZTJ6TEhjX290T1RlYi1sZFFxVkl3MHhGbkx4dHl6WklRUFFLUkFlcGtkY0ktRzhsU3VJ?oc=5) — Sohu · 2026-11-22
-  公司披露回购A股的最新进展，回购直接影响股本与每股收益，属权威公告，体现管理层对估值的态度和股东回报力度。
+- [股价调整之下，国际价值投资机构为何看好海尔智家？](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VTUVqRHN1X3ZRajY1a0xsYnRkS2JtODUybHBrWkVLbmJzaHU5WWpXUUc5elJBQTFlcVE3VXl4TGZ2TVQ4NWhaQ2JaRGxTaDM0c29NUHpVY0stLU9QSlpzc1FR?oc=5) — 潮起网 · 2026-12-09
+  公司股价出现调整，国际价值投资机构逆势看好，涉及估值与长线资金态度，属对股价/估值变动的解读；为该股当日唯一实质新闻。
 
 ## 50. 格力电器 (000651.SZ)
 暂无重要新闻
@@ -183,47 +200,56 @@
 暂无重要新闻
 
 ## 53. 恒瑞医药 (600276.SS)
-暂无重要新闻
+- [恒瑞医药关于获得药物临床试验批准通知书的公告](https://data.eastmoney.com/notices/detail/600276/AN202612081832482807.html) — 公告-其他 · 2026-12-09
+  公司公告获得药物临床试验批准通知书，属交易所权威一级信源，意味新药研发管线推进，关乎后续产品与业绩预期。
 
 ## 54. 顺丰控股 (002352.SZ)
-- [顺丰、八马茶业被暂停全军采购资格，影响几何？](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RNElTVlF4TE1kM2tUdm85bll6bVozTnFQdklTMjB5UU84Qy1NbXFoT1FfLVNKUFFhb2ZMaEZVc2hGSVBza2loWnBJQTBLQkFT?oc=5) — 海报新闻 · 2026-11-22
-  顺丰被暂停全军采购资格，属监管/采购资格处罚事件，可能波及军方物流相关业务与收入，对公司经营有实质影响。多家媒体同类报道已去重，保留此最具代表性一条。
+暂无重要新闻
 
 ## 55. 保利发展 (600048.SS)
-暂无重要新闻
+- [央企打头阵 "项目建设"重回房企募资用途](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WQ0RDYzdXQ0Vkb21IX1VYQUF5NU5TM2lGV3ZtOHp1R3NBVlBsamtYeTRIZlJPNTFIWG5CYmtIN3JCV0VXT0JUNy03OUpCcWVBckdKMGFvYXVJMC04ZHc?oc=5) — 证券之星 · 2026-12-09
+  报道指房企募资用途重回项目建设、央企打头阵，反映房地产融资政策动向；保利发展作为央企开发商直接受该融资环境变化影响。
 
 ## 56. Grab Holdings (GRAB)
-暂无重要新闻
+- [Grab上调业绩展望，各项业务首次实现盈利](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXR3OVdwdXotUHJBa1pscms3ODhsdDFWbkk2X1N6aC1VamdmYTg2c0pMRkozRDhELXg1N01RcUNpVHpsSlBidXRtSFh6WGFHZWlGMW4xdmlfUmpKRUxzeGdzOWJCS3gtZVJJYUZSZWptaGM0cGlxRzUtZ0dJWG9ta1N0RFZza1ZBS0xqeGM2bFgxVHNJY1g0a1pQbTV5UlNsNldSckpwc095Ql9sMWZ2RHhKYjdZa3VrWkxNTnBZVkluQ3dtMXZJag?oc=5) — Kalkine Media · 2026-12-09
+  公司上调业绩指引且各业务线首次全面盈利，直接改善基本面与盈利预期，为当日最重要事件。
 
 ## 57. 布伦特原油 (BZmain)
-- [沙特突然打响原油价格战？26年来最大幅度降价抢夺亚洲市场](https://news.google.com/rss/articles/CBMiT0FVX3lxTE85U1Zmd0J4VVVHZ3hWa2FzWjFJQXd3NnNaU2Q2aFdkUUdUSDNnR05jTm5Tekluc3FVVGNtRHNfMnF1MXVNUEZLejR2U3A0Y1k?oc=5) — 金十数据 · 2026-11-22
-  沙特以26年最大幅度降价争夺亚洲份额，可能显著压制国际油价，是当前价格核心驱动因素。
-- [摩根士丹利因美伊和平协议下调油价预测](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSVctRUFVM1l4Z3VNRnhLZVN0dV9KMENjZW1wWWo4eXJycklOLTdJSkJNSm9qbTB4WDB5OUFsaktnUDc0V2JheDl0eUZoZk43bVpCMjhSTEFJeXNpeWhlc1FhZnhvOXN3Q3B4R0ppbkM3ZmJreFpEbUd3Y3A3WmxTY2Jla1RzSXUwekdNV1l4bnlZOEw3bG85TUt2S08wRm9FNkNlajRR?oc=5) — EnergyNow.com · 2026-11-22
-  美伊和谈预期推动投行下调油价预测，地缘局势缓和对油价构成重大下行压力。
-- [原油展望：OPEC+会议与供应过剩担忧将主导下周油价](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVlRKam5kcWZRX1Nta1hJcU5OM1k4SFltc1BOaDBESURBcTJBa2VwYW1wR2V2UGxFYmFJRUZudngyMUlvbWxRRTNQSTBDYUZwaEU0bzJvUm80eTRhYk83SGl1UFJ3RDU4ZjdKT2w1UzhoMkJ4NjROWUZrUDJvVFBfLTk0U3lSXzZSRnZzMmNIaElRaGZ3WDNOQllkazN2NnhFM0M4RHF3SV9Wd3NhS0pjaW9qV1NKMzRJWTlyOU1fNnUzRWJhbFlIZDR3dHlKNmhibTMwbnh6YlpqN3pfTmVDVU1FZ1NwUWg2dk9SMTlBd3ZaX2FSeHfSAfsBQVVfeXFMTUpWa2VVdmZmR2d4dG1IU0VWRm5URTRlc3haNm1USFI5TC1JekZmekdiLTJTdW1USW5FS2tOSVZUaEhMOUlJWk5Lc2RWXzRXT3lVbm5VSm9rQ1BXeGY0WmpEWWtZN2VlUlNNMTRua1R5Q3YtdVNTbmliNU1fZDJKLU5xWGpQT05PS2Z6Rm5XcXJYeDZYWmQzLVVRT09DdmpSTHB2aEpZTnBqVVhUa0RyaFpNNDRaVUZkb21sR2dfcktsNE1iZ3htOGtndS0yY1N4ZTVodHZaQVRVaWxRc29mcXQtVUtpMWU1YlFPbWM0R0NtUGlBeUR3OEk2bTA?oc=5) — The Times of India · 2026-11-22
-  OPEC+产量决策与供应过剩担忧成为短期油价关键变量，直接影响价格走势。
+- [全球油市或出现供应过剩！摩根士丹利下调布油价格预测](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBEcWxhYjJZcVk4R01BSEhFVEphNXBCTk94NlF0QmJ4RDN1WHFOdHdpS3lBWWhXWVdnek1XaGV4RzlodXNxb3RKTw?oc=5) — 财联社 · 2026-12-09
+  大摩因供应过剩风险下调布油预测至95美元，是主要投行对油价的重大预期修正，直接关系中长期油价走势；多家媒体同题报道已去重。
+- [布伦特原油期货逆转走势下跌，因EIA数据显示上周美国原油库存增幅高于预期](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mcWVOTGRwRFhOd295U0FheUdETTlfMms2aFlkV3JsaVJSWlU5QnowNmpEbEEyN2lTNUpjS2N5MFNqU2REemk5MWJwSQ?oc=5) — 新浪网 · 2026-12-09
+  库存数据超预期增加压制油价，属价格异动及其直接原因。
+- [中东供应风险再受关注，油价走高](https://news.google.com/rss/articles/CBMif0FVX3lxTE96SWFOSnYwZ2pVckNuUmQta2t0bUFZblhsTVFyUGFiMElsNVlXUE1FV19mMUNMWHJ2ckNjdFIxcUlsWUNBWmttUjBJT3FhUTRJYWVNOFNhWXhzd3A5UXRoN21SM3JhZVpGUHVKRGhDbnRwU19MQkszS1NQdU5BWTA?oc=5) — Traders Union · 2026-12-09
+  中东地缘供应风险重新升温推升油价，属对油价的直接地缘影响。
 
 ## 58. 西方石油 (OXY)
-暂无重要新闻
+- [阿尔及利亚国家油气机构与西方石油阿尔及利亚分公司签署协议，评估"瓦贝德二号"区块油气潜力](https://news.google.com/rss/articles/CBMi9AVBVV95cUxORl9sNm5zb2dWMVZLMElSQXQyQmpIQ2t5TUFmcS12U0xWOGwyYi01VGFKbWxhWVl2NUVGSmhHS2hOaFNxLV9PYWl0bktiRFduVnR6aERUZWtERU1scklYRThzOTdNNlRiTVU2UlFhNUhPSm1qZENlWEFhTnVxQ3dETW40S2IxWUlzeDJwSGp0Wmg3RHl0MGZfX2ZvVmJSRjQwWUlJRGljRU41ZVgyaHNtU1lnVjBkb3VUbjlnZDdkOVE4NS16UjQ1VzNCZlFxUktXTVA1Y1pISzFlb2Vqcm5GZDAwQUQ4V3BQSDZaUHVNQXpuSG1aMXdzVzI4TjlOclRRSHQ3ZnY3QS04dGJuNEU1clE2a3FadEs0VlNna3JhdFRwNGJsYlF0TUJxbkJaTGRFelowaHNLd1NzTmowenVsU3otNXFZWFR3eGg2WW1paE41aGd6Z2Y5NXpJWFh3Q2NIZ0RRbDBVdnk2MTVHVVhZOUV0ZnVpdUFQaWJMYUVnNmxBY0duSk1sR21NR0NhOHVOU2J6aG9HMllyTVJBRTRvcTFycmExUVZoSmR0NnhDTU1XY18yR2Zrd294VVd2bkZPRGlCM3Y1SW5INjBOMzJmQTJueDFMZWFXOWJKVkxmODJua2M2eERUMUpHU2hydkRaMWZRcm1LeUpOOVhfZ09kS0ZSc0FIYjhDTnE1aWRXbTM1Vks0XzNTOUg1bHN0dDJ2cGJTSm94VUVqZjB4XzVqUnRyVkt5Z19RaTJCc2NIc1NsNWpLWnRNbGRJWm1OTUROS3M3Nk5FUTBvcHRuU1UteW5reEZ0OWJ4ekdJS0ZnV3dta3lQUWJ6QWZldzdWaktLbDRQYS1NejhqRV93Z1llaXg0Z0VJLUFXd0JQOTdPZmN4SmpTMkJRVWhhaXdvOGZuTnlEWEZab2VwYjhPYjY4ZngxMEszTGhUc0tXWlhuLUV0c0luWG9VX0FGWThhQWxHWXZUeXM3WDg4YVJtQmFCZkpaZkI?oc=5) — وكالة الأنباء الجزائرية · 2026-12-09
+  签署油气区块评估协议，属实质性业务拓展，可能影响公司海外储量与产量前景。
+- [西方石油获Zacks Research上调评级](https://news.google.com/rss/articles/CBMiugFBVV95cUxNaUhLNUJFWkVDWW5tMFZ0Q3ZsZ1BJMDlfSnpsLUd1WEhZOFppcXpqaVZleURHemJZMmZnLU44cjJMTXlOT3JrcjZSdlNuM2ZMQzFFOHlyaXJMZHJHTTk5ZThTbG1ZenktS3pJZkYyQXpLOTFEOF9tMndyRWlVUDRWZ3hzTVc2blRXRXMwV3RrbEIwdnViM1VjWGltSXFjbnpfb0RkWS1lWmxPeVQtNFNUM29sTzJrSDBaSHc?oc=5) — MarketBeat · 2026-12-09
+  评级上调反映市场对其盈利预期改善，属估值/评级方面的正面变动。
+- [摩根大通将西方石油的目标价从72美元下调至64美元](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeUVQaXFoc1hqTVhrUUxwc1IxQThkUHJKRUtpTTRWNUpMeWJxb0lPX0ZvcGdVUERDekVTYnJQTGhTX1RNb2owb2IzTE4zbVFRdWVwYWM4M21ab0dTZWJKcnd5QWVrVmhpVVJ5OWV5aExNZDlLWERFcXhIVkRWc2FzeER1MkYwZ3JZbjd5bUc5ekhTcUZQV2pqejdBQ3NQd0lvSVVlYXdVSUpmbi0xRnc2MElJYVZXcUk3TEF4RW94d19DRGtxV0NIanFNaE9aSmJfMjlJMF93bWh1SnByRGlUY3pR?oc=5) — Moomoo · 2026-12-09
+  大摩下调目标价并维持持有，属估值层面的负面调整；多家媒体同题报道已去重。
+- [阿尔及利亚总统会见西方石油首席执行官](https://news.google.com/rss/articles/CBMizgJBVV95cUxQY0gwLUtBUGl3dFZjd0FZZ1Q0SEZqUmhkb1lKaHMwLVVTMGowWldzV1VXNExPVDFVcHpwbFpqX0YyMHVWejYyWWd5TFRzOUtvODczV3llc1hxR25UU3p0ZW8ycXNZNGJzeHlUMnZydVk1LVB2dTNIVDdjSjZoSlB3R1FJZ1JDQ2E4Ry11N2RRZWVSVzBHYk1OT3dnQ2dCS3d2SnhnN1lKVzhjYU1uUFUyZXZBMW1YUm4yaFZYUmk0SkI2UTdDejZWV2dSSE9zSGo0blNRZDFmRDJ5YzJISjhsUGtDUzFJQzk5VFBFZ0s1c3JwdzhPdDlkNFc3aG0tWjdyTm8xTEdDbGNjdWlnS0M4ZXVReHN1MEVZR3FWZVNLMERsM3lRMVlzMm41ODNfaXh1MU95TTZreE1aWnZwd2xlQmpFakxVSzRMbmw0bTRB?oc=5) — وكالة الأنباء الجزائرية · 2026-12-09
+  总统级会见显示公司与该国油气合作受高度重视，与上述区块评估协议同属阿尔及利亚业务推进。
 
 ## 59. 京东 (JD)
-- [刘强东拿下大单！京东牵手星芒达成三年700亿战略合作](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZS01eVU5bXBUdFR5WkZHTUF3Wm1wbHd4OXQ5dnFOOURhdWtCaEl3eEtJWS1mY096MEF6alhtWUhOUG5TekI4OTBqenVkR3BlMVYwY2VqLWtHVW1kMDhEdENwMmd5a2p2OTMyVzAwaUd3NjhwdXFzb2RkdXVZaURpc0R3ZDhGdHZZ?oc=5) — Sohu · 2026-11-22
-  京东达成三年700亿元规模的战略合作，属重大业务订单，对收入与业务拓展影响显著。
-- [京东健康与中国生物制药深化战略合作](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wS2ZZVHQzZU1SbFluSDlkbFV5THA2T2JkZm1ocjdGS1lDMV90eEJnWFhzb0xna2I0Q0Q4UWpERi1CQkJFTzVOYjRWY1gxdTVsRFdEX0pPTTI4RUd2M1NZdg?oc=5) — 东方财富网 · 2026-11-22
-  京东健康与头部药企深化合作，有助于医药电商与健康业务扩张，属业务层面的重要进展。
+- [AI成为第二增长变量：京东利润现金流大幅向好，研发连续三季加速](https://news.google.com/rss/articles/CBMiSEFVX3lxTE00THpxZWgtcVNGR2VTNXdFSEQ2RHVIVGZ2U3c2NE9wMW1oRUdXTl9PMTZqTlpoeTgwOW91bnhoRXhHczdmSU5zMw?oc=5) — 财联社 · 2026-12-09
+  公司利润与现金流大幅改善、研发持续加速，直接反映基本面与业绩向好，为当日最重要新闻。
+- [Avalanche披露京东科技正基于其区块链开发并测试企业级应用](https://news.google.com/rss/articles/CBMiZkFVX3lxTE81U19qOE4zcGl4SmF4a2tjNlRGNTNGc2JSclZNeXFDT1haNDBhX1dDdWN6RzNocUwzc0gxaGd3cUk3bXZVSW52TWxKalAyVmJMYkQ0d29jVF9kTloyOUlueXZuNjJidw?oc=5) — TradingView · 2026-12-09
+  京东科技基于Avalanche区块链开发企业级应用，属技术与业务布局进展；同题报道已去重。
+- [京东Joybuy"黑五"收官：超400个中国品牌成交额翻倍，AI科技产品热销](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9CRHlmUW1zUGN3dnBjZFRHNFAtR2k2MmFIU2lPN0ExLXdPamg1MjNpeVRZVnRHTENFLW9Vb1ZzQzN5eTBQMlE?oc=5) — 亿邦动力 · 2026-12-09
+  跨境业务黑五成交额大幅增长，反映海外业务经营表现；同题报道已去重。
 
 ## 60. 富途控股 (FUTU)
-- [三季报是否改变了富途控股（FUTU）的投资叙事？](https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVNIRXU5VHlIckpYNHRZdjVRZmdsMGM5cjZkZW9Ga0xURXlpOGdTN01HVDA0eTE4S2ZsWmppb3hFU0pqdks4SDg5Z0ZEUXQ1eU9NOUVUY0VIcXdscUVDdWg5UE9GMnlILVlwOGY1cUpQSDZNbWlMUG82bVluTV81VjUtXzhXTXVqMk9zMk43OUlYSXd2ZWZXSGRTelA?oc=5) — Yahoo Finance · 2026-11-22
-  报道围绕富途三季度业绩展开，财报表现直接影响公司估值与投资逻辑，属基本面重要信息。
+暂无重要新闻
 
 ## 61. 招商银行 (600036.SS)
-- [招商银行青岛分行及城阳支行被罚60万票据办理不审慎](https://news.google.com/rss/articles/CBMibkFVX3lxTE5EZlY3TmIzYXRadmZOVHVHRXdnSC1FeDcyQjRyRnktLWw0eTJGU0lkN3dSc0JTUXk5YXVueWhlak9wWDFodXA0ZWZYRE5ONU81dHR3Q1M4aHdWZHRVYkZkVXVOWE8tUDJzSG5kSmFB?oc=5) — 中金在线 · 2026-11-22
-  招行青岛分行及城阳支行因票据业务办理不审慎被监管罚款60万元，属明确列示的监管处罚，暴露分支机构合规与内控风险，影响经营稳健性。
-- [工商银行、建设银行、招商银行发布风险提示](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vWnNrYW5KLWl4dFYyc0oxMGVfWWYwZTBTTndUelNYWlV1VG5lMWFXSGM3YnE3dnczN1ducWlhYzc3S2tvV0p5LVludGs?oc=5) — 凤凰网 · 2026-11-22
-  金价银价剧烈波动下，招行等多家大行紧急发布贵金属交易风险提示，反映其贵金属业务面临的市场波动与合规风险，对公司有直接影响（与金价暴跌系列报道去重后保留点名招行的一条）。
+- [招商银行股份有限公司关于对2021年无固定期限资本债券行使赎回选择权的公告](https://data.eastmoney.com/notices/detail/600036/AN202612081832487816.html) — 公告-其他 · 2026-12-09
+  招行拟行使赎回权赎回2021年发行的无固定期限资本债，属资本工具管理与债务安排的重要事项，直接影响资本结构优化与后续利息支出，为权威官方披露。
 
 ## 62. 海螺水泥 (600585.SS)
-暂无重要新闻
+- [海螺水泥：翌日披露报表](https://data.eastmoney.com/notices/detail/600585/AN202612081832493866.html) — 公告-其他 · 2026-12-09
+  该官方翌日披露报表对应12月9日回购20万股H股、耗资约347.88万港元（年内累计回购约4.02亿港元），属公司持续真金白银回购、强化股东回报的重要资本运作，同类回购新闻已按官方披露去重。
 
 ## 63. 英科医疗 (300677.SZ)
 暂无重要新闻
@@ -235,12 +261,11 @@
 暂无重要新闻
 
 ## 66. 紫金矿业 (601899.SS)
-- [紫金矿业首次回购A股441.2万股 支付约1亿元约占计划下限5%](https://news.google.com/rss/articles/CBMi2gJBVV95cUxOQWNvNjJmSkVEOUE4Vm1EbkJaSzF1c0NnZXg0aHVXWTZsZVotOUVBOFdOOEJ6MHBQUmVYUkpObTVvVmNsU3lnNjdOR1dzUmVNMG01X0tlTm1MUGZ0S29NUVA2N1l2NWV4Ylk0YnBwQTlSU2tsLXpTN0RNTktDWVA3U3FfWVNoTFZRdHU5bHdSVmhoN3NwZGMydDNKRnotcmpGY2dZUzI4UEJjYlJOZDMyWC1kY3RKNGxqdDNndlBKRjVpUl9wMGN4d3BYd1RVQVdJMC1INUVfcGpKQ3BsSWszRlpfcU9QN1QtWHg3enNDS0FVTGx5S0lDR3pBOGtSZlZjM3NVcTdUeWIzS1lnT2szZ2FHaHdmSWtQZ2d4a0tjbUswTGJOMWF2ZFM5b3ZOQU41WGttNHR4aExHM2xEcEhpZ0M1YWZhODdCY2FSWVFvaDZmbHBYU2FlVjRR?oc=5) — Minichart · 2026-11-22
-  公司启动首次A股回购，耗资约1亿元、约占回购计划下限5%，属明确列示的回购类重要公司行为，向市场传递管理层对估值的信心。
-- [金价迎七连跌 失守3800美元！多数黄金资产创年内新低](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9TQlhpOU5lMkxWZDd2Smp5dHViSDJrRnF1TmRwdVNPZ2kxb052WElvbzhhUXJKY2Q4V09UbnRnVnh5SXRlOGs4YQ?oc=5) — 财联社 · 2026-11-22
-  国际金价连续第七日下跌并失守3800美元、黄金资产创年内新低，直接冲击以金矿为主营的紫金矿业盈利预期与估值。
+- [金价迎七连跌 失守3800美元！多数黄金资产创年内新低](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9TQlhpOU5lMkxWZDd2Smp5dHViSDJrRnF1TmRwdVNPZ2kxb052WElvbzhhUXJKY2Q4V09UbnRnVnh5SXRlOGs4YQ?oc=5) — 财联社 · 2026-12-09
+  国际金价连续七个交易日下跌并跌破3800美元关口、黄金资产创年内新低，作为金铜矿业龙头，金价下行将直接压制公司黄金板块盈利与估值，属重大宏观行业冲击。
+- [紫金矿业(02899)12月9日耗资约3435.92万元回购140万股A股](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQSl9ybmFsT2hkb1FUdkVJT0dMMFh6QkVlb1F0eVNpTG0wSW91eFJjbGQtcDItbjNLeEpjTktXOHEzX1VBQk1PWjBYWGU2YVVBRzhaZENPZkF2bnZnbjF3VQ?oc=5) — 证券之星 · 2026-12-09
+  公司斥资约3435.92万元回购140万股A股（用于员工持股计划或股权激励），体现管理层对当前估值的信心并推进激励机制，同类回购报道已去重。
 
 ## 67. 三一重工 (600031.SS)
-- [三一重工推进股份回购释放积极信号](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdkM3d2lPbFBxMGdFRVB5dXQ1VVI1UERScnBUZ09qUG5BSjRaejRiSXFsbDBGZDdsbVZPekV3RG8xTWo4T0tZYlJSeFRSTndqNjdJc3dzcExtaGhodUpaVjZ1MUZ6ZXk0czlCTXRpdlAyMEllemp3UVpnNUZSZWoySG4wMG5yYzREQUh0TzFscw?oc=5) — 21财经 · 2026-11-22
-  公司持续推进股份回购，属重要公司行为与股东回报举措，向市场传递管理层对自身价值的信心。
+暂无重要新闻
 
