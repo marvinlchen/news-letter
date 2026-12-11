@@ -1,32 +1,24 @@
-# 每日专业 Topic 新闻：2026-12-10
+# 每日专业 Topic 新闻：2026-12-11
 
 > 生成模式：`codebuddy`。新闻链接可能受订阅或付费墙限制。
 
 ## 宏观经济 Top 3
 
-### 1. 美联储加息以抑制持续通胀
+### 1. 王毅呼吁通过对话解决中欧贸易分歧
 
-- **原标题：** US Fed hikes interest rate to tame persistent inflation - China Daily Global Edition
+- **原标题：** Wang Yi calls for dialogue to resolve China-EU trade differences - China Daily Global Edition
 - **来源：** China Daily Global Edition
-- **发布时间：** 2026-12-09T19:12:12+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxPLU1XUjFiTjFRZmwwZmdrNXpOclBUcUtUVDR4ZnZ0REJHejh3UzhGRlRTazdXSURYNW82Z1NxSUREcEdNRnJYdEp2ckNVeEtkMi01RlFIbjhJYmgxUEFPc0lKVGVaaFBQOGRNMlc2TlhyYWF4Y19JUnFZeW11M3h0VkR3?oc=5)
-- **摘要：** 美联储宣布上调利率，以抑制持续存在的通胀压力。加息通过提高借贷成本为经济降温，对全球资本流动和资产估值具有外溢影响，是观察货币政策走向的重要信号。但候选信息未说明本次加息幅度、新的目标利率区间及决策投票分歧，这些细节仍不清楚。
+- **发布时间：** 2026-12-10T16:00:19+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxOZUZZd0FwTkRqYXNHU21qRFlvakdITVl4elRxT1NVaXZVekk2blNwYUQyRU9RamJaQWJoNzNSWmd4ck9pMHNDUUpTblZ6dmdpRmd4bFA5eURXR0dZRk8xbUdXQXV0clpRc25XVXVJbzk0amhwRUZ5SDR4SUdCOWt3WG5R?oc=5)
+- **摘要：** 据中国日报全球版报道，王毅呼吁通过对话方式解决中国与欧盟之间的贸易分歧，报道发布于2026年12月10日。现有信息仅包含这一标题，未说明对话的具体形式、涉及的贸易领域与分歧焦点，也未提及后续安排及双方回应，相关细节仍不明朗。
 
-### 2. 美国11月核心CPI同比上涨2.9%，符合预期
+### 2. 跨国企业起用在中国历练的高管担任全球增长要职
 
-- **原标题：** 美国11月核心消费者价格指数（CPI）同比增长2.9%，预估为2.9% - 每日经济新闻
-- **来源：** 每日经济新闻
-- **发布时间：** 2026-12-10T13:31:00+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZRGR1NmZVVlUwOG1ZNHg4ZkxnUGpMQzlrOGZLcUhQNng5UGRsQU90MUgxb1pSMjA1UlRjRGVBZ25nWWEwNlVpc1RyazlsZzZOeG5CNnlQMjhWNzNGaHhhbVZSUVZfQQ?oc=5)
-- **摘要：** 美国11月核心消费者价格指数（CPI）同比增长2.9%，与市场预估的2.9%持平，显示核心通胀读数符合市场预期。该数据是观察美国物价走势的重要参考，其表现通常影响市场对货币政策路径的判断。不过候选信息未提供环比变化、整体CPI水平以及各分项详情，这些具体内容仍不清楚。
-
-### 3. 11月通胀放缓，2027年经济复苏有望加快
-
-- **原标题：** Inflation eases in Nov; recovery to pick up in '27 - China Daily
-- **来源：** China Daily
-- **发布时间：** 2026-12-10T01:48:29+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE5iWGFQS1JwRE5FYWE1RUxNTEhuZzNndnZ6YUZ4dVJlLUROZElKbm5jLUNBZW9HZDFKMTZOY3dTejE0OWlWOUZXaHFTcWZ5NjRYS0FFOEFUMVR1bmJmNk9mbmtabV9aNjI0YXRYajhXdlhaZ1NCM2dpQngtV2Z4QQ?oc=5)
-- **摘要：** 据报道，11月通胀有所放缓，同时经济复苏预计将在2027年加快，释放出物价压力缓解、增长动能有望增强的信号。通胀回落与复苏预期共同构成对经济前景的判断依据，对政策空间和资产估值具有参考意义。但候选信息未说明所涉经济体、通胀放缓的具体幅度及复苏预测的依据，这些细节仍不清楚。
+- **原标题：** Multinationals tap China-honed execs for global growth roles - China Daily Global Edition
+- **来源：** China Daily Global Edition
+- **发布时间：** 2026-12-11T02:00:57+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxNMlRXTENnMDQ3Q1RaSFk2TTExSEhQMFhjTzg4aXotMGxHTEwyc09ZbHFWX2V3UWZHTUJmVVlTMkpxbG9reDcwbG96TF8tWkd4ejRuNEVoM1ZLc2s5cWJ3ZzNIYmUwNnBVaWRhYzhrYzRsWnlZUVI4LUE0YzgtdG8zUlBB?oc=5)
+- **摘要：** 据中国日报全球版报道，跨国企业正起用在中国市场历练过的高管，担任全球增长相关职务，报道发布于2026年12月11日。现有信息未说明涉及哪些企业、具体任命与岗位，也未解释这一做法背后的原因或影响，相关细节仍不清楚。
 
 ## 航运 Top 3
 
@@ -38,21 +30,13 @@
 
 ## 股票市场 Top 3
 
-### 1. 港股中资券商股午后走高，A股新开户数回升
+### 1. Dalin Holdings涨逾3%，募资已全数用于偿还贷款
 
-- **原标题：** Hong Kong Stock Market Watch: Chinese securities stocks rise in afternoon session amid recovery in new A-share account openings; institutions highlight current excess return opportunities for leading brokerages - Moomoo
+- **原标题：** Hong Kong Stock Market Alert | Dalin Holdings (01709) rises over 3%; proceeds have been fully utilized to repay all electricity and mining machine loans. - Moomoo
 - **来源：** Moomoo
-- **发布时间：** 2026-12-10T07:06:48+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc2tOMGJNRl9hdUJjMXd6VmVQZDlUVlE0dk5tNGVNRmVkakhqdUN3OG5mekNjQ0dGdDAwcEFqR2c0UU44TjUyUHR1R3lXNTlSODhkUkIwOGd1R2JmaEtIRzY5MlFFdVphd1ppNGRDWGhlcjU1SDVUUmJLUEVDRXZXRGJEdVpUR19iN1FkY3Y3VmJLNndyY3pCZmNWdGFkTFJjd01wOFc3YkdsUQ?oc=5)
-- **摘要：** 港股午盘交易中，中资券商股走高，报道将涨势与A股新开户数量回升联系起来，显示市场活跃度改善正向券商板块传导。有机构指出，当前龙头券商存在超额收益机会。不过候选信息未给出券商股具体涨幅、涉及个股及新开户回升的幅度，相关细节仍不清楚。
-
-### 2. 美联储决议后亚洲股市走高，AI板块上涨
-
-- **原标题：** Dow Jones Top Markets Headlines at 1 AM ET: Asian Stock Markets Rise Post-Fed as AI Gains | The ... - Moomoo
-- **来源：** Moomoo
-- **发布时间：** 2026-12-10T06:00:00+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMingFBVV95cUxQcFNOeGZxOVc1ZWFJN3VnRWFtZlZCQkU0T0NpRXZuZmZvbURtbWRaY294VENoU3Z3Rk5TbFlCUWFNUUZoZEtQRzNkM28tejBmZzB4V21lN2RPc29iZGFwbDNXZXJHV3RWWEtweWEzaWdpM2tWTFdXMWFLckRnS1RQWkVoN01qYk1FMUQ0Z0ZTTU1BekU2SUJlbTMydlZGQQ?oc=5)
-- **摘要：** 道琼斯市场头条显示，美联储决议公布后亚洲股市上涨，AI相关板块走强是推动因素之一。该信息表明市场情绪在政策事件后有所改善，科技增长预期对行情形成支撑。不过该条目属于新闻头条汇总，候选信息未给出各主要指数的具体涨幅、交易细节及个股表现，这些内容仍不清楚。
+- **发布时间：** 2026-12-11T02:37:11+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMipwFBVV95cUxPbFdmb1BSTE5ZUG9hTG9aQ0E5a3BoZjBleWVieEV2cW5WTHhpa0JhLXRxZFc4THI3MWxQdmVQZERWWHYzMzI2X2tBZWhNQzhxbG5FejFQYUFoMU1NQjN0eF9vWnNMZDBpai1zbEJvV1o2YVZMQ1VsUnBrZ0J0NFRYUlM1MlhWRzBrZXAtMlRQa2pla3haQ3lMZm40N1cySGQ4bF8zVTZZRQ?oc=5)
+- **摘要：** 据Moomoo港股市场提示，个股Dalin Holdings（01709）上涨超过3%，报道给出的原因是其募集资金已全部用于偿还电力及矿业机械贷款，报道发布于2026年12月11日。现有信息未说明涨幅的具体数值、成交情况或贷款规模，其他细节仍不明确。
 
 ## 科技产业 Top 3
 
@@ -68,13 +52,7 @@
 
 ## AI 前沿 Top 3
 
-### 1. PPIO举办Agentic RL闭门沙龙，聚焦沙箱稳定性
-
-- **原标题：** PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声
-- **来源：** 量子位 AI RSS
-- **发布时间：** 2026-12-10T06:13:21+00:00
-- **原文：** [查看原文](https://www.qbitai.com/2026/12/516318.html)
-- **摘要：** PPIO在深圳南山举办主题为「从模型训练场到真实世界：Agentic RL 的下半场」的闭门沙龙，探讨智能体强化学习后训练中的工程问题，强调沙箱环境的不稳定可能成为模型后训练的噪声来源。该活动聚焦Agentic RL落地过程中的技术挑战。候选信息未提供参会嘉宾、具体技术结论或发布成果，这些细节仍不清楚。
+当日候选新闻不足，未选出符合条件的报道。
 
 ## 国家新闻
 
@@ -84,29 +62,29 @@
 
 ### 中国 Top 3
 
-#### 1. 中国电动车拉动澳大利亚新车销量增长
+#### 1. 在华企业对欧盟营商环境信心创新低
 
-- **原标题：** Chinese EVs power Australia's new car sales - China Daily Global Edition
+- **原标题：** Chinese companies' confidence in EU business environment hits new low - China Daily
+- **来源：** China Daily
+- **发布时间：** 2026-12-11T15:30:26+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE9BeDVLeUNZRFE0elFvd3ZHazMtaDRORzF1aWozTVRXdXFnSkYzeUZ2TXlGZVlxbVJmQ3hURVdlTU50OE9DNXBpM3ZKdjlBV21Yc051elFadTJQQTA4STk4c0YwOTcyRGZEMzl4UUF3dWEyY1dNWURQVXlkZ2Fxdw?oc=5)
+- **摘要：** 据中国日报报道，中国企业对欧盟营商环境的信心降至新低，报道发布于2026年12月11日。现有信息未提供信心指数的具体数值、调查样本与时间范围，也未说明信心下滑的原因及可能对企业投资决策的影响，相关细节仍不明朗。
+
+#### 2. 王毅呼吁通过对话解决中欧贸易分歧
+
+- **原标题：** Wang Yi calls for dialogue to resolve China-EU trade differences - China Daily Global Edition
 - **来源：** China Daily Global Edition
-- **发布时间：** 2026-12-10T08:25:19+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxQUDgtbmwyUFZYMmhpUXM3SlJSTHgxaXRfNDZaTDQwZi0tN0ZXNWVWamdwZXg1UFNkUW1GUHI4TlI4anpuM2NuYjN5OWVhVGNYMDFSbl9HQnFpZ1gxZHJ3SjNDYTVtMmtrRDVvZXh1cTJ6S0haYS1iSDJoVTV5UVF4bWJn?oc=5)
-- **摘要：** 报道指出，中国电动汽车正在推动澳大利亚新车销量增长，在当地市场占据越来越重要的位置。这反映出中国车企在海外市场的竞争力提升，对行业格局和相关企业出口业绩具有影响。候选信息未提供具体销量数据、市场份额及涉及品牌，这些细节仍不清楚。
+- **发布时间：** 2026-12-10T16:00:19+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxOZUZZd0FwTkRqYXNHU21qRFlvakdITVl4elRxT1NVaXZVekk2blNwYUQyRU9RamJaQWJoNzNSWmd4ck9pMHNDUUpTblZ6dmdpRmd4bFA5eURXR0dZRk8xbUdXQXV0clpRc25XVXVJbzk0amhwRUZ5SDR4SUdCOWt3WG5R?oc=5)
+- **摘要：** 据中国日报全球版报道，王毅呼吁通过对话方式解决中国与欧盟之间的贸易分歧，报道发布于2026年12月10日。现有信息未说明对话的形式、涉及的贸易领域与分歧焦点，也未提及后续安排及双方回应，相关细节仍不清楚。
 
-#### 2. 港股中资券商股午后走高，A股开户回升提振
+#### 3. 中国在全球能源危机中保持韧性的路径
 
-- **原标题：** Hong Kong Stock Market Watch: Chinese securities stocks rise in afternoon session amid recovery in new A-share account openings; institutions highlight current excess return opportunities for leading brokerages - Moomoo
-- **来源：** Moomoo
-- **发布时间：** 2026-12-10T07:06:48+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc2tOMGJNRl9hdUJjMXd6VmVQZDlUVlE0dk5tNGVNRmVkakhqdUN3OG5mekNjQ0dGdDAwcEFqR2c0UU44TjUyUHR1R3lXNTlSODhkUkIwOGd1R2JmaEtIRzY5MlFFdVphd1ppNGRDWGhlcjU1SDVUUmJLUEVDRXZXRGJEdVpUR19iN1FkY3Y3VmJLNndyY3pCZmNWdGFkTFJjd01wOFc3YkdsUQ?oc=5)
-- **摘要：** 香港股市午后交易中，中资券商股走高，报道认为A股新开户数量回升改善了市场活跃度，从而带动券商板块表现。机构并称龙头券商当前存在超额收益机会。该动向对资本市场景气度和券商盈利预期具有参考意义。候选信息未给出具体涨幅、个股名单及开户回升幅度，这些细节仍不清楚。
-
-#### 3. 小米港股下跌1.5%
-
-- **原标题：** Xiaomi Stock Sheds 1.5% in Hong Kong - Moomoo
-- **来源：** Moomoo
-- **发布时间：** 2026-12-10T08:43:23+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ25rWjdxc1VmNnQ1WXIyTkh4MVR2MXZuek5tbjNDdFRiVncwWlRaNmZ3Q3pYMV94bkRSTmV6SWl1ZUVhZmpsemFkQ0J1RWdxb0YzWmZSVHdmOTIxMDRBNlFOd0lWSDRQZktSRHF2NDVjUFZkaWh4RnNxOWtaZXlGblZTdkE3MWVwTzhYaQ?oc=5)
-- **摘要：** 小米在香港股市的交易中下跌1.5%，出现当日个股走弱。这一跌幅为观察消费电子与科技板块情绪提供了具体数据点，对公司市值和投资者预期具有直接影响。不过候选信息未说明下跌的时间区间、触发因素以及同期大盘表现，相关原因仍不清楚。
+- **原标题：** How China remains resilient amid global energy crisis - China Daily Global Edition
+- **来源：** China Daily Global Edition
+- **发布时间：** 2026-12-11T02:22:00+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxPVFBkeEVFQmhTemNIUmUxTGdraDBGcVQ0dnJxYVN5SHlSeUkwVnpDYnExaXVVckNpTE8waWxYX25FMnBaS0NaN0M5QXlRQVM0WlRobzBNUkR5ejE3Q1hweFdwVlZqQ1Fqa19DN0dJRk5JU0ZfUFhnaUhtMDVZRG04VlBR?oc=5)
+- **摘要：** 据中国日报全球版报道，文章探讨中国在全球能源危机背景下如何保持韧性，发布于2026年12月11日。现有信息仅包含标题，未说明中国采取了哪些具体措施、能源供应的实际表现或相关数据，也未解释韧性的来源，具体细节仍不明朗。
 
 ### 美国 Top 3
 
