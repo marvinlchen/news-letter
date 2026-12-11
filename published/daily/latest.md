@@ -1,267 +1,261 @@
-# 每日专业 Topic 新闻：2026-12-10
+# 每日专业 Topic 新闻：2026-12-11
 
 > 生成模式：`codebuddy`。新闻链接可能受订阅或付费墙限制。
 
 ## 宏观经济 Top 3
 
-### 1. 美联储加息并释放继续加息信号，无视降息压力
+### 1. 特朗普称美中将延长明年1月到期的贸易休战
 
-- **原标题：** Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News
+- **原标题：** Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - AP News
 - **来源：** AP News
-- **发布时间：** 2026-12-09T22:52:00+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5)
-- **摘要：** 美国联邦储备委员会宣布上调基准利率，并暗示未来仍将进一步加息，尽管特朗普此前持续施压要求大幅降息。这一决定表明货币政策制定者将通胀风险置于政策考量核心，未迎合来自政治层面的降息诉求。加息将推高房贷与汽车贷款等融资成本，市场正密切关注后续政策路径与通胀走势。
+- **发布时间：** 2026-12-10T16:55:00+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5)
+- **摘要：** 据美联社报道，美国总统特朗普表示，美国与中国将延长原定于1月10日到期的贸易休战协议，他准备与中方举行会晤。此举有助于缓解两国紧张贸易关系，但延长的具体期限、协议条款及双方后续安排尚未披露，相关细节仍不明确。
 
-### 2. 美国通胀率维持在3.7%，物价上涨遍及经济各领域
+### 2. 美国通胀仍处高位 汽油价格回落带来部分缓解
 
-- **原标题：** US inflation lodged at 3.7% as price rises pulse across American economy - Financial Times
-- **来源：** Financial Times
-- **发布时间：** 2026-12-10T13:30:53+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMihAFBVV95cUxPY2QxTVdjc1gxdkJfSE83a2NEMmhZcmhCNXJ1aWp0cUVDV2czZnMwVlp5bTkyQkI5TnRTdEtHdjIzNGtBN1RKSUJ4Znl1cGVuSlFjT1pQeUdJOWlWYVBlQ2dubm9LbUZ3UXNoa29LaXdpS202X3piU1JpejdEQi1MXzl3cFQ?oc=5)
-- **摘要：** 金融时报报道，美国通胀率维持在3.7%，物价上涨压力已扩散至美国经济的多个领域。这一水平显示通胀回落进程仍面临阻力，短期内难以明显缓解。持续的通胀可能影响家庭购买力与企业定价决策，并制约货币政策转向宽松的空间。市场将关注后续价格数据，以判断通胀是否形成持续回落趋势。
+- **原标题：** US inflation remains high, but lower gasoline prices offer some relief - Reuters
+- **来源：** Reuters
+- **发布时间：** 2026-12-10T20:30:45+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5)
+- **摘要：** 路透社报道称，美国通胀水平依然偏高，但汽油价格下跌为家庭和企业带来一定缓解。物价压力持续使美联储政策路径受到关注，而能源价格回落可能有助于压低整体通胀。报道未说明具体的通胀数值、汽油价格降幅及其对货币政策的潜在影响程度。
 
-### 3. 经合组织10月失业率维持在5.0%
+### 3. 英国经济10月停滞 整体增长仍具韧性
 
-- **原标题：** OECD unemployment rate remains stable at 5.0% in October 2026 - OECD
-- **来源：** OECD
-- **发布时间：** 2026-12-10T11:00:00+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHhYZWRKMFdsUlR2bml6SnllVjBiNERKOU4xTGNFdndsWENzRkk4QkVaX0hqMy1SN1ZXakJMR1FVb1YyZnVZeWZtUjAzcFRKSW9hZ1YzT0tTRno2dTZMVHhUb1lzSXZBS3MwbC1nVGstSVpfRkRHM09DNHd4YmRsS05EWVhqaDNyOEhNM1FvSm00blNSWEhYUWJySWJoaGstMWtXT09lM1hrdGg1RWU1a2ZB?oc=5)
-- **摘要：** 经济合作与发展组织公布，2026年10月其成员国整体失业率维持在5.0%，与上月持平。这一数据来自该组织官方统计，显示主要发达经济体就业市场保持基本稳定，未出现明显恶化。失业率持平意味着劳动力市场仍有韧性，但具体国家间差异与后续走势仍需结合更多分项数据观察，以评估经济动能变化。
+- **原标题：** UK economy stalls in October but overall growth robust
+- **来源：** BBC Business
+- **发布时间：** 2026-12-11T10:07:51+00:00
+- **原文：** [查看原文](https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss)
+- **摘要：** 英国广播公司报道，英国经济在10月未能实现增长，表现弱于分析师预期，不过整体增长仍被认为具有韧性。单月停滞或反映短期动能放缓，但尚不足以判断趋势逆转。报道未给出具体的环比数据、拖累增长的行业以及官方对全年前景的最新预测。
 
 ## 航运 Top 3
 
-### 1. 美国敦促船东承担更多风险以确保石油通过霍尔木兹海峡
+### 1. 国际能源署下调2027年石油供应反弹预期
 
-- **原标题：** US pleads with shipowners to take more risk to get oil through Strait of Hormuz - Financial Times
-- **来源：** Financial Times
-- **发布时间：** 2026-12-09T20:46:57+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMihAFBVV95cUxNczIwNnNpVDFuOXJOX3pBaFRfdHY4QWFBWVNybmx1am9BZFF1dmc4d1ZpSVR6U1dfTFNpMUtVbkZDODdRNXA1RzlvWk4wT19pUHhRS1hmNkpQZlRIWE9xQy1mdnBGTEtSQWwzR2RjcEtER2VNR2NRTk9mUDMza3d2eEpMbHk?oc=5)
-- **摘要：** 金融时报报道，美国正敦促船东承担更大风险，以确保石油能够经由霍尔木兹海峡运输。近期中东油轮遇袭事件令航运市场保持紧张，多家油轮公司对在该区域装货趋于谨慎，部分船舶甚至不愿接近。霍尔木兹海峡是全球石油运输的关键通道，运输受阻可能推高油价与保险成本，影响能源供应安全。
+- **原标题：** IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery - CNBC
+- **来源：** CNBC
+- **发布时间：** 2026-12-11T09:00:01+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMigwFBVV95cUxQUmNweFI3Z0tLTTNYRkgtLVQ1c1BOc28tU3d4aXJ3VGIxN3Q5NWlzd2x5enhaQmwxbW5wS2MtblpfMi1kdEhIbThFSDR1dXJzX19CbFlZWlVLa2pPeENsWlFlMl9xRzVHYzVxTUxEcG1HZ1lHQ3BvOHpJa1dieHVYeEtyTdIBiAFBVV95cUxQRVNleUpQWkFVeWZ5aEwybTVZYV90ZGx5VUx6N3gwQm9YTTYyQ3BRVFR2RUZ4dEFYVTkycDNjUVZHRm5WYU0yN2lKcVRNaHF2ZGtjemVOZFdFQ1lFLUcxclhidjV4MVdEX2VtTXFQUGNPTk5DX1ZpMU53SElpLVhJNXpkdG5OaDhW?oc=5)
+- **摘要：** CNBC报道，国际能源署下调了对2027年石油供应回升的预期，原因是油轮袭击威胁到供应的恢复。近期中东航线油轮遇袭加剧市场对供应中断的担忧，并使航运与保险成本上升。报道未说明国际能源署具体的供应预测数值、袭击事件细节及其对油价的量化影响。
 
-### 2. 美国国家运输安全委员会披露阻止油轮撞上游轮的细节
+### 2. 地中海关键港口恢复沙特原油装船
 
-- **原标题：** NTSB Details Frantic Efforts to Stop Tanker From Hitting River Cruise Ship - The Maritime Executive
-- **来源：** The Maritime Executive
-- **发布时间：** 2026-12-09T19:09:49+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0lEYl8xWkYtSTMyT0stckdTR19nUFJGclV6TDVtcDQzT1pMUFFBZ2RXREpDR3Jlc2dMc01RMTV2YWdNZ1cwMkdnbnpnLWFVOUZIVGg5Qm44M1ZudXBTdEhtd3RwR3l6V19mMDI4cG1GTmdwMTRPcHRCSmI5M2RGbjVCR2tBd2VpWUluVTRUbllzNWcyYUthTlVnSUtYOTlrbzdzcFF6Vk11eEdESC16T2lhbw?oc=5)
-- **摘要：** 美国国家运输安全委员会披露了一起险情调查细节：在一艘油轮即将撞上内河游轮前，相关人员曾展开紧张处置以避免碰撞。该事件凸显油轮在通航密集水域的操纵风险与应急响应重要性。调查结论有望推动对油轮航行安全、船员操作及航道管理的审视，虽具体原因尚待进一步说明，但已引发航运安全领域关注。
+- **原标题：** Oil Loading Resumes at Key Mediterranean Port for Saudi Crude - Bloomberg.com
+- **来源：** Bloomberg.com
+- **发布时间：** 2026-12-11T13:43:00+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMisgFBVV95cUxQWmNNUnRUX3JveTV0dk52VVlmRlBmV3k0UkdhWWpDM3UtOGtZRzEwRkdRc1NQNTRVWHdtRllaMk8td1pGdWt4dlQ0Zk5DRXlNczRNLTZOMkJ3Q1ZyQXRualdETk5JR1RuTzdRZWVGNjBLcjZPZGFBaE1ZdVN4MXFPYm9ZNWpPZTJleFNfTkJVN3VKaHlhVk1LUDR2bWx1R0Y2WU9Gem42MU1iMDJ6cnNyT3dn?oc=5)
+- **摘要：** 彭博社报道，地中海一处关键港口已恢复沙特原油的装船作业。该港口此前停装曾影响相关原油外运，恢复装船意味着这一航线的物流活动重启，有助于缓解市场对供应的部分担忧。报道未说明港口名称、停装持续时间、当前装船规模以及是否已完全恢复常态。
 
-### 3. 油轮与散货船建造规则大修推迟至2032年
+### 3. 市场因素令油轮东家迟迟不返霍尔木兹海峡
 
-- **原标题：** Overhaul of tanker and bulker construction rules pushed back to 2032 - Splash247
-- **来源：** Splash247
-- **发布时间：** 2026-12-10T07:10:00+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWVJsWTVVWVRzNEZwd0hZTTZxa0s0S1RmbmhocERFdWIxaTJwS05VVnd3eTRYaHVqdjBBdnFhWVJMMklVMXQtSi1vQkIxUDNqSlZDQ1JZcHdiNzVHZlB4TlpaWXFGWmxuMmZPaWRzbDV5cWhIWXQzbTI0bFNBQnVpUjdkM1ZyNjQyOE5faFh5bVo0emticlE?oc=5)
-- **摘要：** Splash247报道称，针对油轮与散货船建造规则的大幅修订被推迟至2032年。这一调整意味着航运业在相当长时间内仍将沿用现行建造标准，新规落地节奏放缓。对于船东与造船厂而言，推迟实施可缓解短期合规与改造压力，但安全与环保标准的升级进程也随之延后，其最终影响取决于后续规则文本的确定。
+- **原标题：** How market dynamics deter tanker owners from returning to Hormuz - Lloyd's List
+- **来源：** Lloyd's List
+- **发布时间：** 2026-12-11T06:33:26+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiowFBVV95cUxPWVNha3N6clVodHhFakNpdndZTWh0VG56WGd0RWtRS243ZmdRdERXT2RKMHlXVXE3aVN5Q1o4enppd1lyVnRjUEdZRnFTaEttaWY1aVFTM0NPMDNycTFEaEdTODZJWU9vdUV3ZDAyZU0yMU04SF9TZUQzMDF0VzQ1MElxZkczejg4WHBaYzZKN0YxVDJScFN3Qkt2RTZLaUVGS1Q4?oc=5)
+- **摘要：** 劳氏日报分析，市场机制正使油轮所有者不愿重返霍尔木兹海峡。尽管该航道重新开放，但风险评估、保险费用与运价等因素抑制了船东复航意愿，影响海湾原油外运。报道未给出具体的保费或运价水平，也未说明船东恢复通行的具体条件和时间表。
 
 ## 大宗商品 Top 3
 
-### 1. 雷普索尔、信实与ONGC接近签署委内瑞拉石油协议
+### 1. 俄炼油产量跌至后苏联低位 石油产量骤降
 
-- **原标题：** Repsol, Reliance, ONGC Close to Signing Joint Venezuela Oil Deal - Bloomberg
-- **来源：** Bloomberg
-- **发布时间：** 2026-12-10T14:23:22+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMlhlendNbVYyTUR2TV9fOFNuanB2anVudXBtWDc4bERITEVXRXEwdTc2QXU0aTIzS25qOVdOb1FSRjI0THI3ODNjNUhHaDk4MWhXdVlvMUNtdHlDeV9YeE5DcE1QOWp6XzZPcFJzakhIRlpuNkEzTldBMkVjdzZoNHRqY3dMWHlESk9EWTRTdjBJa0ZNMTZLOWFncVJzOS1uTklEd3BEU2RxSXBhNE5EMThIaw?oc=5)
-- **摘要：** 彭博报道，雷普索尔、信实与印度国有石油天然气公司ONGC接近签署一项联合开发委内瑞拉石油的协议。若达成，多家国际石油公司将共同参与委内瑞拉油气项目的开发，有望带动该国原油产量与出口回升。具体投资规模、产量目标与时间安排尚未披露，协议的最终落地仍取决于相关商业与监管条件的落实。
+- **原标题：** Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes - Reuters
+- **来源：** Reuters
+- **发布时间：** 2026-12-11T14:36:52+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5)
+- **摘要：** 路透社报道，受乌克兰袭击影响，俄罗斯炼油厂产量降至后苏联时代低点，石油产量随之大幅下滑。炼油与开采受冲击可能减少俄原油及成品油出口，进一步收紧全球供应。报道未披露产量下降的具体幅度、受袭设施范围以及对俄罗斯出口量的量化影响。
 
-### 2. 美国联邦审查指加州海岸项目对油气行业持敌对态度
+### 2. 美伊冲突缓和预期升温 油价跌至8月来最低
 
-- **原标题：** Federal review targets California coastal program and says state agencies are hostile to oil and gas - AP News
-- **来源：** AP News
-- **发布时间：** 2026-12-10T03:07:00+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRVVhTXBNd2U2VktzT184T2RrNlZWVnRfd2lRQ1pJYzNJMG1KMHFOMW1pMkVxTW84SV9YVDdCeEN0aWpJYTJSLUpUZWVYOWdOR05qcF9EX2g1LW0tNXIyOU5oVm9jRzU4SHlyNUl0UFhqNllNVGFKczh3eHgzUmlRb3JhMHFTTUUzS1h3dDJlSXNCZE1rOGpFM2hDcw?oc=5)
-- **摘要：** 美联社报道，美国联邦层面的一项审查将加州海岸管理项目列为对象，并指该州相关机构对油气行业持敌对态度。此举可能成为联邦与加州在能源开发监管上分歧升级的信号，牵动近海油气勘探与许可审批。审查的具体结论、后续措施及对企业投资的实际影响尚不明确，相关争议料将持续。
+- **原标题：** Oil price falls to lowest since August on US-Iran war peace hopes
+- **来源：** BBC Business
+- **发布时间：** 2026-12-11T13:53:36+00:00
+- **原文：** [查看原文](https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss)
+- **摘要：** 英国广播公司报道，由于美国与以色列方面的事态发展引发中东敌对局势缓和的希望，基准油价跌至8月以来最低水平。市场预期伊朗相关冲突可能降温，降低了对供应中断的担忧，从而压低油价。报道未说明油价的具体跌幅、所涉政治动向的细节以及后续走势判断。
+
+### 3. 国际能源署发布2026年12月石油市场报告
+
+- **原标题：** Oil Market Report - December 2026 - IEA - International Energy Agency
+- **来源：** IEA - International Energy Agency
+- **发布时间：** 2026-12-11T09:00:00+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMia0FVX3lxTE4tQXowWXFuNVBmRWE2anY5QkZaZFNFb2E3UmhHRUZTNEpFUVBGZzNnVFV6YUluczd3NE9qZFNyMmFDNlhQQTZwRnZsd0JDQXVGM0tVVzFacFQtVXBFYURMS25NQTVFM1RRNUVn?oc=5)
+- **摘要：** 国际能源署发布2026年12月石油市场报告。此类月度报告通常更新全球石油供需、库存与价格展望，是观察市场平衡的重要参考。不过候选信息仅包含报告标题，未提供其中的具体预测、供需数据或对油价的最新判断，报告的核心结论仍不明确。
 
 ## 股票市场 Top 3
 
-### 1. 美债10年期收益率小幅回落，股市抛售中资金转向避险
+### 1. 通胀高企冲击美股 标普跌2.9%道指挫1500点
 
-- **原标题：** 10-year Treasury yield ticks lower as investors move into safe havens amid equity sell-off - CNBC
+- **原标题：** The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - AP News
+- **来源：** AP News
+- **发布时间：** 2026-12-10T21:25:00+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYktIUm56NkhtckVsbk5fRUZqSHo1d1dXMjZ0dUxSdDMzNkJZNGdqU2xYRjV0dlRWMW5OVS1CcjVwT2E1Z0hyWkdyOHRTNVJQWUJkdGw4WTI5ZFhZbzQ1dDVqU19lazgwSjl6VmljbEFrN0tJUW0zeUtKdDB6aG5lelFoSFNvb0tZWUtQS2szOHZYZw?oc=5)
+- **摘要：** 美联社报道，由于通胀持续高企，华尔街遭遇大幅抛售：标普500指数下跌2.9%，道琼斯工业平均指数重挫约1500点。物价压力再度成为市场焦点，并加剧投资者对货币政策与经济前景的担忧。报道未说明当日纳斯达克指数表现及引发抛售的具体催化剂细节。
+
+### 2. 科技股抛售冲击全球股市 油价跌至数月低位
+
+- **原标题：** Tech sell-off hits global stocks and oil plunges to multi-month lows - CNBC
 - **来源：** CNBC
-- **发布时间：** 2026-12-10T09:21:26+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMib0FVX3lxTE9NRV91YzZfcWZnMDllYkw3Sm15blFYOGRHTThkSENXWFkydDkyV2hYTmNzMWRDb05hQWFjdFlWTE1DWU15cjBqa0FwcERQelhWYWV1MUwtUWhxSWwzR0J5NGx3Vk1RQlJUUkVlNDRCd9IBdEFVX3lxTE5Ua0R0TWtBRXNLVGZNV0s3YXNoVWZGanFuenJVRlJNY0J6WG0zSEZZdnlHVlk4MF9MRG5yMEd5SDV4LTM0RTNKNmtsSUxxMWRkZ0JkT1psblNjVzNRQnNfMG5RSFVUYlFKNFFUMXJ6TUoyNFEt?oc=5)
-- **摘要：** 美国10年期国债收益率小幅走低，因股市遭遇抛售之际投资者转向避险资产。收益率下行反映市场对风险资产需求减弱，资金流入国债推升价格、压低收益率。股市抛售的具体规模与触发因素在报道中未进一步说明，后续需关注避险情绪是否延续以及通胀与利率预期对债市的牵引。
-
-### 2. 英伟达股价上涨，此前提交延迟季报并下调黄仁勋薪酬
-
-- **原标题：** Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay - Reuters
-- **来源：** Reuters
-- **发布时间：** 2026-12-09T22:57:10+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3gzVjhzakNFVUhXYnEweWdoQWhXc2RESXU5SUFSLWtaOHBfYV9Lazh4Ymw1MXdxaFMyZTIybHhjdnNFYWdnOXhoUEdnREFmN2o2ZDR0ckhsMXhCbG55NnVjRVU1UWV5REtwUzExeTkwSTQ5MVdPNWVHS3hUM200cTZ1Z19yUHFYdGNhelh2VGhCdlZ3RTdReDdmNnE1Mk1XbUZQaWRxMUVuTDJ3MXRXd1RsMDItMl9DS2RheS1SaG5jQW5zN0E?oc=5)
-- **摘要：** 英伟达股价上涨，此前该公司提交了延迟的季度报告，并下调首席执行官黄仁勋的薪酬。股价上扬反映投资者对财报落地及公司治理调整的回应。报道未披露当日涨幅的具体数值，也未说明季度业绩的关键指标，后续表现仍取决于市场对业绩细节及高管薪酬调整动机的进一步解读。
+- **发布时间：** 2026-12-11T11:51:30+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiekFVX3lxTE1Yc3hYampWUnNyYW9NQzBkS003aUpMZndiWW1wT1prVmV2ZUxfVlNQYzhoY3hySFFIRndvWkNQMlllWF9jMTNndWNQektLdU1LSnVkUkxqdjVGai1ob3BSU2dqRnlzd3RRbGE5Ui1qVjJuVnVSUnBjakZ30gF_QVVfeXFMTVdvWXFXQjgyOXdzNWd3Z2dVR3JsREs2c0trcS0yNjBLZXQ2WmU3WWVsc19QVFdVN1EwcFlKZHRxVUY2cFFjYnBqQ2RJS3J6ZGV5TGtjbXFScURSeFA3MTNnMm9ESnJaUWNoU2tiM0JZUTNBdGtRT1lKcEpBdno3RQ?oc=5)
+- **摘要：** CNBC报道，科技股遭抛售拖累全球股市走低，油价同时跌至数月低点。科技板块领跌反映投资者对高估值与利率前景的谨慎情绪，能源价格下挫则与需求及地缘局势预期相关。报道未列出各主要指数的具体跌幅、领跌个股及推动本轮抛售的明确催化剂。
 
 ## 科技产业 Top 3
 
-### 1. 台积电公布2026年11月营收报告
+### 1. 英伟达拟出租而非出售Vera Rubin系统 遏制芯片流入中国
 
-- **原标题：** TSMC November 2026 Revenue Report|Taiwan Semiconductor Manufacturing Company Limited - TSMC
-- **来源：** TSMC
-- **发布时间：** 2026-12-10T05:30:23+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4WTI2Z2NnRWxSVTQ1ZFNoVTFIbGJLNmwtME9EZ2VjbExCOFYxMklBREJiejIzUVdwUlg1OTNWZy1odWh3ZXgyV2pYbEZtZw?oc=5)
-- **摘要：** 台积电发布2026年11月营收报告，披露这家全球主要晶圆代工厂的最新月度经营数据。月度营收是观察半导体需求与电子产业景气的重要指标，可反映先进制程与消费电子订单的变化趋势。报道未列出具体营收金额与同比变动，实际数值需以公司公告原文为准，市场将据此评估芯片需求的持续性与增长动能。
-
-### 2. 美国对华AI芯片管制冻结东南亚数据中心项目
-
-- **原标题：** US AI chip curbs on China freeze Southeast Asia data centre projects: sources - South China Morning Post
+- **原标题：** Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China - South China Morning Post
 - **来源：** South China Morning Post
-- **发布时间：** 2026-12-10T08:00:21+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMizAFBVV95cUxNbTQwaWgyNlJudy1qclVCNWRPbkw2bnB6bFFIdzVxUWRfaEhNdDBqNjNMd3MtbXVoZVJ0UmNmUGJ3LUtVTTBTcHRmdkNjRElRcU4ySzlaRXd6VkRzbi1YMWIwSEowT2w0aDEtb1VQQjdObGxwVkpObHFab2JMX1VYeFkwcld1Q1lGM1d4dl9PcVRBU3VFSlhwZ2JCdlU3Zko1aGhnNUhiNHFZSkNPbjZlYk1sVVhSU0pIZFpwWFotUk5fVER3UHl0aTZ5R0zSAcwBQVVfeXFMT2ltOS14ZVdxLWwwUEpTR1BjN0VpdHNYRjh1S3VKZmpwdGxIVEU2c3hPWkN0ZHN5bDJsOWlQa051d3N1a09mVlh5bDlNVTBSazE5cE9wS2hLNFpNNThHbTNyRGhqVUhOSUhMY2FXWHZDNThuRDVDRWtkalNFcjFfZnJvR3pPdXljRXVSSFVOVzZCTlc5Vks1bFBtTFp2ZE1iU0hHQzJEWkEyTXVCWXF4T2c2a3BLelpZaGo1UHd0cEhURS1HLWhHMXdoYWRr?oc=5)
-- **摘要：** 据消息人士透露，美国针对中国的人工智能芯片出口管制已导致东南亚多个数据中心项目陷入停滞。相关项目原依赖进口先进芯片建设算力，管制升级使设备获取受阻，凸显出口管制对区域数字基础设施投资的连锁影响。报道未说明涉及项目的具体数量与规模，实际冲击程度仍待进一步观察。
+- **发布时间：** 2026-12-11T05:10:11+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMivAFBVV95cUxOeV93WVBZYUhycVZWNnFDcllPUl8yZ0hSSkFzS3VOV2ZIX3gtdVgzY21YejItNlhxSVFhdjRYY21hamJlY3lrXzU0akZRZWVRcVpIbTltWllZZXEwMGNiaGNmQVp6OTJvb3JSTmwtVFYxeHQ3NWc2TGpXVzVUWVo5MWtXUkNPcFNiOWU4SVdSbDhZeHh1SC1idDZRWmc2WnMzcVpJV1JjUjdwZG0zM1hHWmFIT0VKaUNrMkI4UdIBvAFBVV95cUxPNlRWX0E2YXI2V1Y0eXJnSHd0bW8tc1NuSjJrdHFNWmFxejcwOFhaYlN0Y3RJVDU4cUVJZXdnVV9mdU9JMWhlYVl2cXpmTEdNekdHQlZwcXpjcHpyWF9DZUo3QXhNLTJIQzRGZzZUZmZ6eDJnbDRMeW0tcTZZTW45eDQ3cVV5UU1pXzdUR21kaUxXY1VJOHVmRFVqRy1mbVQtSS1kM3FxVmFqaFhjbnVQUnJTNk1MaEtZcVRvQw?oc=5)
+- **摘要：** 南华早报报道，英伟达计划以出租而非出售的方式提供Vera Rubin人工智能系统，以遏制芯片被转售或流入中国。此举反映美方对先进算力外流的管控趋严，可能影响相关产品的商业模式与客户获取方式。报道未说明租赁的具体条款、定价及该安排的生效时间。
 
-### 3. 樟宜机场集团遭网络攻击，约170万乘客数据被盗
+### 2. 美国失业保险网站遭网络安全事件冲击
 
-- **原标题：** Changi Airport Group hit by cybersecurity incident; personal data of about 1.7 million passengers stolen - CNA
-- **来源：** CNA
-- **发布时间：** 2026-12-10T09:20:00+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdUMyS2c4S0U4dTZoUER2ZHhTaE5MRGgycmt6TmQ2QXYzMlRzNHNoRG1MRnNzNGxEVDdsVjg5bjdYUjhLbUM3bzB0MXJwS01zN0tQcVBEeVphc2cyVEEyT1N3Y2l3SVdNdWxWektKNjVvNC1kSU9mcGwyLTdWeTl1c2NXd2RDU0tuU1ZET1dGR2tNTkJleTBZ?oc=5)
-- **摘要：** 新加坡樟宜机场集团遭遇网络安全事件，约170万名乘客的个人数据被盗。事件涉及大规模旅客信息泄露，可能引发对数据保护与航空业网络防御的关注，并带来监管调查与用户通知义务。报道未说明被窃取数据的具体类型、攻击方式及是否影响航班运营，相关影响范围仍待集团进一步披露。
+- **原标题：** US Unemployment Insurance Sites Hit by ‘Cybersecurity Incidents’ - Bloomberg.com
+- **来源：** Bloomberg.com
+- **发布时间：** 2026-12-10T21:01:24+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQVJUc18tQWJoR040MWVMNFZnOHpDMUVIMTctaFRLNGV0cG43TDBZcmN5S1ZKN1FvQnpRNUY5RGtlZmVhOEk5cVFwemF0Wm9PN1AxSXJRazlkWDhESVFkTzNhc0Zhd0h0RXhqZUxhbzg3Yk9zSkJhTm1tdEpJTV9MMS1XQjlsMnVFamRxVFEtbHhWeTR0bHlRVDk3X3Zna1dfb18wNUI2aGp0U1FKTm9NODByMA?oc=5)
+- **摘要：** 彭博社报道，美国多个失业保险相关网站遭遇网络安全事件。此类系统承载大量个人与企业信息，事件可能影响申领服务的正常运行并引发数据风险。报道未说明受影响的网站范围、事件的具体性质、是否造成数据泄露以及官方的应对与调查进展。
+
+### 3. 巴西支持开征大型科技公司税 加剧美巴紧张
+
+- **原标题：** Brazil backs ‘big tech tax’, inflaming US tensions - Financial Times
+- **来源：** Financial Times
+- **发布时间：** 2026-12-11T15:15:22+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMihAFBVV95cUxQdGlvUW5Rd2ZXVThvQTJQMzRwTGdONFZOXzNZLVptTGllSFA5T2dWVDBLSTA0a1NuMlJqX01oMzNsTlo4emw2V1doWWNCRmFoR1RvNUZPV1FweThwb3hLek9mbEV0NTB0VnFEQ3dCazlXU0F5Z3Y5cEN5MUY2WVhpQ3otMTQ?oc=5)
+- **摘要：** 金融时报报道，巴西支持对大型科技公司开征新税，此举可能加剧与美国的紧张关系。该税项被视为巴西寻求税收公平与监管自主的举措，却触及美方对数字贸易及本国企业利益的关切。报道未说明具体税率、适用范围、立法进度以及美方可能采取的回应措施。
 
 ## 消费 Top 3
 
-### 1. 美国11月零售销售继续增长，感恩节周末客流创纪录
+### 1. 创作者带动TikTok Shop黑五销售额达10亿美元
 
-- **原标题：** CNBC/NRF Retail Monitor Shows Sales Grew Again in November as Thanksgiving Weekend Saw Record Turnout - National Retail Federation | NRF
-- **来源：** National Retail Federation | NRF
-- **发布时间：** 2026-12-10T15:04:09+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNjljQmM2dnI1bGVMQ0RERFJGLWJoZWd2d3UzdTBxakYtVU42YWJGX3p5WFA2Y0VNXy1YTTd6R3NHcnBBM0dTV29mYV9zY051RGZLWTY5c0o1Z0dxTDVHX1lZZDFISnROZmNMRnpwbzY4TThJZ0JHMm8yZ2dyMjFOWFR5VGdOOENzeXV6TWRMYnNTUzg1LVpMM3RoNmFYY2JvX0lYVE9DN1JSOHpIRmVZVmNadDB3UWQzUER4R3dRY3h2bDFlaGFmcm1naFRQeFYyVHNIbmVvemFyV1ppLXc?oc=5)
-- **摘要：** 美国全国零售联合会与CNBC联合监测显示，11月零售销售继续增长，感恩节周末客流量创下纪录。数据表明假日消费旺季开局强劲，反映消费者支出仍具韧性。报道未给出销售额的具体增幅与品类细分，实际增速需以监测口径为准，后续表现将取决于促销力度与消费者信心变化。
+- **原标题：** Creators drive $1B in sales on TikTok Shop during Black Friday campaign - Marketing Dive
+- **来源：** Marketing Dive
+- **发布时间：** 2026-12-10T18:17:46+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcjZmNUNpUUo4c3BId0xlT1VzbW41cmFxY3psUGlzdjdFblAySnBXS1VTT04xNmZ3aXhLeFlOZEp3a2tCV2wxRmxINmdYbnJHUmNxb3dqc1NMczVPaUl1MWFJRUotSVgwbUtrYmktWkJld2w3OHJpdzhmaUUzSVJleE9YUEhlb1lOQURwT1k5SEdITTJsR3FwN2VR?oc=5)
+- **摘要：** Marketing Dive报道，在黑色星期五促销期间，内容创作者为TikTok Shop带来约10亿美元销售额。这显示直播与达人带货正成为电商重要增长引擎，并挑战传统零售的促销格局。报道未说明参与创作者数量、客单价、具体热销品类及该数据覆盖的市场范围。
 
-### 2. 英国《金融时报》：中国奢侈品繁荣期已结束
+### 2. 劳氏将在沃尔玛电商平台销售家电
 
-- **原标题：** China’s luxury boom is over - Financial Times
-- **来源：** Financial Times
-- **发布时间：** 2026-12-10T11:19:08+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMihAFBVV95cUxNb0Z3VHRNUnZndWtKVjgtb2s2QlJXbGx1Y1c1YnpIYWlmamhyNUlsa1Q0M1o5TWFUWkpWQTYtelJXVGZvS3RSYlF5NzNRbktMb3BwZmFtNFY1Q3VVVW1HUjBNM0hfZ1p6bDNDellRbUZEWnBhT0NKYV9VaE9PVDl3M3dtX0U?oc=5)
-- **摘要：** 英国《金融时报》报道称，中国奢侈品市场的繁荣期已经结束。这一判断意味着曾快速扩张的中国奢侈品需求出现转折，可能促使品牌重新评估在华布局与增长预期。报道未提供具体销售数据或时间节点，结论依据与后续演变仍需观察。
+- **原标题：** Lowe’s to sell appliances on Walmart’s marketplace - Retail Dive
+- **来源：** Retail Dive
+- **发布时间：** 2026-12-10T17:45:39+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRXBjRVpKNTQzSDZxUGFLV1JwRDdQY21CZnBCamxWM1hHRHhZQlQ0YWV1Nks5S01QX3UyNExmSVF4OU8tbXdGWDZIZ3F3aUlmeTFFT0tXY29ldV91dG8xN0Y0WjZJbUJaNnc4ejhickU0U3ZyZm40WXNwT3lEQURqZHloUUdXdDl4dTdSaW1n?oc=5)
+- **摘要：** Retail Dive报道，家居建材零售商劳氏计划在沃尔玛的电商平台上销售家电产品。这一合作使劳氏借力沃尔玛的线上流量与物流网络，拓展家电销售渠道，也反映传统零售商加速线上布局的趋势。报道未说明上架品类范围、合作条款及对双方营收的具体预期。
 
-### 3. 中国11月乘用车出口飙升近43%，全年整车出口超1000万辆
+### 3. 监管机构称部分加油站汽油每升贵12便士
 
-- **原标题：** China passenger car exports soar nearly 43% in November as total vehicle exports surpass 10 million - AP News
-- **来源：** AP News
-- **发布时间：** 2026-12-10T07:27:00+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMikgFBVV95cUxPWFAtLVpqOTY0OVpYTnRVQVQtaTNxbDZZNmpULUpSZzBZdW5wOWlhenJvYlBfWnI3cUVGdzBFbGpOU3MtNG5GSG4yRHJfLTEyNjN6QWRsMzBwTlY5MlVSNDNkODdVMTRsYkxmZFpybW9Fc0hLWjg0Y3dYazlGcWxPcnZzWGdFbWg5TjR3UEQwNUxFZw?oc=5)
-- **摘要：** 美联社报道，中国11月乘用车出口同比激增近43%，全年整车出口总量突破1000万辆。数据反映中国汽车海外需求强劲，出口规模持续扩大，成为制造业与贸易的重要增长点。报道未列出分车型、分市场的具体构成，后续能否维持高增速仍取决于海外市场需求与贸易环境变化。
+- **原标题：** Drivers charged up to 12p more per litre for petrol in 'blackspots'
+- **来源：** BBC Business
+- **发布时间：** 2026-12-11T13:47:05+00:00
+- **原文：** [查看原文](https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss)
+- **摘要：** 英国广播公司报道，竞争监管机构指出，在零售商竞争较少的地区，加油站汽油价格每升最高多收12便士。这反映局部市场缺乏竞争推高消费者成本，凸显加强市场竞争监管的必要性。报道未列出具体受影响地区、涉及的加油站数量及监管机构拟采取的后续措施。
 
 ## Cloud Infra Engineering Top 3
 
-### 1. 英伟达投资的Nscale因资金紧张停工Anthropic数据中心
+### 1. 电网运营商称数据中心热潮或令德州电力需求8年增至三倍
 
-- **原标题：** Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters
+- **原标题：** Texas power demand could triple over next 8 years on data center boom, grid operator says - Reuters
 - **来源：** Reuters
-- **发布时间：** 2026-12-10T14:43:13+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5)
-- **摘要：** 路透社报道，获得英伟达支持的算力公司Nscale因资金紧张，暂停了为Anthropic建设数据中心的工程。事件凸显AI基础设施扩张对融资的依赖，资金链压力可能拖累算力项目建设进度，并影响相关企业的算力供应安排。报道未说明停工持续时间与项目受影响的具体规模，后续进展仍待观察。
+- **发布时间：** 2026-12-11T15:18:32+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5)
+- **摘要：** 路透社报道，电网运营商表示，受数据中心建设热潮推动，美国得克萨斯州电力需求在未来八年内可能增至三倍。这一增长给电网容量与供电可靠性带来巨大压力，也凸显人工智能算力扩张对能源基础设施的依赖。报道未说明具体的用电量预测、新增数据中心规模及电网扩容计划。
 
-### 2. Cloudflare被迫从比利时撤回1.1.1.1公共DNS服务
+### 2. BAAJA正式立法 改写数据中心开发规则
 
-- **原标题：** Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium - Cloudflare Blog
-- **来源：** Cloudflare Blog
-- **发布时间：** 2026-12-10T10:02:39+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Rc0ZnOFZKMVlGQVB4RGF6cDRabzNVQmhuTE5Yd1BkNG5CYlBkUEYzS1ZCQ0x2YTYwdG9TOXRyVGJuU055NWc1bGo3M3hucDhud0oxRGdaVHZtUFczNTJsbkUwOG85Zkh6?oc=5)
-- **摘要：** Cloudflare博客称，其1.1.1.1公共域名解析服务被迫从比利时撤回。事件涉及公共DNS服务在当地可用性的变化，凸显跨司法辖区运营网络基础设施所面临的合规挑战。报道未说明撤回的具体原因、时间及对当地用户的影响范围，后续细节与公司说明仍待观察。
+- **原标题：** BAAJA Is Law: Rewriting the Data Center Development Playbook - Data Center Frontier
+- **来源：** Data Center Frontier
+- **发布时间：** 2026-12-11T15:01:53+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiugFBVV95cUxObnFna3FHUTVpRVVPZnhJeFJWa0luSDBqdUlySHkxUnlhRVNqRHdJTi0wNkRBdGllbHN4cGVBRTk1Z1FTelRFS2RGcEg5cE43LXVyTnJlVWV5TV9QYjBPeWtXbDJ2UEVfOE5HLVE0TE5lLXctclNpUjFBcUVxSTJkTmJIbVM0M3g4cEpTaVdnU0x6LUx4ZTRqWDkwNUNFUTlNRGhtcVAyOUwyMVJrclNJVVZsVzNlMHpwWnc?oc=5)
+- **摘要：** Data Center Frontier报道，BAAJA已正式成为法律，并将改写数据中心的开发规则。新法可能调整项目审批、选址或环境合规等要求，从而影响数据中心建设节奏与成本结构。由于候选信息仅来自标题，尚不清楚BAAJA的具体条款、适用地区及对现有项目的实际影响。
 
-### 3. AWS推出英国半导体加速器，承诺2500万英镑云额度
+### 3. Digital Realty赛城数据中心动工
 
-- **原标题：** AWS launches UK Semiconductor Accelerator, commits £25m in cloud credits and specialized support - Data Center Dynamics
+- **原标题：** Digital Realty breaks ground on Cyberjaya data center - Data Center Dynamics
 - **来源：** Data Center Dynamics
-- **发布时间：** 2026-12-09T16:33:36+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ2dsdFhxMzRSZFZSUnB4dGR1aHZTb1E4My1jdTFxRmlBRnh0cTkzUG5jUlgyY0UxbjJGT3RFMXhvRGZYdmctbGRrZ1Bha0xFQm0zMVExUmpBN1k4LUVnRmx3Qm9EVldkQnBtcXhUSG80UTZVMTZJVmlWQ3VnUFlEblQwZk1jMVRaazNBSnJvOFhnMFhCLTJIRTlJbWI0b2dJdWE2emh6UmlWNTJ0MVB6al9BUUhhLXRnZlhqWDJCWDhodlh4VXdEcDR2Z2dWV1RodnF5Wg?oc=5)
-- **摘要：** 亚马逊云科技推出英国半导体加速器计划，承诺提供2500万英镑的云额度及专项支持。该计划面向半导体企业，希望通过云计算资源与技术支持助力英国芯片产业发展。报道未说明计划覆盖的企业范围、申请条件与实施周期，实际成效需观察后续落地情况。
+- **发布时间：** 2026-12-11T15:51:56+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMingFBVV95cUxNT2R5cnZkRDkzTXBmcFpCV2szdEo2RGNBMTRNekdsVUQwUUpPbEtKYXZYbDJLMVlLcm5NSkllb3VtZFlOQVBFX2tHcHpIOF9wTHdkc29JcklZNl84aWNOVXpfR2lRZjNuMGtUMUR6RHMxOVlKeGFOc0JBWlNTR0FXcWhQaU1OOFQyRjhxa3NnRy1mbHg1M2ItaDJES3k0UQ?oc=5)
+- **摘要：** Data Center Dynamics报道，数据中心运营商Digital Realty在马来西亚赛城为新数据中心举行动工仪式。该项目扩充电算基础设施容量，反映东南亚数据中心需求持续增长。报道未说明项目总投资、机柜规模、建设周期及完工后的客户或承载业务安排。
 
 ## AI 前沿 Top 3
 
-### 1. OpenAI推出面向企业的Dots AI智能体服务
+### 1. Anthropic更新对齐与人工智能研发风险评估
 
-- **原标题：** Dots for Business: AI Agents for Ongoing Work - OpenAI
-- **来源：** OpenAI
-- **发布时间：** 2026-12-10T01:51:09+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ZUnVhVVZFZUpUeTJnaE4zMkJ6ai1kdnEyNDdodEtIdzR4Q1lHcHdmTFdPM0VHOXJ5MndqdlN4NzgwNVFCcmo3RA?oc=5)
-- **摘要：** OpenAI发布面向企业用户的Dots AI智能体服务，定位于处理持续性工作任务。该产品的推出显示AI智能体正从概念走向企业级应用，可能提升自动化办公与流程处理的深度。报道未披露产品定价、可用范围及具体功能细节，实际能力与商业落地效果仍需通过后续使用反馈观察。
+- **原标题：** Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic
+- **来源：** Anthropic
+- **发布时间：** 2026-12-11T07:22:11+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5)
+- **摘要：** Anthropic发布对其8月风险报告中对齐与人工智能研发风险评估的更新。这类评估用于识别模型在对齐安全性和研发能力上的潜在危险，是公司安全管理的重要环节。候选信息仅来自标题，尚不清楚本次更新的具体结论、新识别的风险等级及相应缓解措施。
 
-### 2. 谷歌DeepMind发布AlphaFold Kinome，绘制细胞内部信号网络
+### 2. 谷歌DeepMind发布Gemini Transcribe系列模型卡
 
-- **原标题：** AlphaFold Kinome: Mapping the internal wiring of the cell - Google DeepMind
+- **原标题：** Gemini Transcribe 1 & Gemini Transcribe Live 1 - Model Card - Google DeepMind
 - **来源：** Google DeepMind
-- **发布时间：** 2026-12-10T13:59:55+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMijwFBVV95cUxPYVlKYklHVU9HX1Jkb1dKRFFLMjJrNlZtcjI5X01HYWFjOW5UMTFDQjdwMDRBNWhTaEJjOXVNbG1jaUZ2bUhzX0kxeWNzOTJidktTVWIyMFMxZU9tSEtQUnhxOEhibmZNLUVYUy1md2l3Z2JzZE1wTnVZVG0tOTQxVjdVaUNWamZxZzZORTdGRQ?oc=5)
-- **摘要：** 谷歌DeepMind推出AlphaFold Kinome，用于绘制细胞内部的信号传导网络。该工具将AlphaFold的蛋白质结构预测能力扩展到激酶组研究，有助于理解细胞内部运作机制并推动相关生物学研究。报道未提供模型的覆盖范围、精度指标或开放方式，其实际应用价值仍需结合后续研究评估。
+- **发布时间：** 2026-12-10T17:35:16+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMicEFVX3lxTE52QmZnMVJkYWw3ajBuX2NoTm9YX1RlV0FKU3lVbF9BckRyaGhrVEtZczBfN1dXYVA4WFhBc1M3Y25OVWJKYmxOY3V4cGthSGNHS3VSMVhfbXdCVDlHZ2p6VHdSa3FqQUo2SWJDMWM3QUg?oc=5)
+- **摘要：** 谷歌DeepMind发布Gemini Transcribe 1与Gemini Transcribe Live 1两款语音转录模型的模型卡。模型卡通常说明模型能力、训练数据与已知局限，是评估其可用性与安全性的重要依据。候选信息仅包含标题，尚不清楚两款模型的具体性能、支持语言及开放范围。
 
-### 3. 英伟达API上线Perplexity Decider v1.3模型
+### 3. OpenAI探索用人工智能重建分子结构
 
-- **原标题：** API Reference | Perplexity Decider v1.3 Model by Perplexity-ai - NVIDIA
-- **来源：** NVIDIA
-- **发布时间：** 2026-12-10T08:41:44+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMieEFVX3lxTE9rSGdHUTlDLUV1QldXWG5KOVBFUDFHSmp1bWNaejQzQ0g1QXR3NkFDZ2d2S0dLQV9hcmVpS2pIcVdUdmlObUFrZkplaHVkZG5wR3pqd2RETEhMWUJOMnk3QmdkM0FpbldYNTNCc1p3RDJvRVFyeHJRdg?oc=5)
-- **摘要：** 英伟达开发者平台上线Perplexity-ai的Decider v1.3模型接口文档，显示该模型已可通过API调用。这意味着新版本模型进入开发者可用阶段，便于集成到各类应用中。报道未提供模型的功能定位、性能指标与开放范围，实际应用场景与技术特性仍需参考官方文档进一步确认。
+- **原标题：** Reconstructing molecular structures with AI - OpenAI
+- **来源：** OpenAI
+- **发布时间：** 2026-12-10T20:31:06+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMieEFVX3lxTFB5YmVKS01iUlNfRFU4OFAzM1U2aVB1OVJTNTJuejZvdnR6ak1Hdm5pbjBvb2Fja29mbnN0eUlPbmJOOWs5ejBiWGx3QWJpbm9FUzFtQW9CV0x2V2ZTZjl5MTV1UTNoZ1lkYmJtMm9Mc1c2aUtHTjBRRg?oc=5)
+- **摘要：** OpenAI介绍利用人工智能重建分子结构的研究。将AI用于分子结构解析有望加速药物发现与材料科学等领域的进展，是人工智能赋能科学的重要方向。候选信息仅来自标题，尚不清楚所用方法、达到的精度、验证数据集以及是否已对外发布相关工具或成果。
 
 ## 国家新闻
 
 ### 新加坡 Top 3
 
-#### 1. 樟宜机场集团遭网络攻击，约170万乘客数据被盗
-
-- **原标题：** Changi Airport Group hit by cybersecurity incident; personal data of about 1.7 million passengers stolen - CNA
-- **来源：** CNA
-- **发布时间：** 2026-12-10T09:20:00+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdUMyS2c4S0U4dTZoUER2ZHhTaE5MRGgycmt6TmQ2QXYzMlRzNHNoRG1MRnNzNGxEVDdsVjg5bjdYUjhLbUM3bzB0MXJwS01zN0tQcVBEeVphc2cyVEEyT1N3Y2l3SVdNdWxWektKNjVvNC1kSU9mcGwyLTdWeTl1c2NXd2RDU0tuU1ZET1dGR2tNTkJleTBZ?oc=5)
-- **摘要：** 新加坡樟宜机场集团遭遇网络安全事件，约170万名乘客的个人数据被盗。事件涉及大规模旅客信息泄露，可能引发对数据保护与航空业网络防御的关注，并带来监管调查与用户通知义务。报道未说明被窃取数据的具体类型、攻击方式及是否影响航班运营，相关影响范围仍待集团进一步披露。
-
-#### 2. 新加坡Sea集团将投资逾12亿新元建设AI数据中心
-
-- **原标题：** Tech giant Sea to invest over S$1.2 billion in AI data centre on Jurong Island - CNA
-- **来源：** CNA
-- **发布时间：** 2026-12-10T12:00:00+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRVZwMV9JRVprcWRWUG1XTmNLc2pwNVpJLWh3LWpSTm5PTEljZmlWdktLa05qYS1XN0tlSHM3MlRod1NFN0xfM2N3TWtINUFaWVdjMkhDRXdiaTliLW9pWW9IRWdZZWVjdmZ2UFpLeTVHZjFTYV9LSzU1Y2xGNm1hTmtQQTJsd0hEM1E?oc=5)
-- **摘要：** 新加坡科技集团Sea将投资超过12亿新元，在裕廊岛建设人工智能数据中心。这笔大额资本开支显示企业对AI算力基础设施的长期投入，有望强化新加坡作为区域数字枢纽的地位。报道未说明数据中心的建设周期、算力规模与投产时间，项目对就业与产业链的实际带动仍待观察。
+当日候选新闻不足，未选出符合条件的报道。
 
 ### 中国 Top 3
 
-#### 1. 美国称将在G20会晤前延长对华贸易休战
+#### 1. 特朗普称美国将延长对华贸易休战
 
-- **原标题：** Trump says US will extend China trade truce ahead of G20 meeting with Xi - South China Morning Post
+- **原标题：** Trump Says US Will Extend Its Trade Truce With China - Bloomberg.com
+- **来源：** Bloomberg.com
+- **发布时间：** 2026-12-10T22:44:15+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5)
+- **摘要：** 彭博社报道，美国总统特朗普表示，美国将延长与中国的贸易休战协议。该安排有助于稳定双边经贸关系、降低企业不确定性，对供应链与市场情绪具有影响。报道未说明休战延长的具体期限、涉及的商品范围及双方是否就其他议题达成新共识。
+
+#### 2. 英国拟同意提高对中国电动汽车关税
+
+- **原标题：** UK to agree increased tariffs on Chinese EVs - Financial Times
+- **来源：** Financial Times
+- **发布时间：** 2026-12-11T05:00:30+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMihAFBVV95cUxNOFRGR2VJcjd4Tnd0cFdDSC1pM096S0xZV1E0UWsxbWctbW5acHhiXzBKZGlrU2NnY2ZqYlVKc0RIT1J2WEVUbUlFcTdqMy1rMXJlQ3hNZVhtaXVFd1d1RjVsbUYtR3pWQkV6anU3dWJGd1lCRGJJeFVjS2R0RlJCT1F3UDA?oc=5)
+- **摘要：** 金融时报报道，英国拟同意提高对中国电动汽车的关税。加征关税若落地，将影响中国车企在英国市场的价格竞争力与销量，并可能重塑欧洲电动车贸易格局。报道未说明提高后的具体税率、实施时间、适用的车型范围以及中方的回应态度。
+
+#### 3. 蔚来小鹏理想回应先进驾驶芯片供应担忧
+
+- **原标题：** Nio, Xpeng and Li Auto move to calm fears over access to advanced driving chips - South China Morning Post
 - **来源：** South China Morning Post
-- **发布时间：** 2026-12-10T15:44:45+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSGNDTndkZk9xMGlMb2dicGVlOVhNZ09lUXoxQjNYaFoyYm5nRFBaRC0wUC1EcGViLWg0RHI3MUFtX1p2YWhQTHVNYXFWYThtZWtBYm1lVnhUak05Ums5RVBTVm14dzhhTmc2QUpUOEdPaTdLd0lIYmVBNHhlRVdDVDc1ZlpNZFh6WDNWbmJNN3B2Z2ljNU81MDF5Q2N4bUtUN1MxbmVDN1lzZFk5TkE2cE9qcjVaY2NtUVhrWkIyLXNvOFl6RW1jTkNvNklvTVE2NGJ2bdIB1AFBVV95cUxOYm5GbkNPcmJaNVRFTmpQWnFKSGtDVDZwQzdZRUlLS3lrbWZKSlRMdjVkcEpsci1BZFNsRk1BdnVCdW1EaU9hSnNoVy1pRW9jV2hZZDU2T01YbkRQaUxCOUZMcmUxbXhfWmxHWU1BajVjWC15Um5PVlZnUFYyQ09oRl8yRHlQNk1BVDdWeTRac2NZMzA2Rl9QdU5vYXU0QUdtZVpCOFVIR2xDVXhoalNfdy11TEhJM0tXNDRYbS1DeTNqUFZYMXBFRndocHd6RTl6cTh1Wg?oc=5)
-- **摘要：** 据南华早报报道，美国方面表示将在二十国集团会议前延长与中国的贸易休战。贸易休战的延续有助于稳定双边经贸关系，降低关税升级风险，为市场与企业提供短期确定性。报道未披露延长的具体期限与协议细节，后续安排仍取决于双方会谈结果，实际影响需持续观察。
-
-#### 2. 香港金管局加息，主要银行跟随上调利率
-
-- **原标题：** Hong Kong Monetary Authority raises interest rate, major banks follow - Reuters
-- **来源：** Reuters
-- **发布时间：** 2026-12-10T05:46:45+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDhuNTcwSnhPaEVGVWxUbjRUVlRPa3dZLWFrUDU1MDIyTGdLTXlSWDRGNHhxem9DUnlOSy0wZmpYeUVDemxnSlpOSUZEMEpSY0xWWFBZNEp1M3JEYjJQRHZabTVkdkYyaDVPVTZ0eTdvY25CVHZTeHppRGhCbW5rc3NrdG9QUEl5WVVaOWdZWDN6SHY3elhWZEhyLVo0OVg2eWNIS2kwb1pSQ2JfeHE1ZVFqVWtscDQ?oc=5)
-- **摘要：** 路透社报道，香港金融管理局上调利率，多家主要银行随即跟随调整。由于港元与美元挂钩，香港利率走势往往跟随美联储政策，此次加息将影响本地融资成本与资产估值，并波及房地产与信贷市场。报道未说明加息幅度与银行调整的具体时点，后续影响需结合实际利率水平评估。
-
-#### 3. 中石化称中国石油需求出现创纪录下滑
-
-- **原标题：** Sinopec Sees Record Drop in Chinese Oil Demand After Iran War - Bloomberg
-- **来源：** Bloomberg
-- **发布时间：** 2026-12-10T04:18:00+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMisgFBVV95cUxPMzgwUFhsakVyRVBZenVfWGZZYXNlbjdadUFDMGlJakZwVTBJOHZFX2M1dXBCMkhhYlozNm42U21HSXlSb2o0a2VldVlod1lNUHd3UmptT056Z3dRSzlobE92RG1zZk9uVVFvT3FfT0hSbzEwRk9jbGhBbnZWVDlYMmJFNEt0aGpYS1JNV01JMjFCYjR5NHpleDNzMlpZWjdBMzkydkdLQWhkbk9oeElNcVdn?oc=5)
-- **摘要：** 彭博报道，中国石油化工集团表示，在伊朗战争之后中国石油需求出现创纪录幅度的下滑。需求骤降可能反映能源消费与经济活动的转变，对原油进口、炼化开工与国内能源市场构成压力。报道未给出下滑的具体数值与统计区间，后续需求能否回升仍取决于经济与价格因素。
+- **发布时间：** 2026-12-11T06:00:12+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUDVsWm13cnVjT2dtMTlxRWd5QkJ1YzFfbzJMRTBnNzZHazQyYTlST3paQ0lrT1c2MWlzTUJRNDZSMTFHcGpPRTA0Y1otWlpSVDRpWXBMUWhVTkpJcUV2UmdWNmVoVXhqbXhFTi00VE4tWFN3a2tUZFRQc2FqLThpYlVBN0k3anVJYUNoUW1NREJ5MWFrS2pWSTBjdkpJZW55WnN6WmlFa2dBcm5WQXpVV1pWWnIxbU8zZVl6WHR3cU0tdWpxSlNKN0F5bmlEY21MVFRUbmJhNHk5UdIB2gFBVV95cUxPTmxRc21EQzgwZHYzcnMwM3VYd1VMdzVrV285ZGdvM01aaWIwamhVWEN6MXRuTUt4cmp3aVRwTV9YdVpyWUFtTF9BUDUtX29yN056WHh0d2lYYUxzcXBQQi1LbEVKX3M2Sl9Gb2E4aXV3NV9QazhvdjFjV0Rfa0JmLXdVZGQ1Ni1zbnJHQXZMc2JHUE02UDRZMFpPZUE4MGpCc2MtLXRKSUt0MEV5UUQyRWJ0YnBISWlnR3ZuZzN2blp3RW5UYXcyWFpkd2FTTFFYdGNYUlNOUDRmQQ?oc=5)
+- **摘要：** 南华早报报道，蔚来、小鹏和理想汽车采取行动，缓解外界对其获取先进驾驶芯片的担忧。芯片供应关系到智能驾驶车型的产能与技术路线，三家车企的表态旨在稳定市场信心。报道未说明具体芯片型号、供应受限的原因以及各家公司采取的具体应对措施。
 
 ### 美国 Top 3
 
-#### 1. 美联储加息并显示鹰派政策预期
+#### 1. 通胀高企致美股重挫 标普跌2.9%道指挫1500点
 
-- **原标题：** Federal Reserve defies Trump with interest rate rise and ‘hawkish’ projections - Financial Times
-- **来源：** Financial Times
-- **发布时间：** 2026-12-09T21:48:49+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRjdrLXVuQjAzYzFtU1N0R0gwVWpMekZqWWxHdFdRVDRsQVI0d3FOeG9Mbmppa3BtOXJQdWt3bEhaU0ZKaHlUZi14YXFmb0xTaEprcTl5aUI5Y2IyYlk0Z2hiZHFCWGljdzJMQUlwc1ZQQThiNklfYzNXRHltU2NhUjY4cDc?oc=5)
-- **摘要：** 英国《金融时报》报道，美联储上调利率，并发布偏鹰派的经济与利率预测，未顺应要求降息的政治压力。决策组合表明政策制定者更担忧通胀持续，短期内降息空间受限。加息与鹰派预期将影响融资成本与资产定价，市场关注后续通胀数据是否支持进一步收紧。
+- **原标题：** The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - AP News
+- **来源：** AP News
+- **发布时间：** 2026-12-10T21:25:00+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYktIUm56NkhtckVsbk5fRUZqSHo1d1dXMjZ0dUxSdDMzNkJZNGdqU2xYRjV0dlRWMW5OVS1CcjVwT2E1Z0hyWkdyOHRTNVJQWUJkdGw4WTI5ZFhZbzQ1dDVqU19lazgwSjl6VmljbEFrN0tJUW0zeUtKdDB6aG5lelFoSFNvb0tZWUtQS2szOHZYZw?oc=5)
+- **摘要：** 美联社报道，受通胀持续高企影响，华尔街遭遇大幅抛售，标普500指数下跌2.9%，道琼斯工业平均指数下跌约1500点。市场担忧物价压力将制约货币政策空间并拖累经济。报道未说明纳斯达克指数当日表现、跌幅最大的板块及背后的具体触发因素。
 
-#### 2. 美国多州失业保险网站遭疑似网络攻击后瘫痪
+#### 2. 美国金融稳定监督委员会发布非银机构认定指引
 
-- **原标题：** Unemployment insurance websites down in several U.S. states after suspected cyberattack - CNBC
-- **来源：** CNBC
-- **发布时间：** 2026-12-10T05:02:28+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMivwFBVV95cUxOSUxfZ01rZklURUFXNmlsZHBpczVDcW9ZT0lTWEdiTlp3WVd3bzB5MEVCNmR2TjFieDdiME9PRGdLQkdhN1BVVjZvb0pzeXdveG5GQmU0TmxTb1hoSDBFUE41N1NkM1p5dXE3enh6VHdIVGFxRFNkZ1B4bTNRVEN5bURvMUNPQmFVQ3V2eGNEa3NOSDJtRzVOcEFZNTNRdWE4eFIxS0VJSWxndEJyWG5HWkhESnp4alpGWUR3RUtZd9IBxAFBVV95cUxObTE0T2x0OGJzU2JYZGZtNW9SVFo3bkZmRTBQQXdLVG1malRoc0JlX0gyTFZFU2Q0R3pmdkVXaE1kSVdJdndzWDFpSTZFUjlqcExlQlFBZDZmOWZnN2h0V1lfQjZIQ3ROUDdHdURjNTU0X3hQYndGME53TXR3NmVpOE1KRmhCemxoMW9iRjNzRlg5dW9YSUg5Vi1NYkl5Yk9HNmRhUjNZUDQ5RHF5UXQ5VjRGb0F3US1qN01sUGFBZU5BRlpx?oc=5)
-- **摘要：** 美国多个州的失业保险网站在疑似网络攻击后陷入瘫痪。事件影响民众申领失业救济的渠道，暴露公共就业服务系统的网络安全薄弱环节，可能引发对关键公共服务数字基础设施防护的审视。报道未说明攻击来源、受影响州的数量及服务恢复时间，相关调查仍在进行。
+- **原标题：** Financial Stability Oversight Council Issues Guidance on Nonbank Financial Company Designations and Releases 2026 Annual Report - U.S. Department of the Treasury (.gov)
+- **来源：** U.S. Department of the Treasury (.gov)
+- **发布时间：** 2026-12-10T22:30:00+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qYTlXd0duY19IY0VmY2ZvMmQyUkwzNmZELTdTVXM2QzRxZkFVdkxTeU90ajFEVE04a3JLeWdhTkw4Y0pETkNJYm1IdFlaZVRBbDNVaVluakFfdnNud0tJVVZn?oc=5)
+- **摘要：** 美国财政部旗下金融稳定监督委员会发布关于非银行金融公司认定的指引，并公布2026年度报告。该指引明确相关认定标准与流程，将影响非银机构的监管口径与合规预期。候选信息仅来自标题，尚不清楚指引的具体标准、适用对象范围及年度报告的核心结论。
 
-#### 3. 美国证交会提议现代化投资顾问记录保存规则
+#### 3. 美国监管机构出台最终规则 现代化银行资本框架
 
-- **原标题：** SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants
-- **来源：** SEC
-- **发布时间：** 2026-12-10T09:57:00-05:00
-- **原文：** [查看原文](https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel)
-- **摘要：** 美国证券交易委员会提议修订规则，现代化投资顾问的记录保存要求，并应对投资顾问、经纪交易商及其他注册机构使用非官方渠道沟通的问题。提案旨在使记录规则更贴合当前商业实践与技术能力。报道未说明评论期长短与规则生效时间，最终条款仍需经过征求意见程序确定。
+- **原标题：** Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system
+- **来源：** Federal Reserve
+- **发布时间：** 2026-12-10T16:45:00+00:00
+- **原文：** [查看原文](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm)
+- **摘要：** 美国联邦储备委员会等机构发布最终规则，对监管资本框架进行现代化改革，以维持银行体系的稳健性。资本规则的调整关系银行放贷能力、风险缓冲与盈利水平，对金融体系具有深远影响。候选信息仅来自标题，尚不清楚规则的具体资本要求、生效时间及适用的银行范围。
