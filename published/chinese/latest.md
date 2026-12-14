@@ -1,24 +1,16 @@
-# 每日专业 Topic 新闻：2026-12-13
+# 每日专业 Topic 新闻：2026-12-14
 
 > 生成模式：`codebuddy`。新闻链接可能受订阅或付费墙限制。
 
 ## 宏观经济 Top 3
 
-### 1. 中国计划2027年实施更积极有效的财政政策
+### 1. 中国谋划2027年经济工作重点，今年增长预计4.6%
 
-- **原标题：** China to pursue a more proactive, effective fiscal policy in 2027 - China Daily
+- **原标题：** China maps 2027 economic priorities following 4.6% growth projection this year - China Daily
 - **来源：** China Daily
-- **发布时间：** 2026-12-13T05:23:12+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE4xOExRZkRxb1cxbGxrOGNxTFRhMDBYM0I5d0NVMFJ4VlVfdlZPWTdfUkRTMk5sdmo3bVFFNzlSYkhrZmJYbE5qLVpBa0ZhakVPNkYxeU9GNDl1Rm82OGtjUHR5Y1JuR0RTMERXdUZHUlFkTDhtZEd2VWlxem9XQQ?oc=5)
-- **摘要：** 据中国日报报道，中国计划在2027年采取更加积极、有效的财政政策。报道未说明具体政策工具、财政赤字规模、支出重点领域、减税降费安排及实施节奏，也未提供政策出台的时间表与预期目标，相关措施的具体内容与影响仍有待更多信息披露。
-
-### 2. 企业期待更稳定的贸易关系
-
-- **原标题：** Businesses keen on steadier trade ties - China Daily Global Edition
-- **来源：** China Daily Global Edition
-- **发布时间：** 2026-12-12T23:57:16+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxPd3B6WE95T3k4VXd3QmN2amNnU084Qm1ZbFJxcG1ldnNJZ08xMld5ZmRYYlhWd0wzN0x1NUVJR0xxcXRjbzVEQ2o2cHN3TU90QWV1bV9LN0JfeXNwQmtaUHhMLW9LSTVYZ3d0Q3o3WUxBNVNXaU9EZ3R0VG0yc21hTGVB?oc=5)
-- **摘要：** 据中国日报全球版报道，企业界期待更加稳定的贸易关系。报道未说明相关企业的具体行业、所在地区与诉求内容，也未披露报道所依据的调查、事件或政策背景，贸易关系现状及企业关切的具体细节仍不明确。
+- **发布时间：** 2026-12-14T12:42:50+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE9mS3otV0hTVzhZMWN3bnphNkI3Sk13b3lwUl9MZjNTMkVnYmtIaTRHVVVGOFNwZU9zSEYtbWdfYjRSclNFdkwyWWl0ZkhaZU1hNTYxeFJfNVZSSDZ1Ri1BcGZPR3lzOEZtQzdCYWtvMDZ5NnJsdUVPRkpYakEwdw?oc=5)
+- **摘要：** 据中国日报报道，中国在今年经济增长预计达到4.6%的背景下，着手谋划2027年的经济工作重点。这一举措显示决策层在年度增长目标基础上提前布局来年经济政策方向，对市场预期和宏观政策走向具有参考意义。不过，候选信息未披露2027年具体优先领域、政策工具及官方表态细节，相关内容仍不明确。
 
 ## 航运 Top 3
 
@@ -42,13 +34,7 @@
 
 ## Cloud Infra Engineering Top 3
 
-### 1. Azure HorizonDB正式上线，内置向量检索与AI能力
-
-- **原标题：** Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库
-- **来源：** InfoQ 中文 RSS
-- **发布时间：** 2026-12-13T10:00:00+00:00
-- **原文：** [查看原文](https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj)
-- **摘要：** 据InfoQ中文报道，Azure HorizonDB正式上线，这是一款内置向量检索与AI能力的PostgreSQL数据库。报道未披露其可用区域、定价、性能基准、与现有数据库服务的差异及具体技术规格，实际适用场景与可用性仍不明确。
+当日候选新闻不足，未选出符合条件的报道。
 
 ## AI 前沿 Top 3
 
@@ -62,21 +48,21 @@
 
 ### 中国 Top 3
 
-#### 1. 中国拟于2027年推行更积极有效的财政政策
+#### 1. 中国谋划2027年经济工作重点，全年增长预计4.6%
 
-- **原标题：** China to pursue a more proactive, effective fiscal policy in 2027 - China Daily
+- **原标题：** China maps 2027 economic priorities following 4.6% growth projection this year - China Daily
 - **来源：** China Daily
-- **发布时间：** 2026-12-13T05:23:12+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE4xOExRZkRxb1cxbGxrOGNxTFRhMDBYM0I5d0NVMFJ4VlVfdlZPWTdfUkRTMk5sdmo3bVFFNzlSYkhrZmJYbE5qLVpBa0ZhakVPNkYxeU9GNDl1Rm82OGtjUHR5Y1JuR0RTMERXdUZHUlFkTDhtZEd2VWlxem9XQQ?oc=5)
-- **摘要：** 据中国日报报道，中国拟在2027年推行更加积极、有效的财政政策。报道未提供赤字规模、支出方向、政策工具与具体时间表等信息，相关举措将如何影响财政收支与经济增长，仍有待更多细节披露。
+- **发布时间：** 2026-12-14T12:42:50+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE9mS3otV0hTVzhZMWN3bnphNkI3Sk13b3lwUl9MZjNTMkVnYmtIaTRHVVVGOFNwZU9zSEYtbWdfYjRSclNFdkwyWWl0ZkhaZU1hNTYxeFJfNVZSSDZ1Ri1BcGZPR3lzOEZtQzdCYWtvMDZ5NnJsdUVPRkpYakEwdw?oc=5)
+- **摘要：** 据中国日报报道，中国在今年经济增长预计达到4.6%的背景下，开始谋划2027年经济工作重点，显示决策层在年度增长基础上提前确定来年经济政策方向。此举对经济增长路径、产业政策和市场预期具有指向意义。但候选信息未提供具体优先领域、目标数字及官方发布场合等细节，2027年政策的具体内容仍不明确。
 
-#### 2. 企业期待更稳定的贸易关系
+#### 2. 呼吁深化人工智能安全合作与治理
 
-- **原标题：** Businesses keen on steadier trade ties - China Daily Global Edition
-- **来源：** China Daily Global Edition
-- **发布时间：** 2026-12-12T23:57:16+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxPd3B6WE95T3k4VXd3QmN2amNnU084Qm1ZbFJxcG1ldnNJZ08xMld5ZmRYYlhWd0wzN0x1NUVJR0xxcXRjbzVEQ2o2cHN3TU90QWV1bV9LN0JfeXNwQmtaUHhMLW9LSTVYZ3d0Q3o3WUxBNVNXaU9EZ3R0VG0yc21hTGVB?oc=5)
-- **摘要：** 据中国日报全球版报道，企业界期待更加稳定的贸易关系。报道未披露相关企业的行业分布、所在市场与具体诉求，也未提供支撑该结论的调查或事件背景，贸易环境与企业关切的具体情况仍不明确。
+- **原标题：** Calls to deepen AI safety cooperation, governance - China Daily
+- **来源：** China Daily
+- **发布时间：** 2026-12-13T23:58:10+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE1Ea3ZMamZYVWg3dXc4dk1jVHlmdnhZWE8xazNqOUZreEpLMjRRLVNpdXU2SkNDWDBobDBtbmtxS2kxY2I5ellDSm5YZFlMNmpNTXFSSXFaVXdQUk9saWhFdlR1dGk5WGkyUGJ4UkpLWWlsa1hWR2U4alNjYllDdw?oc=5)
+- **摘要：** 据中国日报报道，相关方面呼吁深化人工智能安全领域的国际合作与治理。这一动向反映人工智能安全问题正受到政策层面关注，可能对未来监管框架和跨国协作产生影响。不过，候选信息未说明发出呼吁的具体主体、场合、涉及的国家或机构，也未披露具体治理主张与措施，相关细节仍不明确。
 
 ### 美国 Top 3
 
