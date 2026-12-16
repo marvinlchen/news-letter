@@ -1,16 +1,16 @@
-# 每日专业 Topic 新闻：2026-12-15
+# 每日专业 Topic 新闻：2026-12-16
 
 > 生成模式：`codebuddy`。新闻链接可能受订阅或付费墙限制。
 
 ## 宏观经济 Top 3
 
-### 1. 雄安新区年度外贸额首破千亿元
+### 1. 上海1至11月外贸进出口达4.89万亿元
 
-- **原标题：** Xiong'an's annual foreign trade surpasses 100 billion yuan for first time - China Daily Global Edition
-- **来源：** China Daily Global Edition
-- **发布时间：** 2026-12-15T10:22:38+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxOUUtBS2tmMFlzcmtlNUVMWXdFWS1YWndSOWJBQ3hSdWtlVzJhblFWUDM0NThZajN1NHRqd0Yya2R1Wnl2MGZVRGhzbUkwWkZJWGIwM3N4TnV0RkpHWHl6YmVSNmlXMXRtaVVXQUxMWHZoSGVBUG9EMWNVNHo2a3I0M0Rn?oc=5)
-- **摘要：** 据中国日报全球版报道，雄安新区年度外贸额首次突破一千亿元，为该新区外贸规模首次达到这一量级。报道未披露同比增速、主要贸易伙伴、商品结构或具体构成等细节。这一数据反映新区贸易活动已达一定规模，但其在全国外贸中的占比、增长驱动因素及后续走势，候选信息均未说明，具体影响仍有待更多数据确认。
+- **原标题：** Shanghai's foreign trade reaches 4.89t yuan from Jan-Nov - China Daily
+- **来源：** China Daily
+- **发布时间：** 2026-12-16T05:51:04+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE9DckdqVDBGZ0IyR2c3bG96OXdhZkhVazFRZm94MlhBLXpCb1Y2M0YxU0dRemtSekEta2p1N1RpWnhPczFVbTN6YkNUSXA2UlFaWW94NXJ2Q08wam1GUkhYaC1NWHVUMDJBd0ROd2ptcFFWWk5xUmN3VEdoMHFuUQ?oc=5)
+- **摘要：** 据中国日报报道，上海市今年1月至11月的外贸进出口规模达到4.89万亿元人民币。报道提供了这一累计数据，但未披露同比增速、月度变化、进出口结构及主要贸易伙伴等进一步细节，其具体增长动因尚不明确。
 
 ## 航运 Top 3
 
@@ -22,13 +22,13 @@
 
 ## 股票市场 Top 3
 
-### 1. 三部门出台十一项促消费措施，颐海国际涨逾百分之三
+### 1. 美光股价因85亿美元苹果订单上涨
 
-- **原标题：** Hong Kong Stock Market Watch: Yihai International (01579) rises over 3% as three departments jointly issue 11 measures to boost consumption; institutions overweight frozen and prepared foods. - Moomoo
-- **来源：** Moomoo
-- **发布时间：** 2026-12-15T06:46:52+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxOcE43NXA2RmhTb1gzc0k0a1phdTI0cTlPYVVDREtseU5RT1pOQUR5Z2IyV1hFX0RHRmRyLUVFTUVLbExabnNfYUhzbWtYSVN6clJYVUJIamE1dGQ0X1NxX0c2QTRmdmlFV2pPM04zdmNFRUZDOHRHa0ZWMDdoZTdsWXJHTGpfWWFJNEdaRV90eXVCT3VYQlZvd3pfdGNPaGtJLUNhc3JBQ2NuVDNOckE?oc=5)
-- **摘要：** 据Moomoo港股观察，颐海国际（01579）股价上涨逾3%。报道指出，三部门联合出台11项措施提振消费，成为该股走高的催化因素，同时机构对冷冻及预制食品板块维持超配立场。不过，报道未披露三部门具体名称、11项措施的详细内容以及该股当日收盘涨幅等数据，相关政策的实际落地效果与后续持续性尚不明确。
+- **原标题：** Micron Stock Rallies on $8.5 Billion Apple Deal. Memory Chips Aren't Just for AI - 富途牛牛
+- **来源：** 富途牛牛
+- **发布时间：** 2026-12-16T14:35:00+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMimAFBVV95cUxPLUxJN2ZjNWdFV0hWQ3ZDLWNTRFN0Q1I1cVdkak5PamI5TEszbkV1bTZidFlhSVhXMUx1MnY0eTVYSzZaR3dmZlFKdzhkb3g1OFV2OGJUUF9zY0NaTXBVdW5JUjRhc1NfRzVFaHNvSE0wVXZFeGpYZmRUZkVqblRuOFJIaVZvRE9rNzhIVVJ0eGlhX2JHX1Q1Qg?oc=5)
+- **摘要：** 据富途牛牛报道，美光科技股价出现上涨，主要催化因素是公司与苹果达成一笔价值约85亿美元的交易。报道强调，存储芯片的应用已不再局限于人工智能领域，此次订单凸显了非人工智能场景下的芯片需求。报道未披露股价具体涨幅及交易更多细节。
 
 ## 科技产业 Top 3
 
@@ -40,31 +40,11 @@
 
 ## Cloud Infra Engineering Top 3
 
-### 1. AWS重新推出Amplify，集成Postgres并支持智能体部署
-
-- **原标题：** AWS 重新推出 Amplify：集成 Postgres、支持智能体部署的全栈平台
-- **来源：** InfoQ 中文 RSS
-- **发布时间：** 2026-12-15T13:00:00+00:00
-- **原文：** [查看原文](https://www.infoq.cn/article/SwNNoNWJYP9vhbD8xSyW)
-- **摘要：** 据InfoQ中文报道，AWS重新推出Amplify全栈平台，新版本集成Postgres数据库，并支持智能体部署。这是AWS对Amplify产品线的再次调整，面向全栈开发与智能体应用场景。报道为摘要形式，未披露具体的功能细节、定价、可用区域或与旧版本的差异等信息，相关技术规格与上线安排尚不明确。
-
-### 2. Datadog自研PostgreSQL代理，整合多项流量管理
-
-- **原标题：** PgBouncer、HAProxy、Envoy 各管一段，Datadog 决定自己造一个 PostgreSQL 代理
-- **来源：** InfoQ 中文 RSS
-- **发布时间：** 2026-12-15T11:00:00+00:00
-- **原文：** [查看原文](https://www.infoq.cn/article/02XW3tgmkgrTXFYEdIsL)
-- **摘要：** 据InfoQ中文报道，此前PgBouncer、HAProxy与Envoy等工具在PostgreSQL的连接与流量管理中各管一段，Datadog决定自行开发一个PostgreSQL代理，以统一处理相关环节。报道未披露该自研代理的具体功能、性能表现、是否开源或上线时间等细节，其技术规格与后续推广安排尚不明确。
+当日候选新闻不足，未选出符合条件的报道。
 
 ## AI 前沿 Top 3
 
-### 1. DeepSeek首次确认用华为芯片训练模型并加码AI智能体
-
-- **原标题：** DeepSeek Trains Models on Huawei Chips, Steps Up AI Agent
-- **来源：** 钛媒体
-- **发布时间：** 2026-12-15T22:00:22+08:00
-- **原文：** [查看原文](https://www.tmtpost.com/8241990.html)
-- **摘要：** 据钛媒体报道，DeepSeek首次确认其模型是使用华为芯片训练的，并同时加码AI智能体布局。这是该公司首次公开确认采用华为芯片进行模型训练，涉及国产算力在大模型训练中的实际应用。报道未披露所用芯片的具体型号、训练规模、模型性能指标或智能体产品的细节，相关技术参数与后续计划尚不明确。
+当日候选新闻不足，未选出符合条件的报道。
 
 ## 国家新闻
 
@@ -74,21 +54,29 @@
 
 ### 中国 Top 3
 
-#### 1. 中国拟于2027年强化金融监管并加大风险防范
+#### 1. 沪深港通标的调整，多只A股12月21日起纳入
 
-- **原标题：** China to strengthen financial oversight, step up risk prevention in 2027 - China Daily Global Edition
+- **原标题：** Latest adjustment to the Shanghai-Shenzhen-Hong Kong Stock Connect lists: Kefa Development (600234.SH), Jinfang Energy (001210.SZ), and others included, effective December 21 - 富途牛牛
+- **来源：** 富途牛牛
+- **发布时间：** 2026-12-16T15:12:04+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbXFjcmV3UjdMdnlXazhOU01SV3pETjBhSVZDWWJ3dTRFbnBXQ3NmU2ltWWJMWkJmdjExdENNLW9yUFNFTTY0eVhoSUpGR1RvWUlsRFRpWENwdXk2QUpMR1dNR2cwdzZ1c2FINlJDNG5tR294T0sxYjh4SGJxOV9xZVFDY1AtQmRrTjJoQ0NKT2RKdkVHaHpRS2VXYlozU3VOZ1RnZjQ0bmZfRzlpVkE?oc=5)
+- **摘要：** 据富途牛牛报道，沪深港通股票标的名单迎来最新调整，包括600234.SH、001210.SZ在内的多只个股被新纳入名单，调整将于12月21日正式生效。纳入互联互通标的可提升相关个股对内地及香港资金的交易可及性，影响其流动性与估值。报道未披露被剔除的个股名单及其他具体调整内容。
+
+#### 2. 北京备案336项生成式AI服务，数字经济增7.7%
+
+- **原标题：** Beijing registers 336 generative AI services as digital economy up 7.7% - China Daily Global Edition
 - **来源：** China Daily Global Edition
-- **发布时间：** 2026-12-15T03:51:08+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxNY0JMU0g1Qzc2X2Q5RFV1RFpkdWJNVzJDSWd5SEJsX1JtS25Bck1BSGJ2T1gxejFSMVJLLUtlYkpZbFlkYi15NXhWRkR2Y004eE4taXpBbjR1dF9EVWFZZkNyVVgyMGdZU25xRnJ1cVd2Zkh3ang1Z2F0OU55c1poRlVB?oc=5)
-- **摘要：** 据中国日报全球版报道，中国计划在2027年进一步加强金融监管，并加大风险防范力度。此举指向金融领域的制度安排与风险防控，可能对金融机构合规要求、业务结构及资产估值产生影响。报道未披露具体政策措施、适用范围、实施时间表或监管部门分工等细节，相关安排的具体内容与影响程度尚不明确。
+- **发布时间：** 2026-12-16T09:21:29+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ2xKTHBaSW56Yk80Q3R5Y0phd0NwRzNCU0VFeHV3TFVYOVlMdkpvNmxWUFR6WmNtZzBWQ0k0Rm9vU3ZRYXV4ZGhHSWZEOTA1eW9PU2pBVkRpRDdGamRGMHJpUlpoMks0d1RUbE9kcGJaN0ZpMjRCa2t6VUlJUlIzRmh3?oc=5)
+- **摘要：** 据中国日报全球版报道，北京已登记备案336项生成式人工智能服务，同期数字经济规模增长7.7%。这组数据反映出北京在生成式人工智能应用落地与数字经济发展方面的进展，为观察国内数字经济与AI监管备案情况提供了具体参考。报道未披露统计区间及这些服务的行业分布等细节。
 
-#### 2. 雄安新区年度外贸规模首破一千亿元
+#### 3. 上海前11个月外贸达4.89万亿元
 
-- **原标题：** Xiong'an's annual foreign trade surpasses 100 billion yuan for first time - China Daily Global Edition
-- **来源：** China Daily Global Edition
-- **发布时间：** 2026-12-15T10:22:38+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxOUUtBS2tmMFlzcmtlNUVMWXdFWS1YWndSOWJBQ3hSdWtlVzJhblFWUDM0NThZajN1NHRqd0Yya2R1Wnl2MGZVRGhzbUkwWkZJWGIwM3N4TnV0RkpHWHl6YmVSNmlXMXRtaVVXQUxMWHZoSGVBUG9EMWNVNHo2a3I0M0Rn?oc=5)
-- **摘要：** 中国日报全球版报道，雄安新区年度外贸额首次突破一千亿元，这是该新区外贸规模首次达到千亿量级，反映其贸易活动持续扩张。不过报道未提供同比增速、主要贸易伙伴及商品结构等信息，该数据在区域外贸中的分量、增长来源及未来走势尚不清楚，仍需更多口径与数据加以确认。
+- **原标题：** Shanghai's foreign trade reaches 4.89t yuan from Jan-Nov - China Daily
+- **来源：** China Daily
+- **发布时间：** 2026-12-16T05:51:04+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE9DckdqVDBGZ0IyR2c3bG96OXdhZkhVazFRZm94MlhBLXpCb1Y2M0YxU0dRemtSekEta2p1N1RpWnhPczFVbTN6YkNUSXA2UlFaWW94NXJ2Q08wam1GUkhYaC1NWHVUMDJBd0ROd2ptcFFWWk5xUmN3VEdoMHFuUQ?oc=5)
+- **摘要：** 据中国日报报道，上海市今年1月至11月外贸进出口规模达到4.89万亿元人民币，是一个反映上海外贸体量的累计数据。报道未进一步披露同比增速、进出口结构及主要贸易伙伴等细节，外贸增长的具体动因尚不明确。
 
 ### 美国 Top 3
 
