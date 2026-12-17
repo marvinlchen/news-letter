@@ -1,16 +1,16 @@
-# 每日专业 Topic 新闻：2026-12-16
+# 每日专业 Topic 新闻：2026-12-17
 
 > 生成模式：`codebuddy`。新闻链接可能受订阅或付费墙限制。
 
 ## 宏观经济 Top 3
 
-### 1. 上海1至11月外贸进出口达4.89万亿元
+### 1. 中国经济增长率令金砖国家经济学家意外
 
-- **原标题：** Shanghai's foreign trade reaches 4.89t yuan from Jan-Nov - China Daily
-- **来源：** China Daily
-- **发布时间：** 2026-12-16T05:51:04+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE9DckdqVDBGZ0IyR2c3bG96OXdhZkhVazFRZm94MlhBLXpCb1Y2M0YxU0dRemtSekEta2p1N1RpWnhPczFVbTN6YkNUSXA2UlFaWW94NXJ2Q08wam1GUkhYaC1NWHVUMDJBd0ROd2ptcFFWWk5xUmN3VEdoMHFuUQ?oc=5)
-- **摘要：** 据中国日报报道，上海市今年1月至11月的外贸进出口规模达到4.89万亿元人民币。报道提供了这一累计数据，但未披露同比增速、月度变化、进出口结构及主要贸易伙伴等进一步细节，其具体增长动因尚不明确。
+- **原标题：** China's growth rate stuns BRIC economist - China Daily Global Edition
+- **来源：** China Daily Global Edition
+- **发布时间：** 2026-12-17T01:38:17+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxNcWgyZzAteVVORXd3Y1IwdmZYZ0ZtcWVlaC1ZTE1ESkZYOWhtTnVWbWtZNzFtRVVsa0Y2Y2NBZTVBNllXck9QWTE1RU9fVmZOZ1JydjJkQlNZbjN2T3d6VElkRHdDc2swUHNaUE9IcUlqVi1TaVoydm5wTGpiU2RuT3l3?oc=5)
+- **摘要：** 据中国日报全球版报道，中国经济增长率令一位金砖国家经济学家感到意外。报道未披露具体增速数值、该经济学家姓名及其评价所依据的时间区间，也未说明增长率超预期的原因与市场反应，相关细节仍不明确。
 
 ## 航运 Top 3
 
@@ -22,17 +22,17 @@
 
 ## 股票市场 Top 3
 
-### 1. 美光股价因85亿美元苹果订单上涨
-
-- **原标题：** Micron Stock Rallies on $8.5 Billion Apple Deal. Memory Chips Aren't Just for AI - 富途牛牛
-- **来源：** 富途牛牛
-- **发布时间：** 2026-12-16T14:35:00+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMimAFBVV95cUxPLUxJN2ZjNWdFV0hWQ3ZDLWNTRFN0Q1I1cVdkak5PamI5TEszbkV1bTZidFlhSVhXMUx1MnY0eTVYSzZaR3dmZlFKdzhkb3g1OFV2OGJUUF9zY0NaTXBVdW5JUjRhc1NfRzVFaHNvSE0wVXZFeGpYZmRUZkVqblRuOFJIaVZvRE9rNzhIVVJ0eGlhX2JHX1Q1Qg?oc=5)
-- **摘要：** 据富途牛牛报道，美光科技股价出现上涨，主要催化因素是公司与苹果达成一笔价值约85亿美元的交易。报道强调，存储芯片的应用已不再局限于人工智能领域，此次订单凸显了非人工智能场景下的芯片需求。报道未披露股价具体涨幅及交易更多细节。
+当日候选新闻不足，未选出符合条件的报道。
 
 ## 科技产业 Top 3
 
-当日候选新闻不足，未选出符合条件的报道。
+### 1. Gedu科技完成数百万人民币天使轮融资
+
+- **原标题：** Gedu Technology has secured millions of RMB in angel round financing. - eu.36kr.com
+- **来源：** eu.36kr.com
+- **发布时间：** 2026-12-16T18:53:00+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xZy1lQlkwaWpFLURHUmpESjZFSk51bndrVDdLeU5SZzh3M2Mwd2ZIb1BRbUNwd2RVYTVkaDVBYzd3dHdEblhoQ09YazA0dkhqZ0hvMTRhR084YlNJVjBtMw?oc=5)
+- **摘要：** 据36氪海外版报道，科技公司Gedu Technology完成数百万人民币天使轮融资。报道未披露本轮融资的具体金额、投资方身份、公司主营业务及资金用途，交易达成的背景与后续计划也尚不明确，更多细节有待进一步披露。
 
 ## 消费 Top 3
 
@@ -54,29 +54,29 @@
 
 ### 中国 Top 3
 
-#### 1. 沪深港通标的调整，多只A股12月21日起纳入
+#### 1. 监管就“幽灵”外卖业务处罚短视频平台快手
 
-- **原标题：** Latest adjustment to the Shanghai-Shenzhen-Hong Kong Stock Connect lists: Kefa Development (600234.SH), Jinfang Energy (001210.SZ), and others included, effective December 21 - 富途牛牛
-- **来源：** 富途牛牛
-- **发布时间：** 2026-12-16T15:12:04+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbXFjcmV3UjdMdnlXazhOU01SV3pETjBhSVZDWWJ3dTRFbnBXQ3NmU2ltWWJMWkJmdjExdENNLW9yUFNFTTY0eVhoSUpGR1RvWUlsRFRpWENwdXk2QUpMR1dNR2cwdzZ1c2FINlJDNG5tR294T0sxYjh4SGJxOV9xZVFDY1AtQmRrTjJoQ0NKT2RKdkVHaHpRS2VXYlozU3VOZ1RnZjQ0bmZfRzlpVkE?oc=5)
-- **摘要：** 据富途牛牛报道，沪深港通股票标的名单迎来最新调整，包括600234.SH、001210.SZ在内的多只个股被新纳入名单，调整将于12月21日正式生效。纳入互联互通标的可提升相关个股对内地及香港资金的交易可及性，影响其流动性与估值。报道未披露被剔除的个股名单及其他具体调整内容。
-
-#### 2. 北京备案336项生成式AI服务，数字经济增7.7%
-
-- **原标题：** Beijing registers 336 generative AI services as digital economy up 7.7% - China Daily Global Edition
-- **来源：** China Daily Global Edition
-- **发布时间：** 2026-12-16T09:21:29+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ2xKTHBaSW56Yk80Q3R5Y0phd0NwRzNCU0VFeHV3TFVYOVlMdkpvNmxWUFR6WmNtZzBWQ0k0Rm9vU3ZRYXV4ZGhHSWZEOTA1eW9PU2pBVkRpRDdGamRGMHJpUlpoMks0d1RUbE9kcGJaN0ZpMjRCa2t6VUlJUlIzRmh3?oc=5)
-- **摘要：** 据中国日报全球版报道，北京已登记备案336项生成式人工智能服务，同期数字经济规模增长7.7%。这组数据反映出北京在生成式人工智能应用落地与数字经济发展方面的进展，为观察国内数字经济与AI监管备案情况提供了具体参考。报道未披露统计区间及这些服务的行业分布等细节。
-
-#### 3. 上海前11个月外贸达4.89万亿元
-
-- **原标题：** Shanghai's foreign trade reaches 4.89t yuan from Jan-Nov - China Daily
+- **原标题：** Regulator fines short-video platform Kuaishou over 'ghost' food delivery operations - China Daily
 - **来源：** China Daily
-- **发布时间：** 2026-12-16T05:51:04+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE9DckdqVDBGZ0IyR2c3bG96OXdhZkhVazFRZm94MlhBLXpCb1Y2M0YxU0dRemtSekEta2p1N1RpWnhPczFVbTN6YkNUSXA2UlFaWW94NXJ2Q08wam1GUkhYaC1NWHVUMDJBd0ROd2ptcFFWWk5xUmN3VEdoMHFuUQ?oc=5)
-- **摘要：** 据中国日报报道，上海市今年1月至11月外贸进出口规模达到4.89万亿元人民币，是一个反映上海外贸体量的累计数据。报道未进一步披露同比增速、进出口结构及主要贸易伙伴等细节，外贸增长的具体动因尚不明确。
+- **发布时间：** 2026-12-17T11:28:28+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE9VdnNhWnFnaEZiYl8yb3B4UE9XRF9BQkNZUEtBLWV1MUlVVExmaDJpaGlWa2V2ZDBWeGUwNU5Bd0dndnYtOGRJdE1HLV9OZ2hMQ05LZWpCYW80ZEpVdTdLOUlybV9KelQ0MzdwRnpEQnZGOTZTRE9GdmdlbV9ZQQ?oc=5)
+- **摘要：** 据中国日报报道，监管部门因“幽灵”外卖相关业务对短视频平台快手作出处罚。报道未说明处罚机构、罚款金额、“幽灵”外卖业务的具体运作方式及违规认定依据，处罚发布时间与后续整改要求也尚不明确，相关细节有待披露。
+
+#### 2. 香港黄金交易所拟建500吨金库
+
+- **原标题：** Hong Kong Gold Exchange plans to build 500-ton vault - China Daily
+- **来源：** China Daily
+- **发布时间：** 2026-12-17T02:25:00+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTFBWMkNIN0pyZEtHZTR6NldTclVXbUJqUjNMLXZSTm0wTHBZeU01RTRVYll6M3FRMk9fTGxQVkdrMkNKejlMZ01HMjBfU1ctWEhacmdiNHUxRVd0T0FJeTd0NUwtVW9GeU9jS0J2Y0w2dnZvdmV6TDc4RGd4SXcxZw?oc=5)
+- **摘要：** 据中国日报报道，香港黄金交易所计划建设一座容量为500吨的金库。报道未披露该金库的建设成本、具体选址、动工与启用时间表，以及其服务范围和对香港黄金交易与仓储格局的影响，更多信息尚不明确。
+
+#### 3. 顺丰速运在仓库测试Morphi机器人
+
+- **原标题：** China's Top Express Delivery Giant SF Express Testing Morphi Robot in Warehouse
+- **来源：** 钛媒体
+- **发布时间：** 2026-12-17T19:55:05+08:00
+- **原文：** [查看原文](https://www.tmtpost.com/8244961.html)
+- **摘要：** 据钛媒体报道，中国快递物流龙头顺丰速运正在仓库测试Morphi机器人。报道称顺丰已与多家中国具身智能企业接触，探索不同技术路线，但未披露合作企业名单、测试效果、部署规模及商业化时间表，相关进展仍不明确。
 
 ### 美国 Top 3
 
