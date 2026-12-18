@@ -1,101 +1,5 @@
 {
   "listings": {
-    "60095956": {
-      "id": "60095956",
-      "price": 938000,
-      "area": 1001,
-      "beds": null,
-      "title": "91A Telok Blangah Street 31",
-      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-91a-telok-blangah-street-31-60095956",
-      "block": "91A",
-      "floor": "\u975e\u4f4e\u697c\u5c42",
-      "summary": "Renovated! In Prime Location surrounded by Lush Greenery & Amenities",
-      "agent": "Den Ng \u9ec4\u709c\u709c",
-      "floor_desc": "",
-      "listed_on": "10 Dec 2026",
-      "first_seen": "baseline",
-      "last_seen": "2026-12-17"
-    },
-    "500332820": {
-      "id": "500332820",
-      "price": 980000,
-      "area": 1022,
-      "beds": null,
-      "title": "80A Telok Blangah Street 31",
-      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-80a-telok-blangah-street-31-500332820",
-      "block": "80A",
-      "floor": "\u975e\u4f4e\u697c\u5c42",
-      "summary": "High Floor 4 Room Apartment at Telok Blangah Towers",
-      "agent": "Han Yang",
-      "floor_desc": "",
-      "listed_on": "6 Dec 2026",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-17"
-    },
-    "500327969": {
-      "id": "500327969",
-      "price": 1058000,
-      "area": 1001,
-      "beds": null,
-      "title": "70A Telok Blangah Heights",
-      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-70a-telok-blangah-heights-500327969",
-      "block": "70A",
-      "floor": "\u975e\u4f4e\u697c\u5c42",
-      "summary": "C.H.E.A.P! C.H.E.A.P! C.H.E.A.P!",
-      "agent": "Kenneth Yeo",
-      "floor_desc": "",
-      "listed_on": "9 Dec 2026",
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-12-17"
-    },
-    "500344743": {
-      "id": "500344743",
-      "price": 985000,
-      "area": 1001,
-      "beds": null,
-      "title": "70A Telok Blangah Heights",
-      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-70a-telok-blangah-heights-500344743",
-      "block": "70A",
-      "floor": "\u975e\u4f4e\u697c\u5c42",
-      "summary": "Cheap 4-Room HDB - Telok Blangah Heights",
-      "agent": "Quek Swee Khim Benjamin",
-      "floor_desc": "",
-      "listed_on": "10 Dec 2026",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-17"
-    },
-    "500318970": {
-      "id": "500318970",
-      "price": 1100000,
-      "area": 1001,
-      "beds": null,
-      "title": "90A Telok Blangah Street 31",
-      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-90a-telok-blangah-street-31-500318970",
-      "block": "90A",
-      "floor": "\u975e\u4f4e\u697c\u5c42",
-      "summary": "Rare! Stylish Renovation, Pristine Condition, Corner Unit, Convenient!",
-      "agent": "Foo Jen Huey",
-      "floor_desc": "",
-      "listed_on": "10 Nov 2026",
-      "first_seen": "2026-11-11",
-      "last_seen": "2026-12-17"
-    },
-    "500332789": {
-      "id": "500332789",
-      "price": 1008000,
-      "area": 1001,
-      "beds": null,
-      "title": "93A Telok Blangah Street 31",
-      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-93a-telok-blangah-street-31-500332789",
-      "block": "93A",
-      "floor": "\u975e\u4f4e\u697c\u5c42",
-      "summary": "Your Ideal Family Home in a Convenient Location!",
-      "agent": "Don Png",
-      "floor_desc": "",
-      "listed_on": "10 Dec 2026",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-17"
-    },
     "500016121": {
       "id": "500016121",
       "price": 950000,
@@ -110,103 +14,7 @@
       "floor_desc": "Middle Floor",
       "listed_on": null,
       "first_seen": "baseline",
-      "last_seen": "2026-12-17"
-    },
-    "500273827": {
-      "id": "500273827",
-      "price": 1020000,
-      "area": 1001,
-      "beds": null,
-      "title": "93A Telok Blangah Street 31",
-      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-93a-telok-blangah-street-31-500273827",
-      "block": "93A",
-      "floor": "\u975e\u4f4e\u697c\u5c42",
-      "summary": "93A Telok Blangah St 31 - Spacious & Stunning HDB with Harbour Views",
-      "agent": "Heikal Shafrudin",
-      "floor_desc": "",
-      "listed_on": "13 Nov 2026",
-      "first_seen": "2026-09-25",
-      "last_seen": "2026-12-17"
-    },
-    "500130028": {
-      "id": "500130028",
-      "price": 980000,
-      "area": 1022,
-      "beds": null,
-      "title": "80A Telok Blangah Street 31",
-      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-80a-telok-blangah-street-31-500130028",
-      "block": "80A",
-      "floor": "\u975e\u4f4e\u697c\u5c42",
-      "summary": "High floor, bright, windy and surrounded by amazing views",
-      "agent": "Faris Malik",
-      "floor_desc": "",
-      "listed_on": "27 Oct 2026",
-      "first_seen": "baseline",
-      "last_seen": "2026-12-17"
-    },
-    "500078891": {
-      "id": "500078891",
-      "price": 950000,
-      "area": 1001,
-      "beds": null,
-      "title": "90A Telok Blangah Street 31",
-      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-90a-telok-blangah-street-31-500078891",
-      "block": "90A",
-      "floor": "\u975e\u4f4e\u697c\u5c42",
-      "summary": "Super Cheap 4A HDB for Sale in Prime Area",
-      "agent": "Faris Ar",
-      "floor_desc": "",
-      "listed_on": null,
-      "first_seen": "baseline",
-      "last_seen": "2026-12-17"
-    },
-    "500178368": {
-      "id": "500178368",
-      "price": 915000,
-      "area": 1001,
-      "beds": null,
-      "title": "93B Telok Blangah Street 31",
-      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-93b-telok-blangah-street-31-500178368",
-      "block": "93B",
-      "floor": "\u975e\u4f4e\u697c\u5c42",
-      "summary": "Don't Miss! Spacious 4-Rm HDB in Telok Blangah \u2013 Mins to MRT & Sentosa",
-      "agent": "Gates Lee",
-      "floor_desc": "",
-      "listed_on": null,
-      "first_seen": "baseline",
-      "last_seen": "2026-12-17"
-    },
-    "500199441": {
-      "id": "500199441",
-      "price": 980000,
-      "area": 1001,
-      "beds": null,
-      "title": "93A Telok Blangah Street 31",
-      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-93a-telok-blangah-street-31-500199441",
-      "block": "93A",
-      "floor": "\u975e\u4f4e\u697c\u5c42",
-      "summary": "No extension, Exclusive, Super High Floor, Renovated",
-      "agent": "Hedi Ong",
-      "floor_desc": "High Floor",
-      "listed_on": "5 Aug 2026",
-      "first_seen": "baseline",
-      "last_seen": "2026-12-17"
-    },
-    "500114729": {
-      "id": "500114729",
-      "price": 980000,
-      "area": 1022,
-      "beds": null,
-      "title": "80A Telok Blangah Street 31",
-      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-80a-telok-blangah-street-31-500114729",
-      "block": "80A",
-      "floor": "\u975e\u4f4e\u697c\u5c42",
-      "summary": "Rare High Floor 3 Bedroom with Scenic Views",
-      "agent": "Melvin Fang",
-      "floor_desc": "",
-      "listed_on": "4 Nov 2026",
-      "first_seen": "2026-07-22",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     "500272906": {
       "id": "500272906",
@@ -222,39 +30,23 @@
       "floor_desc": "",
       "listed_on": "7 Dec 2026",
       "first_seen": "2026-09-24",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
-    "500250405": {
-      "id": "500250405",
-      "price": 915000,
+    "500273827": {
+      "id": "500273827",
+      "price": 1020000,
       "area": 1001,
       "beds": null,
       "title": "93A Telok Blangah Street 31",
-      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-93a-telok-blangah-street-31-500250405",
+      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-93a-telok-blangah-street-31-500273827",
       "block": "93A",
       "floor": "\u975e\u4f4e\u697c\u5c42",
-      "summary": "C.H.E.A.P, 4 Room Corner Unit, Exclusive Listing For Sale",
-      "agent": "Zachary Wong",
+      "summary": "93A Telok Blangah St 31 - Spacious & Stunning HDB with Harbour Views",
+      "agent": "Heikal Shafrudin",
       "floor_desc": "",
-      "listed_on": "10 Nov 2026",
-      "first_seen": "2026-09-02",
-      "last_seen": "2026-12-17"
-    },
-    "500285220": {
-      "id": "500285220",
-      "price": 1100000,
-      "area": 1001,
-      "beds": null,
-      "title": "93A Telok Blangah Street 31",
-      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-93a-telok-blangah-street-31-500285220",
-      "block": "93A",
-      "floor": "\u975e\u4f4e\u697c\u5c42",
-      "summary": "High Floor Corner Unit With Stunning Views!",
-      "agent": "Charlene Song",
-      "floor_desc": "",
-      "listed_on": "22 Nov 2026",
-      "first_seen": "2026-10-07",
-      "last_seen": "2026-12-17"
+      "listed_on": "13 Nov 2026",
+      "first_seen": "2026-09-25",
+      "last_seen": "2026-12-18"
     },
     "500305242": {
       "id": "500305242",
@@ -270,7 +62,39 @@
       "floor_desc": "",
       "listed_on": "23 Nov 2026",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
+    },
+    "500178368": {
+      "id": "500178368",
+      "price": 915000,
+      "area": 1001,
+      "beds": null,
+      "title": "93B Telok Blangah Street 31",
+      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-93b-telok-blangah-street-31-500178368",
+      "block": "93B",
+      "floor": "\u975e\u4f4e\u697c\u5c42",
+      "summary": "Don't Miss! Spacious 4-Rm HDB in Telok Blangah \u2013 Mins to MRT & Sentosa",
+      "agent": "Gates Lee",
+      "floor_desc": "",
+      "listed_on": null,
+      "first_seen": "baseline",
+      "last_seen": "2026-12-18"
+    },
+    "500332789": {
+      "id": "500332789",
+      "price": 1008000,
+      "area": 1001,
+      "beds": null,
+      "title": "93A Telok Blangah Street 31",
+      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-93a-telok-blangah-street-31-500332789",
+      "block": "93A",
+      "floor": "\u975e\u4f4e\u697c\u5c42",
+      "summary": "Your Ideal Family Home in a Convenient Location!",
+      "agent": "Don Png",
+      "floor_desc": "",
+      "listed_on": "10 Dec 2026",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-18"
     },
     "500035944": {
       "id": "500035944",
@@ -286,23 +110,7 @@
       "floor_desc": "",
       "listed_on": "4 Nov 2026",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-17"
-    },
-    "500344887": {
-      "id": "500344887",
-      "price": 1250000,
-      "area": 1001,
-      "beds": null,
-      "title": "90A Telok Blangah Street 31",
-      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-90a-telok-blangah-street-31-500344887",
-      "block": "90A",
-      "floor": "\u975e\u4f4e\u697c\u5c42",
-      "summary": "Rare! Quiet Top Floor Corner Unit! Sentosa Sea View and Greenery View!",
-      "agent": "Ted Wong",
-      "floor_desc": "",
-      "listed_on": "13 Dec 2026",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     "500279297": {
       "id": "500279297",
@@ -318,55 +126,119 @@
       "floor_desc": "",
       "listed_on": "29 Oct 2026",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
-    "500166946": {
-      "id": "500166946",
-      "price": 1100000,
-      "area": 1023,
+    "500344743": {
+      "id": "500344743",
+      "price": 985000,
+      "area": 1001,
       "beds": null,
-      "title": "80A Telok Blangah Street 31",
-      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-80a-telok-blangah-street-31-500166946",
-      "block": "80A",
+      "title": "70A Telok Blangah Heights",
+      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-70a-telok-blangah-heights-500344743",
+      "block": "70A",
       "floor": "\u975e\u4f4e\u697c\u5c42",
-      "summary": "Sea View with Very High Floor",
-      "agent": "Justin Zaw",
+      "summary": "Cheap 4-Room HDB - Telok Blangah Heights",
+      "agent": "Quek Swee Khim Benjamin",
       "floor_desc": "",
-      "listed_on": "3 Nov 2026",
-      "first_seen": "baseline",
-      "last_seen": "2026-12-17"
+      "listed_on": "10 Dec 2026",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-18"
     },
-    "500318800": {
-      "id": "500318800",
+    "500078891": {
+      "id": "500078891",
       "price": 950000,
       "area": 1001,
       "beds": null,
-      "title": "70B Telok Blangah Heights",
-      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-70b-telok-blangah-heights-500318800",
-      "block": "70B",
+      "title": "90A Telok Blangah Street 31",
+      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-90a-telok-blangah-street-31-500078891",
+      "block": "90A",
       "floor": "\u975e\u4f4e\u697c\u5c42",
-      "summary": "Cheap. Greenery Facing. Move In Cond.",
-      "agent": "Tricia Ong",
+      "summary": "Super Cheap 4A HDB for Sale in Prime Area",
+      "agent": "Faris Ar",
       "floor_desc": "",
-      "listed_on": "10 Nov 2026",
-      "first_seen": "2026-11-11",
-      "last_seen": "2026-12-17"
+      "listed_on": null,
+      "first_seen": "baseline",
+      "last_seen": "2026-12-18"
     },
-    "500284056": {
-      "id": "500284056",
-      "price": 999999,
+    "500130028": {
+      "id": "500130028",
+      "price": 980000,
+      "area": 1022,
+      "beds": null,
+      "title": "80A Telok Blangah Street 31",
+      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-80a-telok-blangah-street-31-500130028",
+      "block": "80A",
+      "floor": "\u975e\u4f4e\u697c\u5c42",
+      "summary": "High floor, bright, windy and surrounded by amazing views",
+      "agent": "Faris Malik",
+      "floor_desc": "",
+      "listed_on": "27 Oct 2026",
+      "first_seen": "baseline",
+      "last_seen": "2026-12-18"
+    },
+    "500344887": {
+      "id": "500344887",
+      "price": 1250000,
       "area": 1001,
       "beds": null,
-      "title": "90B Telok Blangah Street 31",
-      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-90b-telok-blangah-street-31-500284056",
-      "block": "90B",
+      "title": "90A Telok Blangah Street 31",
+      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-90a-telok-blangah-street-31-500344887",
+      "block": "90A",
       "floor": "\u975e\u4f4e\u697c\u5c42",
-      "summary": "Welcome all race, within 1km to Blangah Rise Primary, sold soon!!",
-      "agent": "Benn Xie",
+      "summary": "Rare! Quiet Top Floor Corner Unit! Sentosa Sea View and Greenery View!",
+      "agent": "Ted Wong",
       "floor_desc": "",
-      "listed_on": "5 Oct 2026",
+      "listed_on": "13 Dec 2026",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-18"
+    },
+    "500285220": {
+      "id": "500285220",
+      "price": 1100000,
+      "area": 1001,
+      "beds": null,
+      "title": "93A Telok Blangah Street 31",
+      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-93a-telok-blangah-street-31-500285220",
+      "block": "93A",
+      "floor": "\u975e\u4f4e\u697c\u5c42",
+      "summary": "High Floor Corner Unit With Stunning Views!",
+      "agent": "Charlene Song",
+      "floor_desc": "",
+      "listed_on": "22 Nov 2026",
+      "first_seen": "2026-10-07",
+      "last_seen": "2026-12-18"
+    },
+    "500284012": {
+      "id": "500284012",
+      "price": 998000,
+      "area": 1001,
+      "beds": null,
+      "title": "70C Telok Blangah Heights",
+      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-70c-telok-blangah-heights-500284012",
+      "block": "70C",
+      "floor": "\u975e\u4f4e\u697c\u5c42",
+      "summary": "Renovated High Floor Corner Unit For Sale! Mins To Telok Blangah Mrt!",
+      "agent": "Shaun How",
+      "floor_desc": "",
+      "listed_on": "18 Nov 2026",
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
+    },
+    "500250405": {
+      "id": "500250405",
+      "price": 915000,
+      "area": 1001,
+      "beds": null,
+      "title": "93A Telok Blangah Street 31",
+      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-93a-telok-blangah-street-31-500250405",
+      "block": "93A",
+      "floor": "\u975e\u4f4e\u697c\u5c42",
+      "summary": "C.H.E.A.P, 4 Room Corner Unit, Exclusive Listing For Sale",
+      "agent": "Zachary Wong",
+      "floor_desc": "",
+      "listed_on": "10 Nov 2026",
+      "first_seen": "2026-09-02",
+      "last_seen": "2026-12-18"
     },
     "500342015": {
       "id": "500342015",
@@ -382,7 +254,151 @@
       "floor_desc": "",
       "listed_on": "8 Dec 2026",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
+    },
+    "500318970": {
+      "id": "500318970",
+      "price": 1100000,
+      "area": 1001,
+      "beds": null,
+      "title": "90A Telok Blangah Street 31",
+      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-90a-telok-blangah-street-31-500318970",
+      "block": "90A",
+      "floor": "\u975e\u4f4e\u697c\u5c42",
+      "summary": "Rare! Stylish Renovation, Pristine Condition, Corner Unit, Convenient!",
+      "agent": "Foo Jen Huey",
+      "floor_desc": "",
+      "listed_on": "10 Nov 2026",
+      "first_seen": "2026-11-11",
+      "last_seen": "2026-12-18"
+    },
+    "500332820": {
+      "id": "500332820",
+      "price": 980000,
+      "area": 1022,
+      "beds": null,
+      "title": "80A Telok Blangah Street 31",
+      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-80a-telok-blangah-street-31-500332820",
+      "block": "80A",
+      "floor": "\u975e\u4f4e\u697c\u5c42",
+      "summary": "High Floor 4 Room Apartment at Telok Blangah Towers",
+      "agent": "Han Yang",
+      "floor_desc": "",
+      "listed_on": "6 Dec 2026",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-18"
+    },
+    "500166946": {
+      "id": "500166946",
+      "price": 1100000,
+      "area": 1023,
+      "beds": null,
+      "title": "80A Telok Blangah Street 31",
+      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-80a-telok-blangah-street-31-500166946",
+      "block": "80A",
+      "floor": "\u975e\u4f4e\u697c\u5c42",
+      "summary": "Sea View with Very High Floor",
+      "agent": "Justin Zaw",
+      "floor_desc": "",
+      "listed_on": "3 Nov 2026",
+      "first_seen": "baseline",
+      "last_seen": "2026-12-18"
+    },
+    "500284056": {
+      "id": "500284056",
+      "price": 999999,
+      "area": 1001,
+      "beds": null,
+      "title": "90B Telok Blangah Street 31",
+      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-90b-telok-blangah-street-31-500284056",
+      "block": "90B",
+      "floor": "\u975e\u4f4e\u697c\u5c42",
+      "summary": "Welcome all race, within 1km to Blangah Rise Primary, sold soon!!",
+      "agent": "Benn Xie",
+      "floor_desc": "",
+      "listed_on": "5 Oct 2026",
+      "first_seen": "2026-10-06",
+      "last_seen": "2026-12-18"
+    },
+    "500114729": {
+      "id": "500114729",
+      "price": 980000,
+      "area": 1022,
+      "beds": null,
+      "title": "80A Telok Blangah Street 31",
+      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-80a-telok-blangah-street-31-500114729",
+      "block": "80A",
+      "floor": "\u975e\u4f4e\u697c\u5c42",
+      "summary": "Rare High Floor 3 Bedroom with Scenic Views",
+      "agent": "Melvin Fang",
+      "floor_desc": "",
+      "listed_on": "4 Nov 2026",
+      "first_seen": "2026-07-22",
+      "last_seen": "2026-12-18"
+    },
+    "60095956": {
+      "id": "60095956",
+      "price": 938000,
+      "area": 1001,
+      "beds": null,
+      "title": "91A Telok Blangah Street 31",
+      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-91a-telok-blangah-street-31-60095956",
+      "block": "91A",
+      "floor": "\u975e\u4f4e\u697c\u5c42",
+      "summary": "Renovated! In Prime Location surrounded by Lush Greenery & Amenities",
+      "agent": "Den Ng \u9ec4\u709c\u709c",
+      "floor_desc": "",
+      "listed_on": "10 Dec 2026",
+      "first_seen": "baseline",
+      "last_seen": "2026-12-18"
+    },
+    "500327969": {
+      "id": "500327969",
+      "price": 1058000,
+      "area": 1001,
+      "beds": null,
+      "title": "70A Telok Blangah Heights",
+      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-70a-telok-blangah-heights-500327969",
+      "block": "70A",
+      "floor": "\u975e\u4f4e\u697c\u5c42",
+      "summary": "C.H.E.A.P! C.H.E.A.P! C.H.E.A.P!",
+      "agent": "Kenneth Yeo",
+      "floor_desc": "",
+      "listed_on": "9 Dec 2026",
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-12-18"
+    },
+    "500318800": {
+      "id": "500318800",
+      "price": 950000,
+      "area": 1001,
+      "beds": null,
+      "title": "70B Telok Blangah Heights",
+      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-70b-telok-blangah-heights-500318800",
+      "block": "70B",
+      "floor": "\u975e\u4f4e\u697c\u5c42",
+      "summary": "Cheap. Greenery Facing. Move In Cond.",
+      "agent": "Tricia Ong",
+      "floor_desc": "",
+      "listed_on": "10 Nov 2026",
+      "first_seen": "2026-11-11",
+      "last_seen": "2026-12-18"
+    },
+    "500199441": {
+      "id": "500199441",
+      "price": 980000,
+      "area": 1001,
+      "beds": null,
+      "title": "93A Telok Blangah Street 31",
+      "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-93a-telok-blangah-street-31-500199441",
+      "block": "93A",
+      "floor": "\u975e\u4f4e\u697c\u5c42",
+      "summary": "No extension, Exclusive, Super High Floor, Renovated",
+      "agent": "Hedi Ong",
+      "floor_desc": "High Floor",
+      "listed_on": "5 Aug 2026",
+      "first_seen": "baseline",
+      "last_seen": "2026-12-18"
     },
     "500317976": {
       "id": "500317976",
@@ -436,7 +452,7 @@
   "history": {
     "500130028": {
       "first_seen": "baseline",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 980000,
       "block": "80A",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-80a-telok-blangah-street-31-500130028",
@@ -449,7 +465,7 @@
     },
     "500166946": {
       "first_seen": "baseline",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 1100000,
       "block": "80A",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-80a-telok-blangah-street-31-500166946",
@@ -527,7 +543,7 @@
     },
     "500016121": {
       "first_seen": "baseline",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 950000,
       "block": "90A",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-90a-telok-blangah-street-31-500016121",
@@ -540,7 +556,7 @@
     },
     "500078891": {
       "first_seen": "baseline",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 950000,
       "block": "90A",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-90a-telok-blangah-street-31-500078891",
@@ -631,7 +647,7 @@
     },
     "60095956": {
       "first_seen": "baseline",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 938000,
       "block": "91A",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-91a-telok-blangah-street-31-60095956",
@@ -761,7 +777,7 @@
     },
     "500199441": {
       "first_seen": "baseline",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 980000,
       "block": "93A",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-93a-telok-blangah-street-31-500199441",
@@ -852,7 +868,7 @@
     },
     "500178368": {
       "first_seen": "baseline",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 915000,
       "block": "93B",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-93b-telok-blangah-street-31-500178368",
@@ -943,7 +959,7 @@
     },
     "500114729": {
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 980000,
       "block": "80A",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-80a-telok-blangah-street-31-500114729",
@@ -1008,7 +1024,7 @@
     },
     "500250405": {
       "first_seen": "2026-09-02",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 915000,
       "block": "93A",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-93a-telok-blangah-street-31-500250405",
@@ -1021,7 +1037,7 @@
     },
     "500272906": {
       "first_seen": "2026-09-24",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 1000000,
       "block": "93B",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-93b-telok-blangah-street-31-500272906",
@@ -1034,7 +1050,7 @@
     },
     "500273827": {
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 1020000,
       "block": "93A",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-93a-telok-blangah-street-31-500273827",
@@ -1073,7 +1089,7 @@
     },
     "500279297": {
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 948000,
       "block": "93B",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-93b-telok-blangah-street-31-500279297",
@@ -1086,7 +1102,7 @@
     },
     "500284012": {
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
       "last_price": 998000,
       "block": "70C",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-70c-telok-blangah-heights-500284012",
@@ -1094,12 +1110,12 @@
       "summary": "Renovated High Floor Corner Unit For Sale! Mins To Telok Blangah Mrt!",
       "agent": "Shaun How",
       "floor_desc": "\u975e\u4f4e\u697c\u5c42",
-      "listed_on": "5 Oct 2026",
+      "listed_on": "18 Nov 2026",
       "sold_on": null
     },
     "500284056": {
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 999999,
       "block": "90B",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-90b-telok-blangah-street-31-500284056",
@@ -1112,7 +1128,7 @@
     },
     "500285220": {
       "first_seen": "2026-10-07",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 1100000,
       "block": "93A",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-93a-telok-blangah-street-31-500285220",
@@ -1177,7 +1193,7 @@
     },
     "500305242": {
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 1088000,
       "block": "70B",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-70b-telok-blangah-heights-500305242",
@@ -1216,7 +1232,7 @@
     },
     "500035944": {
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 960000,
       "block": "93A",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-93a-telok-blangah-street-31-500035944",
@@ -1255,7 +1271,7 @@
     },
     "500318800": {
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 950000,
       "block": "70B",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-70b-telok-blangah-heights-500318800",
@@ -1268,7 +1284,7 @@
     },
     "500318970": {
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 1100000,
       "block": "90A",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-90a-telok-blangah-street-31-500318970",
@@ -1294,7 +1310,7 @@
     },
     "500327969": {
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 1058000,
       "block": "70A",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-70a-telok-blangah-heights-500327969",
@@ -1320,7 +1336,7 @@
     },
     "500332820": {
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 980000,
       "block": "80A",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-80a-telok-blangah-street-31-500332820",
@@ -1333,7 +1349,7 @@
     },
     "500332789": {
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 1008000,
       "block": "93A",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-93a-telok-blangah-street-31-500332789",
@@ -1346,7 +1362,7 @@
     },
     "500342015": {
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 980000,
       "block": "80A",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-80a-telok-blangah-street-31-500342015",
@@ -1359,7 +1375,7 @@
     },
     "500344743": {
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 985000,
       "block": "70A",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-70a-telok-blangah-heights-500344743",
@@ -1372,7 +1388,7 @@
     },
     "500344887": {
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "last_price": 1250000,
       "block": "90A",
       "url": "https://www.propertyguru.com.sg/listing/hdb-for-sale-90a-telok-blangah-street-31-500344887",
@@ -1893,6 +1909,10 @@
       [
         "2026-12-17",
         980000
+      ],
+      [
+        "2026-12-18",
+        980000
       ]
     ],
     "500166946": [
@@ -2402,6 +2422,10 @@
       ],
       [
         "2026-12-17",
+        1100000
+      ],
+      [
+        "2026-12-18",
         1100000
       ]
     ],
@@ -4947,6 +4971,10 @@
       [
         "2026-12-17",
         915000
+      ],
+      [
+        "2026-12-18",
+        915000
       ]
     ],
     "500072233": [
@@ -7197,6 +7225,10 @@
       [
         "2026-12-17",
         950000
+      ],
+      [
+        "2026-12-18",
+        950000
       ]
     ],
     "500078891": [
@@ -7706,6 +7738,10 @@
       ],
       [
         "2026-12-17",
+        950000
+      ],
+      [
+        "2026-12-18",
         950000
       ]
     ],
@@ -9020,6 +9056,10 @@
       ],
       [
         "2026-12-17",
+        938000
+      ],
+      [
+        "2026-12-18",
         938000
       ]
     ],
@@ -10965,6 +11005,10 @@
       [
         "2026-12-17",
         980000
+      ],
+      [
+        "2026-12-18",
+        980000
       ]
     ],
     "500207099": [
@@ -11915,6 +11959,10 @@
       [
         "2026-12-17",
         980000
+      ],
+      [
+        "2026-12-18",
+        980000
       ]
     ],
     "500235350": [
@@ -12601,6 +12649,10 @@
       [
         "2026-12-17",
         915000
+      ],
+      [
+        "2026-12-18",
+        915000
       ]
     ],
     "500272906": [
@@ -12847,6 +12899,10 @@
       [
         "2026-12-17",
         1000000
+      ],
+      [
+        "2026-12-18",
+        1000000
       ]
     ],
     "500273827": [
@@ -13088,6 +13144,10 @@
       ],
       [
         "2026-12-17",
+        1020000
+      ],
+      [
+        "2026-12-18",
         1020000
       ]
     ],
@@ -13451,6 +13511,10 @@
       [
         "2026-12-17",
         948000
+      ],
+      [
+        "2026-12-18",
+        948000
       ]
     ],
     "500284012": [
@@ -13644,6 +13708,10 @@
       ],
       [
         "2026-12-16",
+        998000
+      ],
+      [
+        "2026-12-18",
         998000
       ]
     ],
@@ -13843,6 +13911,10 @@
       [
         "2026-12-17",
         999999
+      ],
+      [
+        "2026-12-18",
+        999999
       ]
     ],
     "500285220": [
@@ -14036,6 +14108,10 @@
       ],
       [
         "2026-12-17",
+        1100000
+      ],
+      [
+        "2026-12-18",
         1100000
       ]
     ],
@@ -14667,6 +14743,10 @@
       [
         "2026-12-17",
         1088000
+      ],
+      [
+        "2026-12-18",
+        1088000
       ]
     ],
     "500305961": [
@@ -14953,6 +15033,10 @@
       [
         "2026-12-17",
         960000
+      ],
+      [
+        "2026-12-18",
+        960000
       ]
     ],
     "500315943": [
@@ -15135,6 +15219,10 @@
       [
         "2026-12-17",
         950000
+      ],
+      [
+        "2026-12-18",
+        950000
       ]
     ],
     "500318970": [
@@ -15221,6 +15309,10 @@
       [
         "2026-12-17",
         1100000
+      ],
+      [
+        "2026-12-18",
+        1100000
       ]
     ],
     "500324758": [
@@ -15297,6 +15389,10 @@
       [
         "2026-12-17",
         1058000
+      ],
+      [
+        "2026-12-18",
+        1058000
       ]
     ],
     "500168333": [
@@ -15337,6 +15433,10 @@
       [
         "2026-12-17",
         980000
+      ],
+      [
+        "2026-12-18",
+        980000
       ]
     ],
     "500332789": [
@@ -15370,6 +15470,10 @@
       ],
       [
         "2026-12-17",
+        1008000
+      ],
+      [
+        "2026-12-18",
         1008000
       ]
     ],
@@ -15405,6 +15509,10 @@
       [
         "2026-12-17",
         980000
+      ],
+      [
+        "2026-12-18",
+        980000
       ]
     ],
     "500344743": [
@@ -15435,6 +15543,10 @@
       [
         "2026-12-17",
         985000
+      ],
+      [
+        "2026-12-18",
+        985000
       ]
     ],
     "500344887": [
@@ -15452,6 +15564,10 @@
       ],
       [
         "2026-12-17",
+        1250000
+      ],
+      [
+        "2026-12-18",
         1250000
       ]
     ]
