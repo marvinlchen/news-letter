@@ -1,243 +1,259 @@
-# 每日专业 Topic 新闻：2026-12-18
+# 每日专业 Topic 新闻：2026-12-19
 
 > 生成模式：`codebuddy`。新闻链接可能受订阅或付费墙限制。
 
 ## 宏观经济 Top 3
 
-### 1. 日本央行加息至31年高位，核心通胀创一年新高
+### 1. 卡尼称加美关税协议基本达成
 
-- **原标题：** Japan raises rates to fresh 31-year high as core inflation surges to highest in a year - CNBC
-- **来源：** CNBC
-- **发布时间：** 2026-12-17T23:38:20+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMie0FVX3lxTE5UYUJXT1l2bE9HMk1WbHNIaTA1cHJRUEVvMzJ5TlBfUTd5ckFaUkk2MkFjcDlDY3BVVnZtM0lVYVBKa3VzUFVSZWRjcGhfSDVXRWU3Q0swcU1fNF9uNHZudnJpRHFiTUVVclI5ZUV2eERvTWtjVGFqbk9Ta9IBgAFBVV95cUxPeEVrd3VTUmhscVJpYnkxVHdXYm5HVDlQWF9pMlpwSERJSi1hNFFsOXl0UVBMVDdUNWdpUnh1RTRxaXZTNlpNWnV0SVRWNmxvZnNQQ3RNTV9XS2ppNWJWRXhuTmJ3X0ZLMWQ3MjRJMFFBTkVRM2hPb3owREVXbXZ4Yg?oc=5)
-- **摘要：** 日本央行宣布加息，基准利率升至31年来最高水平，主要原因是核心通胀率攀升至一年来最高点。此举反映日本在物价压力持续背景下的政策收紧立场。加息将影响日元汇率、国内融资成本与全球资本流动，市场正密切关注央行后续的政策路径与节奏。
+- **原标题：** Canada, US ‘Almost There’ on Tariff Deal, Carney Tells CBC - Bloomberg.com
+- **来源：** Bloomberg.com
+- **发布时间：** 2026-12-18T23:00:57+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOXgwZmlaSmhnSktGczk4dl85VTFoOVpaNEFkdU5EV0hDZU04VkdjV3UyeTlNM0MzNVRzMDR3RlJmSDFSMUdNdUNKemZuQjg2ekRPWjFDa2prcFF2ZDY0b3JxWDdKNGtDSEYxUDQwdElPRXBSX1NLYWVOUFI4dXpNaGJzcHg4RFY1dFFrbkxMMUdSaEVqRDNtU2hFeUJEaEstQXVRSDRadEY?oc=5)
+- **摘要：** 彭博社报道，卡尼向加拿大广播公司表示，加拿大与美国在关税协议上已基本接近达成一致。这一表态显示双方贸易谈判取得明显进展，但协议的具体条款、关税安排及生效时间尚未在候选信息中披露，市场仍需关注后续谈判结果。
 
-### 2. 欧洲理事会确认德科斯出任欧洲央行行长
+### 2. 美国12月消费者信心改善，通胀担忧仍在
 
-- **原标题：** Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as European Central Bank President
-- **来源：** BIS
-- **发布时间：** 2026-12-18T00:00:00+00:00
-- **原文：** [查看原文](https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central)
-- **摘要：** 欧洲理事会已确认任命帕布罗·埃尔南德斯·德科斯为下一任欧洲央行行长。国际清算银行董事会主席法比奥·帕内塔就此发表声明。此项任命涉及欧元区最高货币政策机构的领导层更替，市场关注其上任后在通胀目标、利率路径及应对欧元区经济挑战方面的政策取向。
+- **原标题：** US consumer sentiment improves in December, but inflation concerns remain - Reuters
+- **来源：** Reuters
+- **发布时间：** 2026-12-18T16:23:34+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxNQlU1ZHQxdExLMkdmcmhpam5GZWYxU3hEZ0x4YWE0SFF3aTJ2VFBpOF9NazVHWU11N2N5TFJZYlNLcmFYS3Y1TWs5cEZxSUFJMlBXbkVHQUx0cGsyckl5NkxGbzFWaVlhWnRoWDRsTlZVeThHV2gwaEdxaEpkTjd6SVFmU2FUOUE2bmdWNQ?oc=5)
+- **摘要：** 路透社报道，美国12月消费者信心有所改善，但消费者对通胀的担忧依然存在。该数据显示居民情绪回暖的同时，价格压力仍是主要顾虑。候选信息未提供信心指数的具体数值、环比升幅及通胀预期细项，实际改善幅度尚不明确。
 
-### 3. 俄罗斯维持关键利率不变，战时通胀顽固
+### 3. 美国证交会撤销NMS规则611与610(e)
 
-- **原标题：** Russia Holds Key Rate as Wartime Inflation Proves Stubborn - Bloomberg
-- **来源：** Bloomberg
-- **发布时间：** 2026-12-18T13:35:43+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlBMeEs4bk85N1NBTHc5SWc1TlFORGlwRlQ5R21BX3hpX2l1MlIyXzA1eF9tS2lCZTctRTliaGNUd1ZxbkJTdEtwRWxKX2lIbnFBeXBhNzBXSEdwNzF5aDFIQjZFc1FPYXpqdV9VQjZJZi05ZzVzY0loZkpKdzhSN2tVTmZwdzJaM2lQVm9hTlMtOEt0SXJLaExLZkxUUi1ReDIyOVgxUWdOOXExNmc?oc=5)
-- **摘要：** 俄罗斯央行维持关键利率不变，因为战时背景下通胀依然顽固。面对持续的价格压力，决策者选择按兵不动而非进一步收紧。利率维持高位反映了俄罗斯在特殊经济环境下平衡通胀控制与增长的需求，其政策走向对卢布汇率及国内借贷成本具有直接影响，后续仍取决于通胀形势演变。
+- **原标题：** SEC Rescinds Regulation NMS Rules 611 and 610(e)
+- **来源：** SEC
+- **发布时间：** 2026-12-18T16:12:39-05:00
+- **原文：** [查看原文](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e)
+- **摘要：** 美国证券交易委员会宣布通过修正案，撤销《全国市场系统规则》中的第611条和第610(e)条。第611条此前限制所有全国市场系统股票的交易穿透，第610(e)条则包含对锁定报价的限制。候选信息未说明撤销的生效时间及后续市场影响。
 
 ## 航运 Top 3
 
-### 1. 欧盟将油轮、港口及服务纳入对俄制裁
+### 1. 芬坎蒂尼获选为美海军登陆舰项目主船厂
 
-- **原标题：** EU Adds Tankers, Ports, and Services to Russian Sanctions - The Maritime Executive
+- **原标题：** Fincantieri Selected by TOTE as Lead Shipyard for USN Landing Ship Program - The Maritime Executive
 - **来源：** The Maritime Executive
-- **发布时间：** 2026-12-17T22:08:49+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMimgFBVV95cUxQd1Z3QjdVLVo5NXI3WUpZd2VYRmZLUVdQWUQwU3ZZdGM1ejMwU0tQWHhsLVhhR2oxVkExM2FpOGFwTEhSelVyejZPcHpocHg5MUR0MXlXal9YWVlhMTl3VzZSQ0g0dGJSR3FCUE9lSTJHOVdUeTdSQVpDT0RBMDc0TVRZeXJPSzUtMGMzWldUWFVzSlpyQnRaem1B?oc=5)
-- **摘要：** 欧盟宣布扩大对俄罗斯的制裁范围，将更多油轮、港口及相关服务纳入限制名单。此举旨在进一步压缩俄罗斯的航运与能源收入渠道，对全球油轮运输格局和航运保险、港口业务产生外溢影响。制裁升级也可能改变相关航线的运力分布与运费结构，市场正评估其对能源贸易流向的长期作用。
+- **发布时间：** 2026-12-18T21:01:07+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiswFBVV95cUxPQWtSS19EVS1DQzBURGwwdnhtVHdFVHZfcThDRGRhQzc2QlE5cy1mdTV2RXBFeXN6WFhMQmRvcW9xQnBfUGhNamVVeVBZZFF4M1hwOThkdC1jSVBCTzNlc1pUdG1xZkJzejhrLXdVX2huekRHaXp1YWY4djZNd21nYmRYUzZMaWRoSFhsSTlCNjk2dWtjMTEzOGFTQ0l4NXB3VWF6blpqZnZLdnlVX0JTZ05MUQ?oc=5)
+- **摘要：** 据《海事执行官》报道，意大利造船集团芬坎蒂尼被TOTE公司选为美国海军登陆舰项目的主造船厂。该选择意味着相关舰艇建造工作将由其主导推进，但候选信息未披露合同金额、建造数量及交付时间表等细节。
 
-### 2. 伊朗升级霍尔木兹海峡行动，八艘油轮遇袭
+### 2. 美国财政部解除对六家公司及九艘油轮的制裁
 
-- **原标题：** Eight tankers hit as Iran escalates Hormuz campaign - Splash247
-- **来源：** Splash247
-- **发布时间：** 2026-12-18T07:21:04+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMif0FVX3lxTE1xb0RHNUYxc2F6dEt4MXBndUpLNXlHZzVYU09QbjY4S1NMQ0ZJdDB2eG5MSnRYa3FPeWlQMHJjbTh5SEF2WTRZZ291ZWpib0Z3Nm85Q1cxODlRZUYxNl81SVhwMUUyaUNOUUR2OTg0b3JlVmpvLUt5STk5RkZKMTQ?oc=5)
-- **摘要：** 伊朗升级在霍尔木兹海峡的军事行动，八艘油轮在相关袭击中受损。作为全球最重要的石油运输通道之一，该海峡安全形势恶化直接威胁能源运输安全，推高航运风险溢价与保险费。袭击蔓延信号令市场担忧原油供应受扰，也促使航运公司重新评估航线安排与货物安全保障措施。
+- **原标题：** US Treasury lifts sanctions on six companies and nine tankers - Reuters
+- **来源：** Reuters
+- **发布时间：** 2026-12-19T09:17:43+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5)
+- **摘要：** 路透社报道，美国财政部解除了对六家公司和九艘油轮实施的制裁。此举放松了相关航运与能源实体的合规限制，可能影响油轮运输与石油贸易流向。候选信息未说明被制裁对象身份、解除原因及具体生效时间，政策背景仍不明确。
 
-### 3. 载委内瑞拉原油赴华油轮转向东南亚
+### 3. 罗马尼亚称黑海三艘货轮遭无人机袭击
 
-- **原标题：** China-Bound Tankers With Venezuelan Oil Pivot to Southeast Asia - Bloomberg
-- **来源：** Bloomberg
-- **发布时间：** 2026-12-18T05:58:00+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMivAFBVV95cUxPYjdtUFVCMDVfYTlwMDBSazdndjloazVrUTRHMGRYblFra0pLRGhoMUUxX3E5dXBtLWNUeXU5X2I1LUZNWnpjeFF5ODJoZG11Q2RiRFJyUlpzbmY0ekFzWW5qTnpyZnpNZFZLa1JhTC04TFpGdDBYem9IR0VZUTlrMUZPU1hvSUM5a25ZcDdMQWRta1RBR19wbEVGUHdhdjlqbm1acW5id3B1UlctRnRjZGhTaGx1ak4xdXd5eg?oc=5)
-- **摘要：** 运载委内瑞拉原油、原计划驶往中国的油轮出现航向调整，转往东南亚地区。这一变化反映出相关原油贸易流向的重新配置，可能影响亚洲地区的原油供应结构与航线运力布局。贸易改道背后涉及供需与物流安排，其持续性及对区域油价和运费的影响仍有待进一步观察。
+- **原标题：** Romania Says Three Cargo Ships Struck by Drones in Black Sea - Bloomberg.com
+- **来源：** Bloomberg.com
+- **发布时间：** 2026-12-19T01:43:43+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMisAFBVV95cUxPYjdseHNjWjhCWmFIYlZiZzN1em4tTHZ0VjZNcE85ZFdPV0x5ZmxjblFjODFZTUR3M1gxaHRNNUVPUGZCUW9Zci05ZV9fMXpCQ2xHRnFtRExjVlhJSm04NGtkTGJRU2REUDJwRDdHNlVlYnhDWHViSFh2SW9FTmZ4aVcyZmpFd052MC1LTDhBR0ZBdVlOUlVJYnFlS0FTYlAtQjdSbjBnU1I3VDNOVlVaQg?oc=5)
+- **摘要：** 彭博社报道，罗马尼亚表示黑海海域有三艘货轮遭到无人机袭击。该事件凸显地区航运安全风险，可能对黑海航线的货运与保险成本构成压力。候选信息未披露货轮国籍、受损程度、人员伤亡及袭击责任方等具体情况。
 
 ## 大宗商品 Top 3
 
-### 1. 中东油轮遇袭推升供应担忧，油价收涨4%
+### 1. 乌克兰称击中俄南部炼油厂，无人机袭击致三人受伤
 
-- **原标题：** Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters
+- **原标题：** Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks - Reuters
 - **来源：** Reuters
-- **发布时间：** 2026-12-17T20:01:35+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5)
-- **摘要：** 受中东地区油轮遇袭事件影响，市场对原油供应的担忧升温，国际油价收盘上涨4%。袭击使地缘政治风险重新计入价格，抵消了此前对供应宽松的预期。油价的快速上行反映风险溢价回归，后续走势将取决于冲突范围、航运安全及主要产油国的供应反应。
+- **发布时间：** 2026-12-19T14:12:24+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFNPWTZzWEpmcjZHZXlRTlVDSmZXbDExVEc0MWh4bV9tcVM0UUN0MXlqTnNjTW1Dbmh0dmRuNWNVdnRyaHRYMXRmTHB4aXQ2bjREM2M3SkUxek1hS0tRZWRvMkJRNjZydkFFSTZvWDJiQjVJTHhtTnVrZ21hUkJ5MmhYUGliZTVfcjBvdVNobUM0NFRzMlg5YlNvOTBkb2ZEbE1UaGZxdUk2SlIwSFpGbmZB?oc=5)
+- **摘要：** 路透社报道，乌克兰称其击中俄罗斯南部一座炼油厂，同时无人机袭击造成三人受伤。炼油设施遇袭可能扰动成品油供应与能源市场情绪。候选信息未说明炼油厂名称、受损程度、具体位置及袭击时间，实际产能影响尚待确认。
 
-### 2. 鹰派美联储令金价承压，黄金连续第二周下跌
+### 2. 伊拉克以丰富石油资源吸引埃克森美孚与雪佛龙
 
-- **原标题：** Gold set for second weekly fall as hawkish Fed keeps investors wary - CNBC
-- **来源：** CNBC
-- **发布时间：** 2026-12-18T03:26:00+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxOcmQ4TndaVWd1YWVmdDR4M0RpNWhuUmlxQ2ZlZG1iNGc0YkgySmViWXNGbVdxT0hHRmhkWGZNaFVLMnZvd3JaU3dKT1ZFWGdxS2tEakd2Nm9kX2VrUzBlbFRBelBTdlUtdlRibF8xaURNeDFOa04xcEtiUE5tTnpVUE5R0gGHAUFVX3lxTFBzWHR0X3lJcHFQTmI5MUZrRFJHQm51MVJKcF9kN3hvbWJSSjBXNHJkYVl5U3I1aEJ0Rno3a2IxSmFoQ2xieU8zOTBKcTZENUE2RWhRLXZQSjNHUjNHMk1oMzcyVEc2eUhndkV0TllrX1hsaGQxSU53NU10Nl9KcDdxVWM0aHFiSQ?oc=5)
-- **摘要：** 黄金价格连续第二周下跌，主要因美联储偏鹰派立场令投资者保持谨慎。市场预期利率维持高位削弱了无息资产的吸引力，压制金价表现。金价回落反映利率预期对贵金属定价的主导作用，后续走向仍取决于美联储政策信号、美元走势及避险需求的变化。
+- **原标题：** Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour - Bloomberg.com
+- **来源：** Bloomberg.com
+- **发布时间：** 2026-12-19T14:56:56+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3loRTJaMm9DQmlfV1VwLXRqZzVGb3FqdEFWTURHQ0dDaUZNUnNxNHpyM1pMblQ1ekVqanotZ3hsX0FBMVVfRlFDVHJtR0g0Yl9NVzQ3amowNUlIT0ZQeXFVX2x0TVpZeTZmdy10Zlpra2RINDNxMXVhRm5qT1JQTFFuaFZqWXRMcVpUWFZFMHNpVWozSXlVWDZRM3MwS1c3RmxzYlJrbEtpbVEycE9xdGZqeDc?oc=5)
+- **摘要：** 彭博社报道，在伊拉克与欧佩克关系趋冷的背景下，伊拉克正以丰富的石油资源吸引埃克森美孚和雪佛龙等国际油企投资。此举可能影响其石油产量政策与外资流向。候选信息未披露具体油田、投资规模及合作条款。
 
-### 3. 中国与波兰央行引领全球黄金购买潮
+### 3. 冬季燃料展望：天然气用户受益，石油与电力承压
 
-- **原标题：** China, Poland central banks lead gold purchases as some nations offload reserves - South China Morning Post
-- **来源：** South China Morning Post
-- **发布时间：** 2026-12-18T01:00:09+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWDB2SzF4ajFHQUk4aDZIWDh0WmFsT1FaQmMzZlJZai1ndlYxY3A5QlcyUjB6Q1ROVzFNN3NIX2VGdGJpdWp1U213WlZUdEYyd3dtMDQ1MXppcmd4VGtiVFpLZnJieEdmdlJHd3ExZ2dnWDhSNTVOQm5ZandTcF9tRGY1eWtGeTdTTnlHVUZFMmVRd0V1c25Na1BjU3NVNGV1aWlya1NIYnc0Mm9adWJyX2l3QmEwcmRxTXJGa2szSjQ4NFRuRFl5RVUtOC0xM3lyNDVvdlBn0gHWAUFVX3lxTE9FZ3hpVGN6NUlYOFVLbW5DYWNDd0NZaF9jWThFVUljZ2U1cUtGS05JYTBPVGxHODJMX3V5RjdkT2p6NGlkWld4eFZpUGE0RmhyV1QzdVRQNVdCdnd5MHZWWXVsMVF3NmplaGZ6cG1ybi1Jd2ZYMkN4YnNTaTVTOFY1bnB3SlNabTJUMnlBZGVOemc5cGJ2d3RJSEJFY21iSm5XUXYzODcydlcyODRzLUhvdXZBSURaNVROOWNrNUZBYzdaTkVEdTI1WWNicll2MnFNeWJWWXc?oc=5)
-- **摘要：** 中国和波兰的中央银行在黄金购买中处于领先地位，与此同时部分国家则选择减持储备。央行购金与售金的分化反映出不同经济体对储备资产配置的差异化考量。黄金作为储备资产的吸引力受到价格、地缘政治和货币政策等多重因素影响，相关动向对全球黄金需求结构具有参考意义。
+- **原标题：** Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity - AP News
+- **来源：** AP News
+- **发布时间：** 2026-12-18T19:48:00+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMinAFBVV95cUxNdk1ENHFRMWRTblFoNlVMOUs3NndrV3ZNRmhDNHpUd1k5QmFZbUs2aTg5RHJHcko2MVlNUzJZVVlhcTRTOGFBVnpHTmVDMG82ZXR2OE5GUjNaeTVCWlEyai1OZm8xMjQzeW1FR0dVTkVtNm13Z2J0ekluNERhdjEtQ3FYRWlTbW9LbE0yTXJWaG5ObTIxc1FPbVEzV04?oc=5)
+- **摘要：** 美联社报道，冬季燃料展望显示，多数天然气用户将迎来相对有利局面，但石油和电力领域前景不佳。该判断涉及不同能源品种在冬季需求下的价格与供应差异。候选信息未给出具体价格预测、幅度及地区范围，实际影响程度尚不明确。
 
 ## 股票市场 Top 3
 
-### 1. 卢特尼克参议院作证后英伟达股价走高
+### 1. 法官拒绝放宽大麻监管，大麻股下挫
 
-- **原标题：** Nvidia shares jump after Secretary Lutnick's Senate testimony. Here's what it means for the company - CNBC
+- **原标题：** Weed Stocks Slump After Judge Rejects Easing Cannabis Regulation - Bloomberg
+- **来源：** Bloomberg
+- **发布时间：** 2026-12-18T20:36:11+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMitgFBVV95cUxQU3lDWFJyZ21NbzNBT3NsUWlMNkNpMVZzZVZ5cmNsVlRyeGpaOThOaFhzLXhhOXRXS3BLSENXWkMzQnN4R0VPQjNGYnVCcnhwaVlfVXozcUtNaENsNi01UmNtaGNKVmJLU0p6T0txemI0dk1vSEJ5VVItQTEtWC1hZ3ZEUDVoNGp4SzNKcE1VcWlIX2drOE02UmVVVEZiZ1VNTU9oSnV1ZlZRZGpLTl9pRElkWktydw?oc=5)
+- **摘要：** 彭博社报道，在一名法官拒绝放宽大麻监管规定后，大麻相关股票出现下挫。该事件表明监管预期落空直接压制了板块表现，构成明确的股价催化剂。候选信息未披露个股名称、跌幅数据及法官裁定的具体内容，市场影响范围尚不清楚。
+
+### 2. 股市大幅反弹，市场谨慎期待圣诞涨势
+
+- **原标题：** Stocks’ big rebound fuels cautious hopes for Santa Claus rally in the week ahead - CNBC
 - **来源：** CNBC
-- **发布时间：** 2026-12-17T17:40:00+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSks4SnF3aTl6Y3RvWEV4VEx0WjV0ekh5NlZ1bERaenhWNnh4emV6aTFEWjVYZTd6NGI2U190Rk9qMHQ0MV9YWEQweEozSlRVLW8yQzJfYmRuZUR2ODdCaFlrWVBzdllGZ0s3TFBPek1vODdDclk0U1FHVzRrRk4tR0Y2N0NvOXBrYld5MFJXenNUWnFjVnhhWU9hZ3dsR1N2MGotRUsxN0o2ekF2QlhQMTljOUhkVUR5Q3hRSEYxOUZRbDdLeEdEWExBemVwWnNDeEZGSmtR?oc=5)
-- **摘要：** 英伟达股价在商务部长卢特尼克出席参议院听证并作证后走高，报道未披露具体涨幅。市场关注此次证词对英伟达业务前景的含义，该事件反映政策与监管层面表态对科技龙头估值具有直接影响。关于股价上涨的具体幅度及证词细节，候选数据未提供更多信息，仍有待进一步确认。
-
-### 2. 美光业绩超预期营收增逾四倍，股价仍下跌
-
-- **原标题：** Micron beats on earnings as revenue more than quadruples. Stock still drops - CNBC
-- **来源：** CNBC
-- **发布时间：** 2026-12-17T21:06:58+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiekFVX3lxTFB2UzVxZ2I0Znk5ZHVyR1ZMV3hHX1d4d3NWaWRLUVhZbEs2bVFhT0pFT1poMmJsenFwaUtHSjZCS0h1eDB2OXNITlZzZGpyQ2hTZUtEOFhLZzFaWnNneGdYTm92ZUJqUzBrVmhBejdzekpfcE54V0RNaUdB0gF_QVVfeXFMTTZzaG1qNlItenNsbjd6ZVBaU1dGRFBaNjViXzJwRlcyVTBjVjJRaUwtMkJzOXhYWVpyMERDaTdUa3Z3ajJMUkRoZG9pcURnTnE5X3hjMGZmRm5OMkpqSnJhSXFSR3I4Y0RLN2g4dzY0Q1ZCekExSmtlYjhjaDRvSQ?oc=5)
-- **摘要：** 美光科技公布财报，营收同比增长超过四倍，盈利超出市场预期，但股价仍然下跌。强劲的基本面与股价表现出现背离，显示市场对高增长预期已较为充分定价，或担忧后续增长可持续性。财报反映存储芯片需求旺盛，但股价回落提示投资者对估值与未来增速的审慎态度。
+- **发布时间：** 2026-12-18T19:03:54+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMimAFBVV95cUxOTmtSeVNKSmpBOVZ4bHNnRHZQU1I5WFhMUTVCRHNYYmhxNHVYblF5Z1FxNVJzeE9PUmx3Y005YVlPVmJCWk1IUmhCTVZFcU9XZzBURjFmWkVLV0ZULTJtdlNKWFhhaV93Mm1wNS10WTlsdHE4M1lsaE8tUnJlMDhrWkJYYnEyMkFSX1VEeThOOUE1M3pWanducw?oc=5)
+- **摘要：** CNBC报道，股市出现大幅反弹，令市场对下周延续圣诞涨势抱有谨慎期待。报道聚焦主要股指回升后的短期情绪，但候选信息未提供具体指数点位、涨幅数据及反弹驱动因素，本轮回升的持续性与广度仍不明确。
 
 ## 科技产业 Top 3
 
-### 1. 美光将在纽约投资250亿美元建先进封装厂
+### 1. 台湾将调查被美国制裁的芯片转运行企业
 
-- **原标题：** SIA Applauds Micron’s $25 Billion Advanced Semiconductor Packaging Investment in New York - Semiconductor Industry Association | SIA
+- **原标题：** Taiwan to Probe Firms Sanctioned by US Over Chip Diversion - Bloomberg.com
+- **来源：** Bloomberg.com
+- **发布时间：** 2026-12-19T13:17:31+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMitgFBVV95cUxQd05rVnBHcXo3QUdIV25KclV1VzJLOFdVbDNwU1RLdDl5QzVFUXNnWDVpc1dQX2V2Uno3QmdMVFJUd0NGd1AtQmJnRHB0amVhNFBXX20tbnpwZ0QyNmJRRTVDb0lNa1BOZDE0TGtoMG9uZ0MtRlJ4QzRrY21ZM1o0dVVVOTBxUWtVLTluTTJUTHpuVUg5T2g1V0E4Qzd2bDB4LV9fOUF3WUU0U2FxNEFwMkNkcENRdw?oc=5)
+- **摘要：** 彭博社报道，台湾将对因芯片转运问题遭美国制裁的企业展开调查。此举显示地方监管机构正配合美方行动，可能对相关半导体供应链企业形成合规压力。候选信息未披露被调查企业名单、具体制裁措施及调查范围，处理进展尚不明确。
+
+### 2. 美国半导体行业协会就实体清单更新发表声明
+
+- **原标题：** SIA Statement on Updates to the Entity List - Semiconductor Industry Association | SIA
 - **来源：** Semiconductor Industry Association | SIA
-- **发布时间：** 2026-12-17T21:36:20+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYlFnS1B3MFJFTGV2Smh0UzFpWG9hM0RJUFpKVmdxMmhVd21VNDJiRWVsaWdxNmFzckEzZ1hUNzMzMkoxOFdCUXNnSHBMeGFLYmhzOXk5VEZ2RHl3R1U5dDJKRWdDX2VCYV92VWVnWTdTSlY5SGNvdXpYenhBU1NPSGdiZWVqX0ZVSDlfdE9GX04yYnRkaExMSlNXR2JKWkpBendONVJjRVpQUEFTaXhWTW5mdDVCN0tTRExv?oc=5)
-- **摘要：** 美国半导体行业协会对美光在纽约投资250亿美元建设先进半导体封装项目表示欢迎。该投资聚焦先进封装能力，属于美国本土芯片制造与供应链建设的重要一步。项目有望强化国内半导体产业基础、创造就业并提升先进制程配套能力，其落地进度与产能规划仍是市场关注焦点。
+- **发布时间：** 2026-12-18T22:18:05+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGNxMFZxcUdQWjhDQUx1eXZPZmwzVC1PRmhNdWIwUEJvZjZ4VlpPYTVfdHpWbS1rN0stQS1QSklpRFR3bDRhOXF2SWhUQnltRVpJQlJGYmh4UWlIMDVEaHdwWFNwWFpmYWkzVXUtUVdIbGdCcUFDWHpqSlh5RlU2Zw?oc=5)
+- **摘要：** 美国半导体行业协会就美国实体清单的更新发布声明。该声明针对出口管制名单调整作出行业回应，涉及半导体企业的合规与经营环境。候选信息未披露清单具体新增或调整对象、声明立场全文及政策生效时间，细节仍不明确。
 
-### 2. 中国发布核技术突破指导方针至2035年
+### 3. 新加坡MoneyMax、Beyond The Vines等企业报告网络安全事件
 
-- **原标题：** China issues guidelines on nuclear technology breakthroughs through 2035 - South China Morning Post
-- **来源：** South China Morning Post
-- **发布时间：** 2026-12-18T09:02:31+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHpQX2prelkzMXBzNkM3dS1pOHVtYVNuMnVBeUhOMEppa1BkRVlIdmhzQWYtMkxpc0o5SFhrQ1Y4cE5FRS10WjRGZ1JqTm82QWQxaXdHaTVBaXZtNV9paWQtd0RuSjIwZUlIQTlrMzNjdkxGeFJ3R01SaG52ay1UX1FfSGRqLXZsZUVwUWU2RGVpMEEySTl1NC1QdUFMT3Mtd25ycm51UW93WW0tWEZmMk53S2V5U3lEWHdrWEtCQUtDOE9QT3fSAcYBQVVfeXFMTzRIclRwTFY3WEVlenBZY3k4dEotM2hNZjdsT1dmdER0MUYtejlZQmw0a0ZUdHRuNUc2NTgxb2tPRkE3a09RVktwVWYzeWtHMkltaDJRUk4wS05EalotLUtFRlFKZkJzbnJJN0Qwd1QyRndJc3A0VlJmcjB6RllGU210NFdlZExheVc1MERDSXNZNkpmQ1JQUjFhRC1hY0hMUndJWDhoLW1qdjBKU2lJbjk3a0YxY0VTMkotWTI1Vy0zbjlTc2h3?oc=5)
-- **摘要：** 中国发布指导方针，规划到2035年实现核技术领域的突破。该政策为国内核技术的发展路径与重点方向提供指引，涉及研发与产业应用等环节。作为战略性技术领域，核技术的推进关系到能源结构与高端制造能力，相关目标的具体指标与实施措施在现有数据中尚未披露。
-
-### 3. 微软报告称AI正改变外国影响力运作手法
-
-- **原标题：** When propaganda becomes entertainment: How AI is changing foreign influence operations - The Official Microsoft Blog
-- **来源：** The Official Microsoft Blog
-- **发布时间：** 2026-12-17T16:02:29+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNFJ6MnYyRjliWmxZZGt2azZyTHZoRmpKalJmV3VFWDFUZmxSM3UtRHV5M0tPMzhYN1VwMm9BU09iaV9wVTk1bVNSN2kzWFNrRWRDRE1rRG5nUnM0aC1vdnZuMFhmS1Jnak1WZUw2TlJnd1pHdmpVdkg0OW1aaGhmT2VTZGxkWFNMcW9NRFJraHZSMTJHMFRHcWJOaUQwempSSkJmc011aTVMdktGYzZUWUp3VmUyUGo4SGp0RC03bGN4ZFd6ZE9VNm42SDFPY2ZmS1NlR3Rn?oc=5)
-- **摘要：** 微软发布报告，指出人工智能正在改变外国影响力运作的方式，使宣传内容更具娱乐化特征。该报告来自微软威胁分析中心，关注AI工具在信息操作中的应用变化。相关发现提示生成式AI降低了内容制作门槛并扩大传播效率，对信息生态与平台治理提出新挑战，报告未披露具体案例细节。
+- **原标题：** MoneyMax, Beyond The Vines among latest Singapore businesses to report cybersecurity incidents - CNA
+- **来源：** CNA
+- **发布时间：** 2026-12-19T03:35:00+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaTBIZVRuRmlMWGYzQm1qeWU0V1czYkxzTEV0ZW5EX2tha0FlZnZQOU0xRVJJVGdqU29hT0NmWjdvbkNjQ29maXpnd0thQ3ExYlVwX1lFYnlHQVFlemdTNFdyMVdOejRfWXBjalpHanktZzhwWHBxejBCZVBZcTNSandMbkJQb1FQeTlDRWZfbUJ4bGdpVFZwdkxPQlBZVmZOM1lWX1pReUs?oc=5)
+- **摘要：** 新加坡媒体CNA报道，MoneyMax、Beyond The Vines等新加坡企业成为最新报告网络安全事件的商家。连串事件凸显当地企业面临的数据与系统安全风险。候选信息未披露事件类型、受影响客户规模、损失及涉事企业采取措施等细节。
 
 ## 消费 Top 3
 
-### 1. 《GTA6》热销带动英国商店销售额超预期增长
+### 1. 克罗格遭裁员质疑，强调门店投资与就业创造
 
-- **原标题：** Huge demand for Grand Theft Auto VI drives up shop sales
+- **原标题：** Kroger touts store investments, job creation as it faces blowback over layoffs - Grocery Dive
+- **来源：** Grocery Dive
+- **发布时间：** 2026-12-18T16:27:05+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMipwFBVV95cUxNZEJtUUVRZ1piWTlKMEpvWm9ESlhZTEItdHRaZkhNNUxTT056YXdTZENBMGF2QnliN0wzaVZGci1Dc2hBcHhOMlRHQlI4dlZ1N1VRMkh0YmVoTjRsMjlENHR6T1RDUUpOTmtzOWdjTzJzVUF1X2hhM0hKd2otejVOZWF4UERZWTNkZ1hiX3BJZ09BVGNhRHk0V0ZjMVE1Ui0yVVZyMm1DOA?oc=5)
+- **摘要：** 据Grocery Dive报道，美国零售商克罗格在面临裁员引发的反弹时，强调其门店投资与就业创造举措。该表态试图回应外界对其用工调整的批评。候选信息未披露裁员规模、投资金额及具体门店计划，实际用工影响尚不明确。
+
+### 2. 纽约市监控定价禁令正式生效
+
+- **原标题：** NYC’s surveillance pricing ban takes effect - Grocery Dive
+- **来源：** Grocery Dive
+- **发布时间：** 2026-12-18T21:13:56+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQclNZUlI4d2pSZ2lDVEdlSjg0UlhVMzhOcWlUVVNVa1BCZUtrcEo5QUNlSWItaEs0SFlPUE15TzJ0NnBpZk9uUnVrRXBTc29rV2hUaE41SlFMRGlVaGJlaEZUMU1Ob2pmVTZRTkVtX1I2YVV5UkRtVVhSWFg5LURyQzdjVG5zckF1bG1Z?oc=5)
+- **摘要：** 据Grocery Dive报道，纽约市针对监控定价的禁令正式生效。该规定限制商家利用消费者数据实施差异化定价，涉及零售与消费市场的定价合规。候选信息未披露禁令的具体适用范围、执行机构、处罚措施及豁免情形，影响程度仍待观察。
+
+### 3. 英国零售协会称年末圣诞购物激增至关重要
+
+- **原标题：** Late Christmas shopping surge 'essential' says retail association
 - **来源：** BBC Business
-- **发布时间：** 2026-12-18T10:28:56+00:00
-- **原文：** [查看原文](https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss)
-- **摘要：** 英国11月商店销售量环比增长0.3%，《侠盗猎车手6》的旺盛需求与黑色星期五折扣共同提振了消费。游戏大作发行与促销季节叠加，推动了零售数据的意外回升。这一数据反映娱乐内容消费对零售的带动作用，但其可持续性仍取决于后续消费信心与季节性因素。
-
-### 2. 耐克营收利润不及预期，所有主要市场销售下滑
-
-- **原标题：** Nike misses earnings and revenue estimates as sales drop in all key markets - CNBC
-- **来源：** CNBC
-- **发布时间：** 2026-12-17T17:00:01+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMib0FVX3lxTE1lODRONjhINW9FcHpRenZGSE5ZVXU1d0lrd2dxX2ZNY2ltLUxheHdFTVFRSDVGQ0dDbUtERnFoM0MxZ0luVHFwVFA1WFA5Nld2U2NkQ1UzUEpZeUJuMjVqVW5GWUNkLUgweHVLYkNPONIBdEFVX3lxTFBJTlR4bjRNdkVOYmlDQTJPWkc2UEIyTUg3S09IakQ2X0Y1QnYwZHRWSTBiMnZFX1dYMmNXdlBRdlRFdVk0Z3RmeDM0U202ZFJXZjlTR3hVMVN2MmRSSjQ3RHFMdmo2c2tJWVRranZsd3ZaV1Ry?oc=5)
-- **摘要：** 耐克公布的盈利与营收均低于市场预期，所有主要市场销售均出现下滑。全球范围的销售疲软显示公司面临需求与竞争压力，业绩不及预期引发市场对其增长前景的担忧。作为全球运动服饰龙头，耐克的表现对消费板块具有指标意义，后续关注其产品与渠道调整能否扭转业绩颓势。
-
-### 3. 美国议员投票通过禁令，对华车辆销售禁至2042年
-
-- **原标题：** US lawmakers vote to ban Chinese vehicle sales until 2042
-- **来源：** BBC Business
-- **发布时间：** 2026-12-17T16:30:26+00:00
-- **原文：** [查看原文](https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss)
-- **摘要：** 美国立法者投票通过措施，禁止中国汽车在美销售直至2042年。由于高关税已使中国汽车实际上难以进入美国市场，该措施被认为主要具有象征意义。尽管如此，它反映出汽车产业与贸易政策上的保护主义倾向，对中美汽车产业链及未来市场准入的安排具有长期政策信号作用。
+- **发布时间：** 2026-12-19T09:01:46+00:00
+- **原文：** [查看原文](https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss)
+- **摘要：** 英国广播公司报道，苏格兰零售协会表示，年末的圣诞购物激增对零售业至关重要，并称生活成本危机已拖累交易表现。该表态反映消费旺季对零售商营收的关键作用。候选信息未披露销售数据、增幅及具体品类表现，实际提振程度尚不明确。
 
 ## Cloud Infra Engineering Top 3
 
-### 1. 谷歌在乌拉圭启用8.5亿美元数据中心
+### 1. Iren在加拿大推出云服务
 
-- **原标题：** Google launches $850m data center in Uruguay - Data Center Dynamics
+- **原标题：** Iren launches cloud service in Canada - Data Center Dynamics
 - **来源：** Data Center Dynamics
-- **发布时间：** 2026-12-18T14:59:45+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnBQb181eUpYZ19RZktLVGk3LTdnLVRSQ0ZoRHJ3dzhrVlYxUGdJT0ZuQkl0SVllaW9Ic1pmNjhqNlkxZnFzOTRyYjFsVldJd0RXbU85bWFEOHFVR3ZMSFdvQ1RPUkxidkJ6R3BUYmd0cTZ0VkM2MFJMdmwxck5mYXA3Q21ORUlEUEVUTjZHM3E?oc=5)
-- **摘要：** 谷歌在乌拉圭启用一座价值8.5亿美元的数据中心。该项目属于云计算基础设施的实质性扩建，反映出主要云厂商持续加码海外算力布局。数据中心的落地有助于提升区域云服务与数据处理能力，也带动当地投资与技术就业。项目投资规模已披露，但具体容量与上线时间表尚不明确。
-
-### 2. 亚马逊云科技推出Aurora数据库集群组预览版
-
-- **原标题：** Database cluster groups for Amazon Aurora is now available in preview - Amazon Web Services
-- **来源：** Amazon Web Services
-- **发布时间：** 2026-12-17T20:32:36+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMirAFBVV95cUxOR1NXTmdlQW1UeGZVOTdnR2pyeFVLbEZqYkQ2cHVWMjVfOEtPcjktak9vTjRQTnVVdU9NUnhnakQ4LUJqMjcxZnZ6cW42cjhIS2FZSXIxeGdKeE5WV2RvcDdBekRia1NEZ1ZuazJLaTZWbkxzQ1JmNkVuN0liY3h3dnRHOS03d293M29oWGRWcE9NNk4xSXpUZl80eEdlQmN0eHp2c1FMdURwaXFr?oc=5)
-- **摘要：** 亚马逊云科技宣布Amazon Aurora的数据库集群组功能进入预览阶段。该项能力面向数据库架构管理，允许将多个集群统一组织与运维，属于云平台数据库服务的工程更新。预览版的推出为企业客户提供更灵活的数据库管理方式，其正式可用时间与定价的细节在现有数据中尚未披露。
+- **发布时间：** 2026-12-18T16:24:46+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc3JtMzllVWxoSGg2cktpaWhzOEx2RXZwSmpiRzlwTHo5eVk2T2RFV3J3RTR6SDRDb0FaZkF3WWtabUlLVDRjQTEzakZjUnFRd1hLeERhSUtBc1lRZHNvcXNZcVJ2aEduelR3Z1l1b3JOZ2RLTy1RTGNaSmpNNlo5azhaYV9jQ1Rj?oc=5)
+- **摘要：** 据Data Center Dynamics报道，Iren在加拿大正式推出云服务。该举措标志着这家公司拓展其云基础设施业务至加拿大市场，可能增加当地云计算与数据中心服务的供给。候选信息未披露服务范围、数据中心位置、投资规模及客户情况，细节仍不明确。
 
 ## AI 前沿 Top 3
 
-### 1. Anthropic推出Claude Conjectures新项目
+### 1. OpenAI发布支持全双工视频的GPT-Live-1.2
 
-- **原标题：** Introducing Claude Conjectures - Anthropic
+- **原标题：** Introducing GPT-Live-1.2 with full-duplex video - OpenAI
+- **来源：** OpenAI
+- **发布时间：** 2026-12-19T08:08:17+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5)
+- **摘要：** OpenAI发布GPT-Live-1.2，新增全双工视频能力。该版本属于实时交互模型的工程进展，指向语音与视频同步的实时应用场景。候选信息未提供性能基准、可用范围、定价及与前代的具体差异，模型实际能力与开放程度仍有待进一步确认。
+
+### 2. Anthropic扩大AI研究安全保障措施
+
+- **原标题：** Expanding our safeguards on AI research - Anthropic
 - **来源：** Anthropic
-- **发布时间：** 2026-12-17T17:02:10+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5)
-- **摘要：** Anthropic宣布推出名为Claude Conjectures的新项目，这是候选数据中该方向的唯一发布消息。然而，现有信息仅包含标题，未说明该项目的技术原理、功能定位、目标用户或发布时间，其对AI研究与产品生态的具体影响尚不明确，有待官方进一步披露细节。
+- **发布时间：** 2026-12-19T01:45:19+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5)
+- **摘要：** Anthropic宣布扩大其在AI研究方面的安全保障措施。该举措涉及对前沿模型研发过程的治理与风险管控，反映行业对AI安全问题的重视。候选信息未披露新增保障的具体内容、适用研究范围及执行机制，实际约束力与影响仍有待观察。
+
+### 3. 谷歌发布Gemini Helium：面向高负载的快速AI
+
+- **原标题：** Gemini Helium: fast AI for high-volume workloads - blog.google
+- **来源：** blog.google
+- **发布时间：** 2026-12-18T16:35:20+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnWm9uS2hzbFFTdGJKWVRRWk9uZmJ3YlJSSGwtQVROWDBpMTN3eDUtMlhLT3FzMnZSb0t0cjhoVjNHZFhhZzcxcU5mcDFaR3M0UHlES2xOTGQwNHcyYi1FQ2JoMnBqQQ?oc=5)
+- **摘要：** 谷歌博客介绍Gemini Helium，称其为面向高容量工作负载的快速AI方案。该发布定位于大规模推理场景下的速度与效率优化，属于工程与产品层面的进展。候选信息未披露模型参数、性能数据、定价及开放范围，实际表现尚需进一步验证。
 
 ## 国家新闻
 
 ### 新加坡 Top 3
 
-#### 1. 新加坡金管局与FinDev Canada签署气候投资备忘录
+#### 1. 新加坡多家企业报告网络安全事件
 
-- **原标题：** Monetary Authority of Singapore and FinDev Canada Sign MoU to Mobilise Capital for Climate Investments in Asia-Pacific - Monetary Authority of Singapore
-- **来源：** Monetary Authority of Singapore
-- **发布时间：** 2026-12-18T01:05:01+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYTZyMG1zSWhuOEY3S3NWX3VoZHY4OUd4UG9kQmxPSWdGSTBhNTBWYXI2eDd2eDlMdDFyLUNlMFN5aTBoM1dHTnRSQ2p6cXRWeG5xWGFyV3NjRlczTmt2YzR4ZXA4M3BYZzVwUVlINzUzN0dzZ3NkY0ZoYWRPV3Jhb0RHTkpvQjRiTkhMbHlnUlk2RHYxSGVUVTgtWU5PcG1pVWJYcGZMTEhyUFBHSVIzd1JWLUJGVDJuSlFGM2FuMEwwUy1NS3hNRG1tOHM2YndLa2RpUg?oc=5)
-- **摘要：** 新加坡金融管理局与FinDev Canada签署谅解备忘录，旨在为亚太地区的气候投资动员资金。该合作聚焦跨境气候融资的资本动员，反映推动绿色投资的共同意向。备忘录的具体出资规模、项目范围与时间表在候选数据中未披露，其实际落地成效仍有待观察。
+- **原标题：** MoneyMax, Beyond The Vines among latest Singapore businesses to report cybersecurity incidents - CNA
+- **来源：** CNA
+- **发布时间：** 2026-12-19T03:35:00+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaTBIZVRuRmlMWGYzQm1qeWU0V1czYkxzTEV0ZW5EX2tha0FlZnZQOU0xRVJJVGdqU29hT0NmWjdvbkNjQ29maXpnd0thQ3ExYlVwX1lFYnlHQVFlemdTNFdyMVdOejRfWXBjalpHanktZzhwWHBxejBCZVBZcTNSandMbkJQb1FQeTlDRWZfbUJ4bGdpVFZwdkxPQlBZVmZOM1lWX1pReUs?oc=5)
+- **摘要：** 新加坡媒体CNA报道，MoneyMax、Beyond The Vines等企业成为最新报告网络安全事件的本地商家。事件反映出新加坡企业面临的持续网络风险，涉及客户数据与业务系统安全。候选信息未披露事件性质、受影响规模、损失及企业应对措施等细节。
+
+#### 2. 新加坡在美国展示首架F-35战机，飞行员培训2027年启动
+
+- **原标题：** Singapore unveils first of 20 F-35 fighter jets in US, aircrew training to begin in 2027 - CNA
+- **来源：** CNA
+- **发布时间：** 2026-12-19T01:47:00+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMikwFBVV95cUxQU1FuRXZKYUpncXJPdVJHeWZDRWxNUFdOUXRRQ1ZUbjk4YllPNUVKVWVLa25YeG9RVVdjbGtYb0w4eC1yWkFjaTJhaG5UMnA2UlBoWGhFMVg0MTdkVE54eVJrN3cyREQyN2d3RFVBa2xLTzRiY0RHdVZCY3JMdHA4dlRqNjJJRTBKeTFCdHV5bmcyelk?oc=5)
+- **摘要：** 新加坡媒体CNA报道，新加坡在美国揭幕了其订购的20架F-35战机中的首架，机组人员培训将于2027年开始。该采购涉及国防装备与长期能力建设，具有大额资本支出与产业影响。候选信息未披露合同金额、交付时间表及后续部署安排等细节。
 
 ### 中国 Top 3
 
-#### 1. 美国立法禁止中国汽车在美销售至2042年
+#### 1. 香港新东盟贸易中心联合创始人卷入美国欺诈案
 
-- **原标题：** US lawmakers vote to ban Chinese vehicle sales until 2042
-- **来源：** BBC Business
-- **发布时间：** 2026-12-17T16:30:26+00:00
-- **原文：** [查看原文](https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss)
-- **摘要：** 美国立法者投票通过措施，禁止中国汽车在美销售直至2042年。由于高关税已使中国汽车实际上难以进入美国市场，该措施主要具有象征意义，但显示在汽车贸易上的保护主义立场。该禁令对中美汽车产业链、企业出口预期及未来市场准入安排释放长期政策信号，实际影响有限但值得关注。
-
-#### 2. 赴华委内瑞拉原油油轮改道东南亚
-
-- **原标题：** China-Bound Tankers With Venezuelan Oil Pivot to Southeast Asia - Bloomberg
-- **来源：** Bloomberg
-- **发布时间：** 2026-12-18T05:58:00+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMivAFBVV95cUxPYjdtUFVCMDVfYTlwMDBSazdndjloazVrUTRHMGRYblFra0pLRGhoMUUxX3E5dXBtLWNUeXU5X2I1LUZNWnpjeFF5ODJoZG11Q2RiRFJyUlpzbmY0ekFzWW5qTnpyZnpNZFZLa1JhTC04TFpGdDBYem9IR0VZUTlrMUZPU1hvSUM5a25ZcDdMQWRta1RBR19wbEVGUHdhdjlqbm1acW5id3B1UlctRnRjZGhTaGx1ak4xdXd5eg?oc=5)
-- **摘要：** 运载委内瑞拉原油、原计划驶往中国的油轮转向东南亚地区，反映相关原油贸易流向的重新配置。这一变化可能影响亚洲原油供应结构与海运运力布局。贸易改道的动因、持续性及其对中国原油进口与区域油价的影响，在现有数据中尚未披露，有待进一步观察。
-
-#### 3. 中国与波兰央行引领全球央行购金
-
-- **原标题：** China, Poland central banks lead gold purchases as some nations offload reserves - South China Morning Post
+- **原标题：** Exclusive | Co-founder of new Asean-linked Hong Kong trade centre embroiled in US fraud case - South China Morning Post
 - **来源：** South China Morning Post
-- **发布时间：** 2026-12-18T01:00:09+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWDB2SzF4ajFHQUk4aDZIWDh0WmFsT1FaQmMzZlJZai1ndlYxY3A5QlcyUjB6Q1ROVzFNN3NIX2VGdGJpdWp1U213WlZUdEYyd3dtMDQ1MXppcmd4VGtiVFpLZnJieEdmdlJHd3ExZ2dnWDhSNTVOQm5ZandTcF9tRGY1eWtGeTdTTnlHVUZFMmVRd0V1c25Na1BjU3NVNGV1aWlya1NIYnc0Mm9adWJyX2l3QmEwcmRxTXJGa2szSjQ4NFRuRFl5RVUtOC0xM3lyNDVvdlBn0gHWAUFVX3lxTE9FZ3hpVGN6NUlYOFVLbW5DYWNDd0NZaF9jWThFVUljZ2U1cUtGS05JYTBPVGxHODJMX3V5RjdkT2p6NGlkWld4eFZpUGE0RmhyV1QzdVRQNVdCdnd5MHZWWXVsMVF3NmplaGZ6cG1ybi1Jd2ZYMkN4YnNTaTVTOFY1bnB3SlNabTJUMnlBZGVOemc5cGJ2d3RJSEJFY21iSm5XUXYzODcydlcyODRzLUhvdXZBSURaNVROOWNrNUZBYzdaTkVEdTI1WWNicll2MnFNeWJWWXc?oc=5)
-- **摘要：** 中国与波兰的中央银行在全球黄金购买中处于领先地位，与此同时部分国家选择减持黄金储备。各国央行在黄金储备上的分化操作，反映对储备资产配置的不同判断。黄金作为储备资产的吸引力受价格、地缘政治与货币政策影响，相关动向对中国外汇储备结构与全球黄金需求具有参考意义。
+- **发布时间：** 2026-12-18T22:00:15+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZnl6UW16OTBYeVp1RXNFcDZJX0VtZjFLcnhIYy1zUjBPMVNKalp1TWozYVFQN2lYRllwSUFYUlh0LVdacVB6VE81VmNGVmxDMkI0VnR0WUg3bjUtblBWbVlOb2hia2gxajBINTJPRWh6Q1FMU2tXaHE2ZFFlZ0VGRnZvbHlUSVE5SHBTNmRHaTlBT0RRQXhIZlR3Z08tTXZQRFhZSkpPRGd2U1FIY0JZeWFnMnI3VzNTcEFQYklxdEx1OURhaXplQlNmOWJFSEU5YV9kdFVkNFNOc0s4NnFGalNMYy1IQmJLcGtZ0gHrAUFVX3lxTE5lbEtZbmlsRUl4M1VEdkl5SzRkaURoekZjYzlnNEpXQjRMRnVpX2Ftd01pcVVDZnhWdEY0ZURqb3dJWTNRRXloV1ZPU1kwc0lNZmV0RWRJN1YzOEtRbXQ0TE1QdzdSVWhCdXFQNUFCSlo5MG5mNGR6cVhpRFdLRWhDaDBLaVVKay1SSWpZSy1xb3pLdnBFbEt5S01DTkVXdlNGNFZ1SlVVanJoS1o4ZXZsa3B5TDFrYTU5bXQwY2RnVU9IbE5WcW1QMUtTQ3IySHZoalgzYjBvZkRqSUxDRnpsSzFDa043bVcxYzg?oc=5)
+- **摘要：** 据《南华早报》报道，一家新设的与东盟相关的香港贸易中心的联合创始人卷入美国一桩欺诈案件。该事件可能牵涉跨境贸易与商业合规问题，影响相关机构声誉与运营。候选信息未披露当事人身份、指控细节、涉案金额及案件进展，情况仍不明确。
+
+#### 2. 太盟投资从恒大到雅居乐，掘金困境房地产
+
+- **原标题：** From Evergrande to Agile, PAG digs deep for gold in distressed property sector - South China Morning Post
+- **来源：** South China Morning Post
+- **发布时间：** 2026-12-19T03:00:13+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2pLbUwzaHMySTJRS1BZZm9HOEtfby16VWxqVDBVYmFiWXBvTzZ1aGRHeVltT19oU0hwc0dxNnIxaTE0cHJoUmltU0hGMTZLanV2alRTM1FNdlpxYmhGTGlJOUVDSDhrdGVCN0l5ZWxOSXVmQ2VBdGxWcURid3NNempTd0ZhejA3NmViNXNVYkxaclI4bWR5NjJaMWFOLVdhb0pNaEg2U21YVnFn0gGsAUFVX3lxTE1KbVZVRWR2c3I0aGJTbVBaVE05N0hLZzNaU1FkcGZCMC01ek9rWFFUWEloc3MxSXVQRjJ6NjFBNjN0QmxJWk96aGFWN3dPTmtOeElQcjktcTBsSHkzZFU5bEJrZTF6MkVNNFJIN2xaM2pVTjVfS1JFWXc0MjZ1U0Y1amdxVDJFemZtM0tmT3ZMdDNPWmNYb05nUEtUTk5xVzB3SVZWS0hWQ1YyOFQ?oc=5)
+- **摘要：** 据《南华早报》报道，私募股权投资机构太盟投资正深入困境房地产领域寻找机会，标的涵盖恒大、雅居乐等开发商。此举反映资本对中国地产不良资产的价值重估与布局。候选信息未披露具体投资金额、交易结构及标的资产细节。
+
+#### 3. 美国新制裁瞄准古巴对中国太阳能板的依赖
+
+- **原标题：** New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels - Bloomberg.com
+- **来源：** Bloomberg.com
+- **发布时间：** 2026-12-18T18:59:40+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMitAFBVV95cUxQNjJ3T2FXdTJGcTJBTGE1NlFIaFRDUXVVbWVNdWtKVWRBU18tWGFBWDVPT2t0OHVDcWVoY2d2YnVibllhYXRJeGJSOU1UZ0hhNEh5T0dUWTBEV05ENEN4LU9iYjRpT2R3YTF2MGtWWjRQTnkxWTNJY3RwQ1NQZ3dzU0hMTGZwSU01SGdvTmRRcmhScFlNTDNGRzBRa2VUQU1hSzRkMlUxM1k4bU9PQjBLaTFwX2I?oc=5)
+- **摘要：** 彭博社报道，美国新一轮制裁针对古巴对中国太阳能板的依赖。该措施指向清洁能源供应链中的贸易环节，可能影响中国光伏企业的出口与相关项目。候选信息未披露制裁对象、具体条款、生效时间及豁免安排，实际影响范围仍有待观察。
 
 ### 美国 Top 3
 
-#### 1. 美国发布2026年第三季度国际交易与投资头寸数据
+#### 1. 美国实际平均时薪同比下降0.7%
 
-- **原标题：** U.S. International Transactions and Investment Position, 3rd Quarter 2026 - Bureau of Economic Analysis (BEA) (.gov)
-- **来源：** Bureau of Economic Analysis (BEA) (.gov)
-- **发布时间：** 2026-12-18T13:30:00+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTW1LNkF0YlVjVjVJekpFVmlCN0cyOWx5Y0Q5VkpUMnJsenhsQlh4eXZmOWFQYkZ1S01mZ2s1RHRpUzh6ZlZSQzdiZUtPUG0tQUl1eXpQRjJPY3lNU096MzNUV1pwUmZVYlNrU3BPem94TG1VX2hHLVVsNzgyQVJVQ3FxLU5OZ011RWlnSHF1alY5RGVKQU5OT25IUU5nT29qUXc?oc=5)
-- **摘要：** 美国经济分析局发布2026年第三季度国际交易与投资头寸报告，涵盖经常账户、跨境资金流动及对外资产负债状况。该数据是观察美国外部收支与国际投资地位的重要窗口，对美元走势、资本流动与宏观政策评估具有参考价值。候选数据未提供具体数值，相关差额与变化幅度尚待查阅原始报告。
+- **原标题：** Real average hourly earnings decreased 0.7 percent from November 2025 to November 2026 - Bureau of Labor Statistics (.gov)
+- **来源：** Bureau of Labor Statistics (.gov)
+- **发布时间：** 2026-12-18T18:16:04+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUhxUWxSQkg3SWZJQ1hXUW5xazlfak5wRlJfck9LZFVMTXM0WENWWWFzODJQOFNmSGNJSEFMT28wcTVKMC03VlVxLWpoc2JxVFlrcU1JR2prQ0hPbWNPTDlUWlNVZy13U2ZWZ3FLdm9PMXduTFdIcWFSSkdpVTROOWpwRnJQcEwtMUplWEFWY1hyZTZVcmYzOUlEUnJtcjhXWUJGSkpLTDFPRy1fMEM4QVNpRXA5cVc3cW16UVB3Xy1xZw?oc=5)
+- **摘要：** 美国劳工统计局数据显示，2026年11月实际平均每小时工资较2025年11月下降0.7%。该数据反映经通胀调整后的实际收入承压，关乎居民购买力与劳动力市场状况。候选信息未披露名义工资增速、通胀水平及分行业数据，下降的具体成因尚不明确。
 
-#### 2. 美国证监会更新市场统计，IPO与后续发行募资增加
+#### 2. 美国农业部长庆贺2026年农业、食品与国家安全法案通过
 
-- **原标题：** SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings
-- **来源：** SEC
-- **发布时间：** 2026-12-18T08:50:00-05:00
-- **原文：** [查看原文](https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings)
-- **摘要：** 美国证券交易委员会经济与风险分析部门发布更新后的市场统计与数据可视化，显示通过首次公开募股及后续发行筹集的资金显著增加。该数据反映美国资本市场融资活动的回暖，对评估股权融资环境与投资者情绪具有参考意义。候选数据未提供具体增幅与统计区间，细节需查阅原始发布。
+- **原标题：** Secretary Rollins Celebrates Passage of the Farm, Food, and National Security Act of 2026 that Delivers Certainty for America’s Farmers and Ranchers - USDA (.gov)
+- **来源：** USDA (.gov)
+- **发布时间：** 2026-12-18T16:15:00+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMWIwcHVjT2RJSnNDVmRvRG5IOU1EX195SWtjT1hfeExfTGhmX2FhZktuNmFSamdkRGdaamd1ZFJ5WjdSdWtBTFpXRlprd3lFMF8tWVk0ZFJfbTZCdi1uWG5RMnczSnVNU3dMdUhyeS1EbUROX2NIaGFXWkpRd3RtSjh0RkdZVWNlZlBqNmIxN3NnN25BM1lDVG5aR1IxYmdYNzhWY0lGMGM4RnBZTklkTWdXVWNMTExOT09oZjVyUm1jaGNrUUltZVIyc1BoMjRfRnJnSHBCZjluQkh4ek5BakMzc2JYbFZkMTNOZEJtUnc?oc=5)
+- **摘要：** 美国农业部发布消息，部长罗林斯对《2026年农业、食品与国家安全法案》获通过表示庆贺，称该法案为美国农民和牧场主带来确定性。该立法涉及农业与食品政策，具有行业结构影响。候选信息未披露法案具体条款、拨款规模及生效时间等细节。
 
-#### 3. 大众将在Scout Motors美国工厂生产新款奥迪车型
+#### 3. 股市涨势消退，华尔街迎接三巫日
 
-- **原标题：** Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant - CNBC
-- **来源：** CNBC
-- **发布时间：** 2026-12-17T18:10:00+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE1FNzdFejAwbzZJZUxQeEY1RWF1aGlXZkYxY2VJRmlZMmxja1ktLTBsRHdyRjZOaWdJTXcxaEpsT2d6RzNlUXhVYjV6clUtblI5eWdRTjY1SnFqekJXVVNxS0xXYnpNc2dvR0h6OFJqQmlTZmVBZHlMbUtkYXBPUdIBgwFBVV95cUxQMFNlNlVTeEhzdHh3dUdJMXN5bXVFa2t0M0RFQ3dtTTBmT0Q2SDR4Z3JwX0hRY0paMFBvelNvVmN6SGxvMEV6eUxtZzhYd0xOcG9oTjBOYm9NcXp1MUxtd3hGV2hyYXJVdFJLWXZiTmZ0MFZJeWlTX0VpakxfOGl0Y244aw?oc=5)
-- **摘要：** 大众汽车计划在其电动初创企业Scout Motors位于美国的工厂生产新款奥迪车型。该安排体现传统车企在美国本土的产能整合与电动化布局，有望提升工厂利用率并强化奥迪品牌的本地供应能力。此举对美国汽车制造业投资与就业具有积极意义，具体投产时间与产量规划尚未在候选数据中披露。
+- **原标题：** Wall Street Braces for Triple Witching as Stocks Rally Fades - Bloomberg
+- **来源：** Bloomberg
+- **发布时间：** 2026-12-19T00:09:18+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOW4zOGxFME02OGxSSWFuLUhSMG1yLVcyUVpBMVg3U2t1WFV1bnRVRWJ6b3JoQ3dwd1o3UFR4dC1rX1Bjd3Znc0t0S0pENmZIZy1NbWNKQzhSQlhIM2RWNGVqNXVWR05WNEZlVDdPcjVsMkRlcTZ3ZDB4WE1USzZGRXVGU0lDekNCNldHejRHUW52Z3RjNUhDaGd4ajFGc3NUeGE1QnA2NVZpT1VyRVBCUElOZmg?oc=5)
+- **摘要：** 彭博社报道，在股市反弹势头减弱之际，华尔街正准备迎接三巫日，即季度衍生品集中到期。该事件通常伴随交易量放大与波动加剧，可能影响短期市场表现。候选信息未披露具体指数变动、到期规模及预期波动幅度，实际冲击尚不明确。
