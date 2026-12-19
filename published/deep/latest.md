@@ -1,118 +1,94 @@
-# 每周 Cloud Infra 与 AI 技术深度阅读：2026-12-12
+# 每周 Cloud Infra 与 AI 技术深度阅读：2026-12-19
 
 > 候选窗口：最近 7 天。生成模式：`codebuddy`。本报告与每日新闻报告独立。
 
 ## Cloud Infra Engineering 专业文章 Top 5
 
-### 1. 深入解析 Bigtable 流量：延迟排查与查询优化
+### 1. 在 Cloud TPU 上协同设计全开放前沿模型
 
-- **原标题：** Deep dive Into Bigtable traffic: Troubleshoot latency and optimize queries
+- **原标题：** Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)
 - **来源：** Google Cloud Blog
-- **发布时间：** 2026-12-09T17:00:00+00:00
-- **原文：** https://cloud.google.com/blog/products/databases/understanding-your-bigtable-traffic-with-bigtable-access-patterns
-- **推荐理由：** 来自 Google Cloud 的工程实践，聚焦 Bigtable 在流量画像演变后的真实运维痛点，给出从指标到诊断的具体路径，对大规模 NoSQL 运维有直接参考价值。
-- **核心问题：** 应用上线后流量画像会变化（单行查询演变为前缀扫描、批量取键、跨历史版本过滤），而按方法聚合的运维指标无法区分究竟是哪类读取变慢，定位 99 分位延迟告警需依赖客户端日志或分布式追踪。
-- **关键思路：** 梳理所有读取经 ReadRows gRPC、写入经 MutateRow/MutateRows 的数据路径；指出 System insights 的集群 CPU 与 Key Visualizer 行键热力图可覆盖部分场景，但区分单行查询与新扫描模式仍需客户端侧手段。
-- **工程启示：** 值班排查延迟时应结合请求类型细分指标，而非只看方法级聚合；需提前为扫描类负载建立可观测性，避免凌晨告警时缺乏定位依据。
-- **局限与待验证项：** 候选数据仅提供摘要与开头段落，未给出完整诊断流程、量化收益或具体指标实现细节，相关结论需在原文进一步核实。
+- **发布时间：** 2026-12-18T16:30:00+00:00
+- **原文：** https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus
+- **推荐理由：** 展示从零训练 72.6B 参数 MoE 模型的完整工程链，含自定义内核与大规模预训练的量化对比
+- **核心问题：** 如何在不依赖闭源栈的情况下用云上 TPU 从零训练有竞争力的开放模型并降低预训练算力开销
+- **关键思路：** 架构协同设计、自定义 Pallas 内核、基于 Cloud Pathways 的 14 万亿 token 预训练、在开源 MaxText 中做长上下文与多模态中期训练及 SFT，强化学习在开源 TPU 栈上进行；模型为 72.6B 参数（4.1B 激活）的混合 MoE
+- **工程启示：** 采用 MoE 与自定义内核可显著降本：比稠密 Olmo 3 32B 少约 70% 预训练算力，中期训练前 OlmoBaseEval 高 7.7 分（69.1 对 61.4）
+- **局限与待验证项：** 候选数据未给出训练成本绝对值、能耗与完整下游评测；强化学习仍在进行，结论尚不完整
 
-### 2. 隐蔽耦合、协同危害：面向技能型智能体系统的技能级联攻击
+### 2. Moloco 用无边界 Lakehouse 每天处理万亿次竞价请求
 
-- **原标题：** Stealth Apart, Harm Together: Skill Cascading Attacks on Skill-Based Agent Systems - OpenReview
-- **来源：** OpenReview
-- **发布时间：** 2026-12-07T22:47:04+00:00
-- **原文：** https://news.google.com/rss/articles/CBMie0FVX3lxTFBEdDRuaEZaVExGbVk4M1l2R1EzZWZvd0JGQ09CbGszdXR0QmZHOUN4MV9RcG9scWd5SmRHTUFHRHA5ZWRmcVg2SzhicUZtWG93cjRRN3EzRExDMHhIbl91TUJxZ3Q2WDRmaDUwWnJSZUZwbVRxNlVUOEFoRQ?oc=5
-- **推荐理由：** OpenReview 上的安全研究，针对基于技能（skill）的智能体系统提出级联攻击视角，对构建可扩展智能体平台的安全工程师有警示价值。
-- **核心问题：** 智能体系统通过组合多个技能完成复杂任务，但技能之间的级联关系可能被利用，形成单个技能看似无害、组合后造成危害的攻击路径。
-- **关键思路：** 提出“技能级联攻击”概念：单个技能保持隐蔽（stealth apart），通过跨技能链式触发造成协同危害（harm together），揭示技能组合与委托机制中的安全边界问题。
-- **工程启示：** 设计技能型智能体时需审计技能间的调用链与权限传递，不能只评估单个技能的安全性，应关注组合后的放大效应与隔离机制。
-- **局限与待验证项：** 候选数据仅含标题，缺少摘要、实验设置、攻击成功率与防御方案，技术贡献只能从标题推断，具体方法无法从候选数据确认。
-
-### 3. Meltwater 如何借 AWS Graviton4 提升 Elasticsearch 性能
-
-- **原标题：** How Meltwater boosted Elasticsearch performance with AWS Graviton4
-- **来源：** AWS Architecture Blog
-- **发布时间：** 2026-12-07T15:58:41+00:00
-- **原文：** https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4
-- **推荐理由：** 大规模（300+ 节点）Elasticsearch 集群的真实迁移案例，带有明确的性能、成本与代码改动结论，是评估 ARM 实例替代 x86 的稀缺生产证据。
-- **核心问题：** 大规模 JVM 负载（Elasticsearch 温层）在既有 Intel I3en 实例上面临性能与成本压力，需在不明显改动代码的前提下提升性价比。
-- **关键思路：** 将 300+ 节点集群的温层从 Intel I3en 迁移到基于 AWS Graviton4 的 Amazon EC2 I8ge 实例；通过架构迁移获得性能提升，并总结迁移方法与经验教训。
-- **工程启示：** 对 JVM 系大数据与搜索负载，Graviton4 实例可在零代码改动下实现超过 2 倍性能，同时减少节点数、降低成本；迁移应按分层（温层先行）推进并验证。
-- **局限与待验证项：** 候选数据给出结论性收益但未提供完整基准方法、工作负载细节与成本数字，“超过 2 倍”与“更少节点”的具体测算口径需参考原文。
-
-### 4. Bajaj General Insurance 用 Amazon OpenSearch 实现亚秒级日志检索
-
-- **原标题：** How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service
-- **来源：** AWS Architecture Blog
-- **发布时间：** 2026-12-07T16:11:10+00:00
-- **原文：** https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service
-- **推荐理由：** 从 15 TB PostgreSQL 后端迁移到 OpenSearch 的完整可观测性现代化案例，给出可量化的检索延迟改善，对日志平台建设有直接借鉴意义。
-- **核心问题：** 原有基于 15 TB PostgreSQL 的集中式日志检索延迟高达数十秒，且缺乏让各工程团队自助访问的机制。
-- **关键思路：** 采用 Amazon OpenSearch Service 重构集中可观测性平台，结合分层存储（tiered storage）、Amazon ElastiCache for Redis 缓存与 OpenSearch Dashboards 提供自助查询。
-- **工程启示：** 日志检索平台可通过分层存储与缓存将查询从数十秒降至毫秒级，并向各团队开放自助访问；迁移大容量关系型后端时应评估专用搜索栈的收益。
-- **局限与待验证项：** 候选数据未提供迁移耗时、数据规模细节、成本对比与一致性处理方案，具体架构配置需查阅原文。
-
-### 5. 用 Cloud Dataflow 在 Delta Lake 与无边界 Lakehouse 间同步数据
-
-- **原标题：** Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow
+- **原标题：** How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse
 - **来源：** Google Cloud Blog
-- **发布时间：** 2026-12-09T17:00:00+00:00
-- **原文：** https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake
-- **推荐理由：** Google Cloud 工程博客，针对两种开放表格式间的数据迁移与持续同步给出基于 Beam/Dataflow 的可扩展方案，对数据平台工程师有参考价值。
-- **核心问题：** 需要在 Delta Lake 与基于 Apache Iceberg 的无边界 Lakehouse 之间迁移或持续同步数据，而现有方案缺乏可扩展且高效的同步机制。
-- **关键思路：** 基于 Apache Beam 的 Google Cloud Dataflow 提供自动扩缩容与动态工作再均衡，既支持初始 bulk 迁移，也支持后续的持续变更数据捕获（CDC）同步；借助 Iceberg 与 Delta Lake 连接器实现开放表格式互通。
-- **工程启示：** 湖仓间同步应区分一次性迁移与持续 CDC 两类负载，利用可自动扩缩容与动态再均衡的托管引擎降低运维成本。
-- **局限与待验证项：** 候选数据为厂商博客摘要，缺少吞吐量基准、一致性语义、故障处理与成本数据，方案的实际规模与边界需进一步核实。
+- **发布时间：** 2026-12-16T17:00:00+00:00
+- **原文：** https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse
+- **推荐理由：** 提供日均万亿请求、每小时数十 TB 遥测数据下的真实架构重构与性能优化数据
+- **核心问题：** 在查询速度、流水线稳定性与存储成本间做工程权衡，避免全量原始事件入仓和过度配置算力应对内存峰值
+- **关键思路：** 将上游数据流水线重构为 Apache Iceberg Lakehouse，配合 Google Cloud 无边界 Lakehouse 与 Cloud Storage，用 BigQuery 和 Managed Service for Apache Spark 等无服务器引擎激活数据
+- **工程启示：** 平均流水线运行时间降低 65%（部分关键负载达 80%），消除 OOM 作业失败，并使全量未采样数据可用
+- **局限与待验证项：** 候选数据未说明迁移成本、数据一致性细节与具体查询负载特征，收益可迁移性有限
+
+### 3. 在 Merck 构建可组合的临床数据层
+
+- **原标题：** How we built a composable clinical data layer at Merck & Co., Inc.
+- **来源：** AWS Architecture Blog
+- **发布时间：** 2026-12-17T18:37:53+00:00
+- **原文：** https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc
+- **推荐理由：** 展示无服务器架构如何把可复用临床数据处理能力与业务流程解耦并落地规范化提交数据集
+- **核心问题：** 临床数据处理能力与具体工作流耦合难以复用，且需在数据库锁定内生成标准化提交数据集
+- **关键思路：** Merck 与 AWS Professional Services 构建 Clinical Data Layer 无服务器平台，将可复用临床数据处理能力与使用它们的工作流分离，通过规范驱动的组合生成数据集
+- **工程启示：** 规范驱动的组合与能力/流程解耦可在数据库锁定内生成标准化提交数据集，提升复用性与合规性
+- **局限与待验证项：** 候选数据未提供吞吐量、成本、性能基准或与其他方案的对比，实际规模效益无法判断
+
+### 4. OIDC 绑定：让 Worker 无法泄露它从未看到的令牌
+
+- **原标题：** You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers
+- **来源：** Cloudflare Blog
+- **发布时间：** 2026-12-16T14:00:00+00:00
+- **原文：** https://blog.cloudflare.com/oidc-workers-bindings
+- **推荐理由：** 给出零静态密钥、避免 OIDC JWT 与短期访问令牌暴露给代码/日志/依赖的鉴权设计
+- **核心问题：** Worker 向 AWS、Google Cloud、Anthropic、OpenAI 等外部服务鉴权时，静态密钥与令牌易通过代码、日志或依赖泄露
+- **关键思路：** 使用 Cloudflare Workers 的 OIDC 绑定，使 Worker 无需持有也看不到 OIDC JWT 或短期访问令牌即可完成鉴权
+- **工程启示：** 通过绑定机制消除静态密钥、缩小令牌暴露面，降低凭据泄露风险并简化多服务鉴权配置
+- **局限与待验证项：** 候选数据未提供性能开销、令牌刷新机制与跨服务配置细节，落地约束不明
+
+### 5. 用 OpenTelemetry starter 与 Micrometer 为 Spring Boot 4 插桩
+
+- **原标题：** Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer
+- **来源：** CNCF Blog
+- **发布时间：** 2026-12-17T12:30:00+00:00
+- **原文：** https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer
+- **推荐理由：** 厘清两条不同插桩路径，帮助团队避免混用依赖与配置造成观测失效
+- **核心问题：** Spring Boot 的 spring-boot-starter-opentelemetry 与社区的 opentelemetry-spring-boot-starter 走不同插桩路径，混用会导致配置冲突或观测缺失
+- **关键思路：** 对比两条插桩路径并提出先选定其一再配置依赖与属性；在 Spring 管理的可观测性体系中用 Micrometer Observation 做应用级操作插桩
+- **工程启示：** 部署前明确选择单一插桩起点，并用 Micrometer Observation 统一应用侧指标与追踪语义，减少重复或冲突配置
+- **局限与待验证项：** 候选数据仅给出要点摘要，缺少具体配置示例、版本兼容性说明与性能开销数据
 
 ## AI 前沿 专业文章 Top 5
 
-### 1. FM-Pochi-32B：完全开放的 IMO 奖牌级数学模型与推理研究
+### 1. 睡眠研究中认知障碍筛查方法的系统比较
 
-- **原标题：** FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning
+- **原标题：** Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026
 - **来源：** arXiv AI
-- **发布时间：** 2026-12-10T18:21:41+00:00
-- **原文：** https://arxiv.org/abs/2612.17241v1
-- **推荐理由：** 首个同时开放权重、训练数据、代码与中间检查点并达到 IMO 奖牌水平的 32B 模型，为研究数学能力如何涌现提供罕见的完整研究工件。
-- **核心问题：** 此前开放权重模型缺乏训练数据与中间检查点，社区难以细粒度研究数学能力在语言模型中的涌现过程，也难以复现高水平数学推理。
-- **关键思路：** 基于 Olmo-3.1-32B-Think 构建 32B 模型，完全开放权重、训练数据、代码和中间检查点；在完整六题 IMO26 评测中得 21/42 分，第 1、4、5 题获满分，超过 16/42 的铜牌线，并由专家人工评审验证。
-- **工程启示：** 复现与研究前沿数学推理需要开放全链路工件（数据、代码、检查点），而不只是权重；高预算重跑可复现满分解，提示推理预算对结果影响显著。
-- **局限与待验证项：** 候选数据只给出摘要开头，后续评测细节、训练配方与被截断的分数内容不完整，具体训练方法与更多基准成绩需查原文。
+- **发布时间：** 2026-12-17T18:15:51+00:00
+- **原文：** https://arxiv.org/abs/2612.29308v1
+- **推荐理由：** 对 41 份参赛方案做代码级追踪与统一评测，给出架构选择与性能差异的量化证据
+- **核心问题：** 如何基于多导睡眠图预测 1 至 6 年后的轻度认知障碍、阿尔茨海默病或痴呆，并比较不同建模选择的影响
+- **关键思路：** 用年龄条件 AUROC 在留出机构数据上评测；借助大模型辅助并人工核验追踪训练与推理代码，用 26 项评分表记录架构、训练目标、信号与标注输入及人口统计特征；五类架构分类法解释了 26% 的性能排名方差
+- **工程启示：** 统一数据与评测使建模选择可横向比较；代码级追踪加人工核验为可复现的方法学审计提供可借鉴流程
+- **局限与待验证项：** 候选数据在 profiled 70 处截断，未给出完整结论；结果基于特定留出机构，泛化性有限
 
-### 2. Mini-Frontier-Lab：智能体能否自动化 AI 研究并从零训练语言模型
+### 2. Iditarod：什么才是好的分布式追踪表示
 
-- **原标题：** Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?
+- **原标题：** Iditarod: What Makes a Good Distributed Trace Representation?
 - **来源：** arXiv AI
-- **发布时间：** 2026-12-10T18:59:30+00:00
-- **原文：** https://arxiv.org/abs/2612.17333v1
-- **推荐理由：** 将递归自我改进（RSI）从概念变为可测量基准，围绕前沿模型完整研发循环设计，对关注 AI 自动化研究与评测的工程师有重要参考。
-- **核心问题：** 既有 RSI 基准多局限于小模型与有限 GPU，难以反映前沿模型从预训练到对齐的真实研发循环与难度。
-- **关键思路：** 提出 Mini-Frontier-Lab 基准，含 29 个长周期开放式研究任务，覆盖大规模架构、真实 LLM 训练栈与单节点 8 GPU；核心是“环境链”（chain-of-environments），让智能体把上一任务产物带入下一任务，并以预训练、中训练、SFT、RL、RLHF 五个任务构成“全循环”设置。
-- **工程启示：** 评测智能体的研发能力需模拟真实串行研发管线与产物传递，而非孤立小任务；算力（8 GPU）与长周期任务是评估可扩展性时必须考虑的变量。
-- **局限与待验证项：** 候选数据仅有摘要开头，各任务定义、评分标准与智能体实测结果被截断，无法从候选数据判断当前系统的实际表现。
-
-### 3. 智能体条件路由：在单一冻结模型内实现多样化推理路径
-
-- **原标题：** Agent-Conditioned Routing: Diverse Reasoning Paths Within One Frozen Model - OpenReview
-- **来源：** OpenReview
-- **发布时间：** 2026-12-09T20:14:18+00:00
-- **原文：** https://news.google.com/rss/articles/CBMie0FVX3lxTE5KNUFhYUMyTm1MSDBLaW1pcGJrRFIzVU9DYllzVFVpd3ZOYnJ2UHlucGhhVGpIX29EMmVwRzFRQXQxaU5NdVNQVGRfSW9XUmdzank0N0N0b2RCdVU5NHU0dV9NWUl5SmV2VTQ3V3B0aHJTVFljQTNKazkzUQ?oc=5
-- **推荐理由：** OpenReview 研究，探索在不改动模型权重的前提下为不同智能体提供多样推理路径，对推理服务与多智能体系统架构有启发。
-- **核心问题：** 希望在同一冻结模型内支持多样化推理路径，以避免为每个场景单独训练或微调模型带来的成本与复杂度。
-- **关键思路：** 提出“智能体条件路由”机制，依据智能体条件在冻结模型内选择或引导不同的推理路径，从而在一个模型中容纳多种推理风格。
-- **工程启示：** 推理系统可通过路由层在单一基座模型上服务多种智能体需求，降低多模型部署与训练成本；但需评估路由稳定性与路径隔离。
-- **局限与待验证项：** 候选数据仅含标题，缺少方法细节、实验设置与量化结果，技术贡献只能从标题推断，无法确认有效性。
-
-### 4. NAVDBENCH：面向视觉语言导航智能体核心能力的诊断基准
-
-- **原标题：** NAVDBENCH: A DIAGNOSTIC BENCHMARK FOR CORE CAPABILITIES OF VISION-LANGUAGE NAVIGA- TION AGENTS - OpenReview
-- **来源：** OpenReview
-- **发布时间：** 2026-12-09T15:43:31+00:00
-- **原文：** https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMOHRVVDhkMFVLRzJteEFKR2gxczBjVHpLelVqckd0Y3BpUTNIUnlaZmxKejBEbF9XVmlmRDg1T0I2a016SUVfc0JrOThhVlVUcUE?oc=5
-- **推荐理由：** OpenReview 上的诊断型基准，针对视觉语言导航智能体的核心能力进行细粒度评估，对具身智能与导航系统的评测设计有参考价值。
-- **核心问题：** 视觉语言导航智能体整体表现难以归因，缺少将其拆解为核心能力并逐项诊断的评测框架。
-- **关键思路：** 提出 NAVDBENCH 诊断基准，将视觉语言导航所需的核心能力拆解为独立维度进行测量，以定位智能体在具体能力上的短板。
-- **工程启示：** 评测导航智能体应从端到端成功率进一步细化到分项能力诊断，便于针对性改进；可借鉴其能力拆分思路设计自有评测集。
-- **局限与待验证项：** 候选数据仅含标题且存在排版断词，缺少任务规模、指标定义与实验结果，具体内容无法从候选数据确认。
+- **发布时间：** 2026-12-17T16:57:35+00:00
+- **原文：** https://arxiv.org/abs/2612.29133v1
+- **推荐理由：** 首个面向真实数据的分布式追踪表示学习多任务基准，数据来自 Datadog 与 Uber 生产系统，工程相关性强
+- **核心问题：** 分布式追踪图对运维、安全与性能调试至关重要，却缺乏机器学习领域的系统化表示学习基准
+- **关键思路：** 构建 Iditarod 多任务基准，含来自 Datadog 内部系统的 318 万条追踪及 Uber 追踪语料子集；四项任务评估两个互补维度：通过两项内在任务检验是否保留单条追踪关键属性，以及为下游应用提供高效可用的嵌入
+- **工程启示：** 为追踪异常检测、性能优化与调试的表示模型提供可量化、贴近生产的评测框架，便于模型选型与对比
+- **局限与待验证项：** 候选数据未给出各任务具体指标、基线结果与标注细节，模型表现的可比性需查原文
 
 ## 数据源状态
 
