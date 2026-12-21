@@ -1,16 +1,10 @@
-# 每日专业 Topic 新闻：2026-12-20
+# 每日专业 Topic 新闻：2026-12-21
 
 > 生成模式：`codebuddy`。新闻链接可能受订阅或付费墙限制。
 
 ## 宏观经济 Top 3
 
-### 1. 中国官方预计2026年GDP规模将再创新高
-
-- **原标题：** China's GDP scale estimated to reach new height in 2026: official - China Daily Global Edition
-- **来源：** China Daily Global Edition
-- **发布时间：** 2026-12-20T06:32:47+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxORzk5bGNZNXU1WDNWZEY2UjBDdU1qb3Q4Q1doYU1ma3BOeGRIU3B5cDg5ZHZFZVZrem83b2hkRThmYzBIUWlsUkw5dTA3b3VVS0xVeWtlU0I1dWE2SGNaQjJzOHd6V1VSUlhCNUQtOU52UTJvZmc1LTlsbGlwYmZaellR?oc=5)
-- **摘要：** 中国官方预计2026年国内生产总值规模将再创新高。这一表态来自中国日报全球版报道，反映官方对经济总量继续扩张的判断。报道未披露具体数值、增长率或预测依据，相关口径仍不明确，实际规模增幅需以官方后续发布的数据为准。
+当日候选新闻不足，未选出符合条件的报道。
 
 ## 航运 Top 3
 
@@ -22,13 +16,7 @@
 
 ## 股票市场 Top 3
 
-### 1. 诺和诺德Glemway获FDA批准但股价仍跌
-
-- **原标题：** The FDA Approved Novo’s Glemway, and Novo’s Stock Still Fell. That’s Good News for Eli Lilly - TIKR.com
-- **来源：** TIKR.com
-- **发布时间：** 2026-12-20T12:45:00+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVmg0V2NJcVJSMXZRaFpwbTdTSzVoOGJJZnFzZ21QS1RXbnZrYzA1WllmWTFqczZHRDJiSFhSQWw1elhlcjlKSXNfM1lFWnZjV3BUUkVlbUVIYXF6bDZ0S0VCbm1rTHgxSmVicTRXOXVGZjR4WGRUTXFGN1FOTUp0bWduY09HU0pYWkRGR3BXeFhmZFhZak1QTkU5aTVnLU9ybTRxbGl3RkMzcXlXcmtCS01qVWNCa28?oc=5)
-- **摘要：** 据TIKR.com报道，FDA批准了诺和诺德的Glemway，但该公司股价仍出现下跌。报道标题称这一走势对礼来构成利好。候选信息未提供股价具体跌幅、交易时段等数据，FDA批准与股价下跌之间的市场逻辑及后续影响仍不明确。
+当日候选新闻不足，未选出符合条件的报道。
 
 ## 科技产业 Top 3
 
@@ -54,21 +42,21 @@
 
 ### 中国 Top 3
 
-#### 1. 官方预计中国2026年GDP规模将创新高
+#### 1. CFMOTO全地形车销量十年增十倍，营收逼近250亿元
 
-- **原标题：** China's GDP scale estimated to reach new height in 2026: official - China Daily Global Edition
-- **来源：** China Daily Global Edition
-- **发布时间：** 2026-12-20T06:32:47+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxORzk5bGNZNXU1WDNWZEY2UjBDdU1qb3Q4Q1doYU1ma3BOeGRIU3B5cDg5ZHZFZVZrem83b2hkRThmYzBIUWlsUkw5dTA3b3VVS0xVeWtlU0I1dWE2SGNaQjJzOHd6V1VSUlhCNUQtOU52UTJvZmc1LTlsbGlwYmZaellR?oc=5)
-- **摘要：** 中国日报全球版报道，官方预计2026年中国国内生产总值规模将再创新高，显示决策层对经济总量继续扩张持乐观判断。这一预期涉及国家经济规模与增长前景，但报道未给出具体数值、增长率或测算依据，实际扩张幅度需以官方后续发布的数据为准。
+- **原标题：** China’s “Mini Four-wheelers” Now a Hot Commodity in Global Markets
+- **来源：** 钛媒体
+- **发布时间：** 2026-12-21T23:43:14+08:00
+- **原文：** [查看原文](https://www.tmtpost.com/8248645.html)
+- **摘要：** 钛媒体报道称，过去十年间CFMOTO全地形车销量从2万辆跃升至20万辆，推动公司营收在六七年内累计增长近十倍，即将突破250亿元人民币大关。这类“迷你四轮车”在全球市场走俏，公司瞄准成为下一只“十倍股”。这反映中国制造细分品类在海外需求拉动下快速放量、营收规模持续扩张。
 
-#### 2. WorldFirst在马来西亚推全球账户服务促跨境贸易
+#### 2. 中国日报梳理中国11月经济数据表现
 
-- **原标题：** WorldFirst launches global account service in Malaysia to boost cross-border trade - China Daily Global Edition
-- **来源：** China Daily Global Edition
-- **发布时间：** 2026-12-20T02:44:28+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxPSThwYUpUNUZkNmEyeWpPN3JMREtPZkpYdVZsNzFURXprekZuc212dTZrQThJa3FfLXdZTGgyQWp0YXpRa3ZtcnR6U1JzV2tSZDlFSjNGaGJTZWQxaXp0YW92ODVpSjdic21hV0YwZms2NXczUXJDNHh5ZHc1eEwxTUx3?oc=5)
-- **摘要：** 据中国日报全球版报道，WorldFirst在马来西亚推出全球账户服务，目标是促进跨境贸易。这属于企业业务布局，涉及跨境贸易金融服务领域。候选信息未提供服务费率、用户规模、投入金额或市场影响等具体数据，该举措对公司经营业绩与行业格局的实际影响仍不明确。
+- **原标题：** A look at China's economic data in November - China Daily
+- **来源：** China Daily
+- **发布时间：** 2026-12-21T06:04:21+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTFBkSGdWQnNXTldON21lQ0VzaFg1UzFtUDdTSUc2R1Y4RlZBUEU3aDZsRThRNXJHVmxPbkNJYm95VGxWRFk3VTFleFYzYmZhMHFOR3BfMU9zNU5ocTk4R0xmenpLVi1kdWRPdWsyWVh4M1kxZmJWNmluaVNQekRPQQ?oc=5)
+- **摘要：** 中国日报刊文梳理中国11月经济数据的整体表现，关注宏观经济运行情况。不过候选报道未提供具体指标数值、同比或环比变化，也未说明数据对增长趋势和政策取向的含义，相关细节仍有待原文进一步披露。
 
 ### 美国 Top 3
 
