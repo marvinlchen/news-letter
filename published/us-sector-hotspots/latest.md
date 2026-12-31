@@ -1,337 +1,338 @@
-# 美股板块热点分析 — 2026-12-21
+# 美股板块热点分析 — 2026-12-31
 
-**生成时间：** 2026-12-22 07:02<br>
-**美股口径：** 最近一个美股交易日（2026-12-21）的公开ETF日线代理，覆盖 30 个ETF代理；代表成分股为每个代理ETF的固定代表持仓池；计划在美股收盘后约3小时生成<br>
-**数据质量：** 覆盖板块 35 个；候选新闻证据 110 条；入选证据 25 条；弱证据待复核 18 个；代表股行情 210 条；市场背景 8 项
+**生成时间：** 2027-01-01 07:02<br>
+**美股口径：** 最近一个美股交易日（2026-12-31）的公开ETF日线代理，覆盖 30 个ETF代理；代表成分股为每个代理ETF的固定代表持仓池；计划在美股收盘后约3小时生成<br>
+**数据质量：** 覆盖板块 35 个；候选新闻证据 106 条；入选证据 22 条；弱证据待复核 14 个；代表股行情 210 条；市场背景 8 项
 
 ---
 
 ## 总体主线
 
-2026-12-21美股大盘温和走高，标普500涨0.56%、纳指100涨0.01%、小盘股涨0.29%，波动率回落至17且美元指数代理大跌2.62%，油价小涨、黄金走弱；板块层面航空航天军工、人工智能与机器人、电动车、网络安全领涨，大麻、美国零售、区块链与房屋建筑明显回落；当日多数板块缺乏直接消息催化，行情主要由权重与龙头拉动、板块内部分化显著，需区分行情事实与候选新闻证据
+2026年12月31日美股三大指数普跌且波动率抬升，标普500跌0.85%、纳指100跌1.06%、小盘股跌0.96%，美债价格下跌对应收益率上行，美元、原油与黄金走强，风险偏好回落与商品避险并存；铜与矿业大涨7.29%居首，白银与黄金矿商跟涨，航空、军工、基建、房建和半导体领跌；多数板块缺乏针对性新闻，归因以行情结构与宏观变量为主，铜关税预期、航空安全法规、地区银行月度承压等仅作候选线索，须区分行情事实、候选证据与推断。
 
 ## 美股市场背景
 
 | 指标 | 代码 | 数据日 | 数值 | 日变动 | 观察含义 |
 |---|---|---|---:|---:|---|
-| 标普500 | SPY | 2026-12-21 | 731.48 | +0.56% | 大盘风险偏好 |
-| 纳指100 | QQQ | 2026-12-21 | 677.99 | +0.01% | 成长/科技风险偏好 |
-| 小盘股 | IWM | 2026-12-21 | 267.59 | +0.29% | 风险广度 |
-| VIX | ^VIX | 2026-12-21 | 17.00 | -2.24% | 波动率 |
-| 中期美债ETF | IEF | 2026-12-21 | 90.72 | -0.25% | 利率变量，价格与收益率反向 |
-| 美元指数代理 | UUP | 2026-12-21 | 29.69 | -2.62% | 美元变量 |
-| 原油代理 | USO | 2026-12-21 | 137.94 | +0.97% | 能源变量 |
-| 黄金代理 | GLD | 2026-12-21 | 331.29 | -0.81% | 避险/实际利率变量 |
+| 标普500 | SPY | 2026-12-31 | 723.41 | -0.85% | 大盘风险偏好 |
+| 纳指100 | QQQ | 2026-12-31 | 662.52 | -1.06% | 成长/科技风险偏好 |
+| 小盘股 | IWM | 2026-12-31 | 259.94 | -0.96% | 风险广度 |
+| VIX | ^VIX | 2026-12-31 | 17.69 | +5.17% | 波动率 |
+| 中期美债ETF | IEF | 2026-12-31 | 89.62 | -1.02% | 利率变量，价格与收益率反向 |
+| 美元指数代理 | UUP | 2026-12-31 | 30.12 | +0.53% | 美元变量 |
+| 原油代理 | USO | 2026-12-31 | 136.25 | +4.56% | 能源变量 |
+| 黄金代理 | GLD | 2026-12-31 | 326.88 | +1.44% | 避险/实际利率变量 |
 
 ## 美股板块热点
 
 | 排名 | 板块 | 代理ETF | 数据日 | 涨跌幅 | 成交量 | 成交额(估) | 代表股涨跌 | 领涨股 | 归因类型 |
 |---:|---|---|---|---:|---:|---:|---|---|---|
-| 1 | 航空航天与军工 | ITA | 2026-12-21 | +1.94% | 177.44万 | 1.32亿美元 | 6涨/0跌 | 领涨 BA +3.10% | 行情结构 |
-| 2 | 人工智能与机器人 | BOTZ | 2026-12-21 | +1.80% | 302.31万 | 9559.11万美元 | 4涨/2跌 | 领涨 AVGO +2.24% | 弱证据待复核 |
-| 3 | 电动车 | DRIV | 2026-12-21 | +1.69% | 2.72万 | 75.39万美元 | 5涨/1跌 | 领涨 RIVN +10.26% | 公司事件 |
-| 4 | 网络安全 | CIBR | 2026-12-21 | +1.41% | 426.20万 | 5.03亿美元 | 6涨/0跌 | 领涨 FTNT +2.80% | 供需景气 |
-| 5 | 锂与电池 | LIT | 2026-12-21 | +1.11% | 24.04万 | 1352.60万美元 | 5涨/1跌 | 领涨 LAC +12.26% | 弱证据待复核 |
-| 6 | 互联网与数字媒体 | FDN | 2026-12-21 | +1.09% | 31.15万 | 8822.47万美元 | 4涨/2跌 | 领涨 GOOGL +2.72% | 弱证据待复核 |
-| 7 | 医疗提供商与服务 | IHF | 2026-12-21 | +0.79% | 39.08万 | 2191.44万美元 | 6涨/0跌 | 领涨 CI +2.32% | 行情结构 |
-| 8 | 电子游戏与电竞 | ESPO | 2026-12-21 | +0.78% | 4.82万 | 502.32万美元 | 5涨/1跌 | 领涨 RBLX +8.67% | 弱证据待复核 |
-| 9 | 金属与采矿 | XME | 2026-12-21 | +0.76% | 244.32万 | 2.13亿美元 | 5涨/1跌 | 领涨 CLF +4.95% | 供需景气 |
-| 10 | 基建 | PAVE | 2026-12-21 | +0.63% | 153.79万 | 8089.31万美元 | 5涨/1跌 | 领涨 CAT +1.81% | 弱证据待复核 |
-| 11 | 运输物流 | IYT | 2026-12-21 | +0.55% | 40.41万 | 3184.48万美元 | 5涨/1跌 | 领涨 UPS +2.22% | 弱证据待复核 |
-| 12 | 金融科技 | FINX | 2026-12-21 | +0.41% | 11.43万 | 251.03万美元 | 4涨/2跌 | 领涨 FIS +1.49% | 公司事件 |
-| 13 | 电信与无线 | IYZ | 2026-12-21 | +0.41% | 81.80万 | 3650.02万美元 | 2涨/4跌 | 领涨 TMUS +2.18% | 行情结构 |
-| 14 | 医疗器械 | XHE | 2026-12-21 | +0.34% | 5.77万 | 552.42万美元 | 5涨/1跌 | 领涨 ISRG +2.97% | 弱证据待复核 |
-| 15 | 油气开采 | XOP | 2026-12-21 | +0.31% | 233.92万 | 3.75亿美元 | 6涨/0跌 | 领涨 DVN +2.76% | 供需景气 |
-| 16 | 清洁能源 | ICLN | 2026-12-21 | +0.27% | 320.91万 | 4791.25万美元 | 2涨/4跌 | 领涨 FSLR +2.43% | 弱证据待复核 |
-| 17 | 保险 | KIE | 2026-12-21 | +0.25% | 90.96万 | 5535.88万美元 | 4涨/2跌 | 领涨 MET +1.30% | 弱证据待复核 |
-| 18 | 软件 | IGV | 2026-12-21 | +0.17% | 603.28万 | 6.31亿美元 | 2涨/4跌 | 领涨 MSFT +1.46% | 行情结构 |
-| 19 | 白银矿商 | SIL | 2026-12-21 | +0.17% | 86.85万 | 6058.57万美元 | 2涨/4跌 | 领涨 EXK +2.10% | 弱证据待复核 |
-| 20 | 生物科技 | IBB | 2026-12-21 | +0.11% | 182.48万 | 4.03亿美元 | 1涨/5跌 | 领涨 MRNA +2.04% | 弱证据待复核 |
-| 21 | 云计算 | CLOU | 2026-12-21 | +0.11% | 15.06万 | 407.84万美元 | 6涨/0跌 | 领涨 NET +6.18% | 弱证据待复核 |
-| 22 | 航空 | JETS | 2026-12-21 | +0.11% | 120.47万 | 3373.22万美元 | 2涨/3跌 | 领涨 DAL +0.69% | 行情结构 |
-| 23 | 太阳能 | TAN | 2026-12-21 | -0.03% | 101.68万 | 3933.94万美元 | 4涨/2跌 | 领涨 ARRY +3.55% | 行情结构 |
-| 24 | 水资源 | PHO | 2026-12-21 | -0.05% | 13.29万 | 998.77万美元 | 4涨/2跌 | 领涨 XYL +1.62% | 弱证据待复核 |
-| 25 | 铀与核电 | URA | 2026-12-21 | -0.10% | 491.34万 | 1.49亿美元 | 1涨/5跌 | 领涨 LEU +0.19% | 弱证据待复核 |
-| 26 | 铜与矿业 | COPX | 2026-12-21 | -0.18% | 200.55万 | 1.22亿美元 | 5涨/1跌 | 领涨 BHP +2.16% | 供需景气 |
-| 27 | 房地产信托 | VNQ | 2026-12-21 | -0.54% | 347.58万 | 3.32亿美元 | 3涨/3跌 | 领涨 WELL +0.82% | 弱证据待复核 |
-| 28 | 制药 | XPH | 2026-12-21 | -0.55% | 10.42万 | 715.16万美元 | 5涨/1跌 | 领涨 BMY +1.40% | 政策催化 |
-| 29 | 食品饮料 | PBJ | 2026-12-21 | -0.67% | 7272 | 32.86万美元 | 3涨/3跌 | 领涨 HRL +0.55% | 弱证据待复核 |
-| 30 | 银行 | KBE | 2026-12-21 | -0.68% | 346.02万 | 1.96亿美元 | 5涨/1跌 | 领涨 BAC +0.73% | 弱证据待复核 |
+| 1 | 铜与矿业 | COPX | 2026-12-31 | +7.29% | 701.48万 | 4.41亿美元 | 6涨/0跌 | 领涨 FCX +12.53% | 供需景气 |
+| 2 | 白银矿商 | SIL | 2026-12-31 | +2.24% | 256.70万 | 1.75亿美元 | 6涨/0跌 | 领涨 CDE +3.30% | 行情结构 |
+| 3 | 黄金矿商 | GDX | 2026-12-31 | +1.32% | 1507.73万 | 11.32亿美元 | 6涨/0跌 | 领涨 AEM +1.18% | 宏观变量 |
+| 4 | 锂与电池 | LIT | 2026-12-31 | +1.29% | 18.33万 | 1018.18万美元 | 5涨/1跌 | 领涨 LAC +5.22% | 弱证据待复核 |
+| 5 | 金属与采矿 | XME | 2026-12-31 | +0.85% | 189.42万 | 1.67亿美元 | 1涨/5跌 | 领涨 VALE +0.84% | 政策催化 |
+| 6 | 铀与核电 | URA | 2026-12-31 | +0.78% | 275.70万 | 8204.90万美元 | 4涨/2跌 | 领涨 URG +4.29% | 公司事件 |
+| 7 | 油气开采 | XOP | 2026-12-31 | +0.67% | 121.38万 | 2.01亿美元 | 1涨/5跌 | 领涨 OXY +0.55% | 宏观变量 |
+| 8 | 大麻 | MSOS | 2026-12-31 | +0.00% | 990.33万 | 2228.25万美元 | 0涨/5跌 | 领涨 ACB +0.00% | 弱证据待复核 |
+| 9 | 食品饮料 | PBJ | 2026-12-31 | -0.04% | 3.01万 | 136.57万美元 | 4涨/2跌 | 领涨 CAG +1.05% | 弱证据待复核 |
+| 10 | 人工智能与机器人 | BOTZ | 2026-12-31 | -0.10% | 121.76万 | 3757.44万美元 | 0涨/6跌 | 领涨 TSM -0.67% | 弱证据待复核 |
+| 11 | 电子游戏与电竞 | ESPO | 2026-12-31 | -0.11% | 2.44万 | 255.63万美元 | 0涨/6跌 | 领涨 SONY -0.38% | 弱证据待复核 |
+| 12 | 电动车 | DRIV | 2026-12-31 | -0.15% | 3.73万 | 100.82万美元 | 5涨/1跌 | 领涨 LI +2.39% | 弱证据待复核 |
+| 13 | 农业 | MOO | 2026-12-31 | -0.30% | 7.70万 | 595.97万美元 | 4涨/2跌 | 领涨 FMC +2.85% | 弱证据待复核 |
+| 14 | 区块链与加密 | BLOK | 2026-12-31 | -0.30% | 17.71万 | 763.84万美元 | 2涨/3跌 | 领涨 MSTR +2.69% | 弱证据待复核 |
+| 15 | 医疗提供商与服务 | IHF | 2026-12-31 | -0.30% | 34.25万 | 1928.01万美元 | 1涨/5跌 | 领涨 UNH +0.17% | 弱证据待复核 |
+| 16 | 银行 | KBE | 2026-12-31 | -0.32% | 741.43万 | 4.16亿美元 | 0涨/6跌 | 领涨 PNC -0.38% | 资金交易 |
+| 17 | 油田服务 | OIH | 2026-12-31 | -0.33% | 19.56万 | 6801.38万美元 | 2涨/4跌 | 领涨 HP +1.30% | 弱证据待复核 |
+| 18 | 地区银行 | KRE | 2026-12-31 | -0.40% | 2249.54万 | 13.47亿美元 | 0涨/6跌 | 领涨 ZION -0.22% | 资金交易 |
+| 19 | 医疗器械 | XHE | 2026-12-31 | -0.42% | 5.79万 | 542.54万美元 | 2涨/4跌 | 领涨 BSX +1.26% | 弱证据待复核 |
+| 20 | 清洁能源 | ICLN | 2026-12-31 | -0.48% | 369.51万 | 5416.98万美元 | 1涨/5跌 | 领涨 FSLR +0.35% | 弱证据待复核 |
+| 21 | 生物科技 | IBB | 2026-12-31 | -0.49% | 114.11万 | 2.48亿美元 | 0涨/6跌 | 领涨 VRTX -0.26% | 行情结构 |
+| 22 | 保险 | KIE | 2026-12-31 | -0.55% | 95.46万 | 5850.78万美元 | 0涨/6跌 | 领涨 MET -0.25% | 宏观变量 |
+| 23 | 互联网与数字媒体 | FDN | 2026-12-31 | -0.66% | 14.94万 | 4186.99万美元 | 1涨/5跌 | 领涨 NFLX +0.10% | 政策催化 |
+| 24 | 制药 | XPH | 2026-12-31 | -0.67% | 13.10万 | 856.22万美元 | 1涨/5跌 | 领涨 MRK +0.14% | 供需景气 |
+| 25 | 美国零售 | XRT | 2026-12-31 | -0.77% | 546.58万 | 4.52亿美元 | 0涨/6跌 | 领涨 WMT -0.07% | 宏观变量 |
+| 26 | 软件 | IGV | 2026-12-31 | -0.82% | 463.93万 | 4.86亿美元 | 2涨/4跌 | 领涨 NOW +0.75% | 行情结构 |
+| 27 | 太阳能 | TAN | 2026-12-31 | -0.84% | 92.84万 | 3498.97万美元 | 1涨/5跌 | 领涨 FSLR +0.35% | 弱证据待复核 |
+| 28 | 水资源 | PHO | 2026-12-31 | -0.91% | 16.46万 | 1220.69万美元 | 0涨/6跌 | 领涨 AWK -0.52% | 行情结构 |
+| 29 | 金融科技 | FINX | 2026-12-31 | -0.94% | 16.29万 | 347.07万美元 | 1涨/5跌 | 领涨 FIS +0.08% | 弱证据待复核 |
+| 30 | 运输物流 | IYT | 2026-12-31 | -1.05% | 46.03万 | 3638.04万美元 | 0涨/6跌 | 领涨 JBHT -0.31% | 供需景气 |
 
-
-### 航空航天与军工（ITA）
-
-**归因类型：** 行情结构
-
-**原因：** 代表股6涨/0跌，领涨 BA +3.10%，ETF上涨具备较好广度；未识别到更强板块级新闻催化。
-
-### 人工智能与机器人（BOTZ）
-
-**归因类型：** 弱证据待复核
-
-**原因：** 代表股4涨/2跌，领涨 AVGO +2.24%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
-
-### 电动车（DRIV）
-
-**归因类型：** 公司事件
-
-**原因：** 行情事实为板块涨1.69%、代表股5涨1跌且RIVN涨10.26%领涨；候选新闻US3-N3指通用汽车走强、US3-N4称特斯拉欧洲自动驾驶进展推动股价；推断为电动车个股利好共振提振板块情绪，RIVN大涨仍缺直接新闻
-
-**证据：**
-- [General Motors Co Stock (GM) Moved Up by 6.62% on Dec 21: Key Drivers Unveiled - TradingKey](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdmhiSktmTXZYR1RGUzE2WTVicmFPaW5pRmJxNmYxWXJLTzNMVkEwTFNtUlQ2TUFQMkVua2E5QzFhMTlzSDBpd3lFaUZ4bkhKSnJtT2h0dHE3ZnJwTXJ1X0RPamZoUHp3Nms3WGs0Z3R5a0RhVnpJMWd0N1NCdmdSVVpkX0xFZjZy?oc=5) （2026-12-21 20:15）
-- [Tesla Is Up 13% in a Week as FSD Wins in Europe and Draws a New Review in South Korea. What Will It Take to Get TSLA Stock Back to $450? - 24/7 Wall St.](https://news.google.com/rss/articles/CBMihwJBVV95cUxOcG4zcVhKaGsxdW5Pa0dhNHIzOFJYS1A2NEpyOUVwYi13WXdfQnVwQWY2OEtabTRVUHFDb2RLMzNDRlo0RHRsdHB5bUpWS1JVYTRGUlAtUTVEb0hqMm03VGVsakhCdmkxWGRBTGRoOGVsdmo2UHdXYUwzZXZmWEdyREpkLTNxWjJnSzkwWXFFUDJDYjlMMmoxOWF3RnJjN3Y4SGVySlVhbGE4LWxZUXBjVXJsNzRyNmZyUm9KbFhVWUU3X2Z1VV9TQnFtQUk0bDMxcjhvYlV5YURLTkVabm1fcWNoUWE3VktOajJFM0JMbUhKSTAtUjNLZzkwSDEzSmtveVE5azZHNA?oc=5) （2026-12-21 18:52）
-
-### 网络安全（CIBR）
-
-**归因类型：** 供需景气
-
-**原因：** 行情事实为板块涨1.41%、代表股6涨0跌并创52周新高，FTNT涨2.80%领涨；候选新闻US4-N3称美银预计AI网络安全市场达4120亿美元、US4-N2指向AI威胁抬升防护需求；推断为AI驱动的安全需求景气预期吸引资金，属观点类证据需复核
-
-**证据：**
-- [Bank of America Sees a $412B AI Cybersecurity Boom. Are ETFs Holding the Right Stocks? - Benzinga](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdk1veHlzWTRsU0dGRmFvU0Z4MjIyNXFGSlg2VFlELVBOYXFjYjdtMllvc2UyQl9YS19PZ3kzZ2ozTFQ5SGZaWDV1SjRtQTlIT1lFdXktQkpsMExPRUJubEJ6OEdRNndBWXk5bjdyY1YtY1lxM1h0Yk5vUUZCMmtpdUFRSW5TUmtWUUp6WUNjNW5SbFJ1Vi1nY05xTFNzYlgwT2ZlSzJGV3NFUGN4SktjaFZheDEzZ0U0MzZvWi1Lc0s1cFhjbWszS1pJQVA2R2NDRGNTVUlCSQ?oc=5) （2026-12-21 21:00）
-- [3 Cybersecurity Stocks for 2027 as AI Threats Raise Demand for Defense - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRjdKWkpmNFFrNHh6SnhsaUxhekhFRGU0dHpHT2U4SDAzdzhOTGRmNHZ1NTFzZzJBT3o5ZWZMOE8xbXcwa1VBaVVBUTV5T3VTVVIxbnRFX192ZmhkelVyLUIxU0RmUW9Zd1Z4Q2FyVTk3OWFleUdBUXRGa0xsNlFKeGg4dUF0UFpLYUhXX3gyZENmdWc3UnlQbzFB?oc=5) （2026-12-21 10:57）
-
-### 锂与电池（LIT）
-
-**归因类型：** 弱证据待复核
-
-**原因：** 代表股5涨/1跌，领涨 LAC +12.26%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
-
-### 互联网与数字媒体（FDN）
-
-**归因类型：** 弱证据待复核
-
-**原因：** 代表股4涨/2跌，领涨 GOOGL +2.72%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
-
-### 医疗提供商与服务（IHF）
-
-**归因类型：** 行情结构
-
-**原因：** 代表股6涨/0跌，领涨 CI +2.32%，ETF上涨具备较好广度；未识别到更强板块级新闻催化。
-
-### 电子游戏与电竞（ESPO）
-
-**归因类型：** 弱证据待复核
-
-**原因：** 代表股5涨/1跌，领涨 RBLX +8.67%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
-
-### 金属与采矿（XME）
-
-**归因类型：** 供需景气
-
-**原因：** 行情事实为板块涨0.76%、代表股5涨1跌，钢股CLF涨4.95%领涨；候选新闻US9-N2与US9-N4指向铁矿石库存高企、价格创四年新低；推断为原料成本改善叠加弱美元支撑金属与钢铁股，但矿石需求担忧构成反向风险
-
-**证据：**
-- [Iron ore price hits over 4-year low on concerns over swelling stocks - Mining.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxOYV9kcHhlb2RCeUhpNnlQdzBPbEhlUGVWV2VKWVp4NnE4NFNWRGVSWUJWeEJaSExSbmpSbHFvTDZkaWd4MUgxZXpmUEZfaTBwVDdKeWY0TGFhZFRZcXptcXp1VUx0a2l6QTRjbzl1YVpqbHlSdWxSQmYzVUgwSFZuLVQ1LThEUlRtSU4xWDhGSFY4RXRYM2o3Wk9XVjY?oc=5) （2026-12-21 15:10）
-- [Iron Ore Market Update: Can Restocking Offset Slower Chinese Steel Production? - Kalkine](https://news.google.com/rss/articles/CBMitwFBVV95cUxNUHJvS0xBekZPU1VzUUs5eGtJc1dUdGc4QkFvNkFYaThlWVE2X0xhTGI4WVNscXlhS2VXWlVERkFPaTVXcGtQSVhlbWdwZWo0WktETTFycWItSGZWem44MjZQZW5kVG1jLUpzNjJlWWVPemh0RWhKaXpmbFdVUDJhaWctWVltNVhlcTFQdkt5a1dNYXRCSDhjUWdqSUhWYlBCako3Rzc4RFo1MUFaVWdoSVlPd0k3c2M?oc=5) （2026-12-21 12:52）
-
-### 基建（PAVE）
-
-**归因类型：** 弱证据待复核
-
-**原因：** 代表股5涨/1跌，领涨 CAT +1.81%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
-
-### 运输物流（IYT）
-
-**归因类型：** 弱证据待复核
-
-**原因：** 代表股5涨/1跌，领涨 UPS +2.22%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
-
-### 金融科技（FINX）
-
-**归因类型：** 公司事件
-
-**原因：** 行情事实为板块涨0.41%、代表股4涨2跌，FIS涨1.49%领涨；候选新闻US12-N3称FIS任命新任首席财务官以推动战略转型；推断为领涨股人事事件带动板块情绪，涨幅有限且广度一般，因果力度待复核
-
-**证据：**
-- [FIS Appoints Peter Walker as Chief Financial Officer to Drive Strategic Transformation - FF News](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUmFjX1YtUC1Yb2pDeEFQTGVoUzdSNF9haFAxWDhmeXJ0cHB4SGpFeWNtV1V6bEE1WjNtSWgxdlpScE1hWXE5QWItR21UdEZ4U3Ntdi1KbmZuOVR1cEFvcTlvaHpPMFlZOWZuT1Q4ZDVOcjFPUWJhYzltQWNNTkMzU1ZZbXNDSUdJeGNLWGhkOWNDX1dCRVFyUk5UX1RvQzZHTkF3?oc=5) （2026-12-21 19:13）
-
-### 电信与无线（IYZ）
-
-**归因类型：** 行情结构
-
-**原因：** 代表股2涨/4跌但ETF收涨，领涨 TMUS +2.18%对指数拉动突出，板块内部存在明显分化。
-
-### 医疗器械（XHE）
-
-**归因类型：** 弱证据待复核
-
-**原因：** 代表股5涨/1跌，领涨 ISRG +2.97%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
-
-### 油气开采（XOP）
-
-**归因类型：** 供需景气
-
-**原因：** 行情事实为板块涨0.31%、代表股6涨0跌，DVN涨2.76%领涨，原油代理涨0.97%；候选新闻US15-N1称中东局势推升油价、US15-N2称高盛提示油价上行风险；推断为油价企稳与地缘供给风险溢价支撑油气开采股普涨
-
-**证据：**
-- [3 Funds With Oil And Gas Exposure As Middle East Attacks Lift Oil - Yahoo Finance](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZkJnTEMwb1RlR3M3clBWeW45LTNWRzh6Q1BkbnJKc1NfTXByeGdiQzFmQVlIQVNqUDFTVlROblAzRkxHNm05VGdtWDNFdVJodE9iU0ZRaVM4bUdoRnFmdlN2Sm1DMWxobGl3Z05xdHd4UzRvWkV3QW1IeDRHOEQ5Tm1jQUVaTnZw?oc=5) （2026-12-21 12:08）
-- [Goldman Sees Oil Upside Risk After Brent’s $30 Drop, but Diesel Stays Above $5 - Energy News Beat](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWJyakVlSGxvT0kxOGFxemZ6X3phWGM3dzY3UzQ3Z0RmWUlNNldrVl9PYm9xMnFoZThzLXpXZGQ5S2czSHJ0UXJmWE90X0ZLeE8wMnNPNGd0VEtPZ2RaU1JzcUhUWjFOaEUzbm1GRVFEWWZZOWtWMHc0UXpwWTVwdGRtS0ZGaU9NY28zQy1JdFFCVEFlaVY2Z2pzTTdSdUxiaGstR0FheWdoZDVJQTVnSWxn?oc=5) （2026-12-21 16:22）
-
-### 清洁能源（ICLN）
-
-**归因类型：** 弱证据待复核
-
-**原因：** 代表股2涨/4跌，领涨 FSLR +2.43%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
-
-### 保险（KIE）
-
-**归因类型：** 弱证据待复核
-
-**原因：** 代表股4涨/2跌，领涨 MET +1.30%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
-
-### 软件（IGV）
-
-**归因类型：** 行情结构
-
-**原因：** 行情事实为板块微涨0.17%但代表股2涨4跌，MSFT涨1.46%撑住指数；候选新闻US18-N1与US18-N2提示AI支出挤出软件预算的风险；推断为权重股上涨与中小软件股承压并存，板块内部分化明显
-
-**证据：**
-- [SaaSpocalypse returns as AI spending threatens software budgets, Piper Sandler says (MSFT) - Seeking Alpha](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEtGZlpxeDNhTk5QNHdNc3VTOUlqV3AzTUxzaUdSOGw5ZGlvbVQ2UmREYmRvVlZ1bWJKcGVuRXhxV1R2c1E3VG5pQUJlMlhGd0ZIQlF6cy1ENU51UFV1Q2p4eDBBeWpsdXhSNzJZbERnR2VEeWEwS18tejhnQUVGUW1zN2JOZDJaalhYc3dnc0NNLUlRZXJKcFVfM2VLWW91SHlrci0zMGpvWUhtVlNqUW5MSG1Mb1NvdFVoZw?oc=5) （2026-12-21 18:42）
-- [Software ETFs to Buy as SaaSpocalypse Risk Returns Amid Rising Debt - TradingView](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQXgtd1dtT1dKdzFlNmVobTYyMkRwVzJvaWlkVGVscHVnam9NYTZ6bTZ3TDNFVy1DYkdPVUpNcHFURF82dGoxUXV2bWVwaUpvTHE1MXZfcGVsc2k2WnBQVlQ3SWVlTkdNUngwcm11aDVQNXNlQnlGdVE0dF9DODRoWGZuN3p2ZGF4VjlFT1hldEROOVRtb0RNTjI5M2NNNzk0NkpteVVyZjlHUG9mekh6d3JZTXVIMHlteVVZdXlqUXc?oc=5) （2026-12-21 13:03）
-
-### 白银矿商（SIL）
-
-**归因类型：** 弱证据待复核
-
-**原因：** 代表股2涨/4跌，领涨 EXK +2.10%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
-
-### 生物科技（IBB）
-
-**归因类型：** 弱证据待复核
-
-**原因：** 代表股1涨/5跌，领涨 MRNA +2.04%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
-
-### 云计算（CLOU）
-
-**归因类型：** 弱证据待复核
-
-**原因：** 代表股6涨/0跌，领涨 NET +6.18%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
-
-### 航空（JETS）
-
-**归因类型：** 行情结构
-
-**原因：** 行情事实为板块微涨0.11%、代表股2涨3跌，DAL涨0.69%领涨；候选新闻US22-N2称分析师看高达美航空并提及伯克希尔增持与航油价格回落；推断为个别龙头预期支撑，板块广度偏弱、整体接近持平
-
-**证据：**
-- [Analysts See Delta Airlines Stock Hitting $100 as Berkshire Buys and Jet Fuel Prices Fall - Benzinga](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRmdxc0dCSTN3b0poSVhyX2pRbkNXS0ZHdmFlVlVVemRFVjJhV1FNQWExdFlpRGo3bjlLSnlSSFZ4OGJPMkZvMkVqN3AzTG1mX0g4NFI4aWVuTWVHT3RkUVpkcHhIS2pZc2hJTWhxNEQ2MldYOGNZX2E1VkxLN3R1SXJGR0pGclJoakRReUQ0bUFkMkdlRjNUa3hLajBQVnVFNndrZVdoazdiaGREblpHVTBoOEFLbFpnZ0t3ZUtheEhpamJBcnZYc1N0cWtzUDRiYVhNTW9PNEhQbjQ0VGc?oc=5) （2026-12-20 19:30）
-
-### 太阳能（TAN）
-
-**归因类型：** 行情结构
-
-**原因：** 行情事实为板块基本持平微跌0.03%、代表股4涨2跌，ARRY涨3.55%领涨；候选新闻US23-N2与US23-N4指向印度光伏股大跌与政策担忧拖累绿色板块；推断为海外政策担忧压制与个股上涨相抵，板块窄幅震荡
-
-**证据：**
-- [Green Stocks Dec 21- Policy Worries, Continued Weakness Drags Down Green Pack - Saur Energy](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOG9TWmJ4NXp6NmJoTlBCbG1EQUprSUQ5SHhWd1dDcklYWWFFWXktZUVMZ190bUpSUzhyTEdmQWtKTzVFbkFYeTY0bVdZMWlzOGRJZlBReVBTOWFxdXVzQXNuVkw1RTJPaHVjeXlBX2EyOXlZMDBFLW9sTWdqM0NzLWRYbHByMG9JSDIyU2JnZlVjbEhNRzd2azJWY0JSX05KZ0xWbUZNNk4yUzc2N0RmNkFPMWFGTDV4V2oxZHB5MTdwbkVCQWUtTVlYVEVUc0JJUlE?oc=5) （2026-12-21 10:12）
-- [Why Are Solar Stocks Down Today: Premier Energies, Waaree Energies, and Emmvee Shares Fall up to 9% - Kotak Neo](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTjRkNTB5MTNfMVgtRjdOUEdrd3FNbDc5V2xfX3dvM3hIX0RiVzFGY2o3dU1qQTI4ZFppSmswMUxmYlAyR3o1VExUOW1yM09HOGVVeGd3dmRKeFVBWGtJWnozelVqQ1VKcjJDUUJIV0hybVhVNTVRTEE4M3dPV3FHLUNuN0xzRUM5d0FxaVdrMURnYmx0QWdkRzFnbl9yUTVIVTg4dzF3SGI0b2tLTm15cUI3VTg0MDJWdXhOTUphZXFoWmZvSVJ0cXVncEhsRHVtSVh6TVpwU0t3UQ?oc=5) （2026-12-21 18:01）
-
-### 水资源（PHO）
-
-**归因类型：** 弱证据待复核
-
-**原因：** 代表股4涨/2跌，领涨 XYL +1.62%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
-
-### 铀与核电（URA）
-
-**归因类型：** 弱证据待复核
-
-**原因：** 代表股1涨/5跌，领涨 LEU +0.19%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
 
 ### 铜与矿业（COPX）
 
 **归因类型：** 供需景气
 
-**原因：** 行情事实为板块跌0.18%但代表股5涨1跌，BHP涨2.16%领涨；候选新闻US26-N4称弱美元与供应扰动推动铜反弹、US26-N1提示铁矿石价格创四年新低；推断为铜价乐观预期与铁矿石端拖累相互抵消，指数微跌而成分普涨
+**原因：** 铜矿板块六只代表股全线上涨、领涨股涨逾12%，铜期货在关税预期下走强是候选新闻线索，推断为商品涨价驱动并含单一龙头拉动，关税影响的因果强度仍待复核。
 
 **证据：**
-- [Copper Extends Rebound on Weaker Dollar and Supply Disruptions - Bloomberg.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWkxbERaUUcxWk9Gcnl6VHZyWXEyY3BiQlJQVEdfQ0J0R09PUklxT213ZmxfUkFiNi1mWk82aFdmd2l1aGNheVNKQks2c3hSS3BLek5CVzhUdDFQa3E1NVpuY0c3Vzlld01LRmJCN28xV0Q5dkc2UnRiQ295VHBzNUJqQlBCYlo0Z3o2VDNmRXF4OEFlbV91N0VtTDdPVC1WMkJ2eGp5VWJWUkNBVmRCamFBZw?oc=5) （2026-12-21 18:45）
-- [Iron ore price hits over 4-year low on concerns over swelling stocks - Mining.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxOYV9kcHhlb2RCeUhpNnlQdzBPbEhlUGVWV2VKWVp4NnE4NFNWRGVSWUJWeEJaSExSbmpSbHFvTDZkaWd4MUgxZXpmUEZfaTBwVDdKeWY0TGFhZFRZcXptcXp1VUx0a2l6QTRjbzl1YVpqbHlSdWxSQmYzVUgwSFZuLVQ1LThEUlRtSU4xWDhGSFY4RXRYM2o3Wk9XVjY?oc=5) （2026-12-21 15:10）
+- [Three copper stocks earn bullish Quant ratings as metal futures surge on tariff outlook (CPER) - Seeking Alpha](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeHRyUlh5Qk5ta1B6dUt6Yy1hOFJwVnp6U3ZlYU5kaVFFVEJZaTRGdEVDZlNadDBsVFM3WEV3YXhXaXBWbWdjRlFrSDFtUC1YWmtFOW5NOEF3R0N2amhUbGZVQ3F6dG5yV2gxM1E0aFhuQ2ZSbzRtLVVyWURkSlpZbHFBTHJEWkpHZkU3Z1I5aDY0LXJzMDJXYkRnTzJ0aGp4OTQwcmVxVW9NUXFOM3p2YXg0QnYzeUVETUlrOVJNVnBsYkk?oc=5) （2026-12-31 12:20）
+- [Hycroft Mining Stock Rises Amid Copper-Fueled Mining Rally: What's Going On? - Benzinga](https://news.google.com/rss/articles/CBMizwFBVV95cUxPR21XSnhmZEVBU3Qwa0Nxd0F3VEpqWVlSbGZXZUU5WXhYbXdUVklmT01XVlZwb3NVUGlfbWFwTHFHZ0Z2Tl9nZG1mSXp2eFptTDFwRXVUNVV4dEJBTC0xWk02ci1XVU1ORWEyOWNHaHdaTld4WXZwOWF0RTlDRzdiTTBRNl9lSlBUd29DRC1DbHJrZU9qNDJXcjRqUWdZeUVvRm9seTRDY0IxNGZaVl9TVldIdlNoX25fZm15OVBaOXE3bFUtX1QzTFMxNDF5Ylk?oc=5) （2026-12-31 18:10）
 
-### 房地产信托（VNQ）
+### 白银矿商（SIL）
+
+**归因类型：** 行情结构
+
+**原因：** 代表股6涨/0跌，领涨 CDE +3.30%，ETF上涨具备较好广度；未识别到更强板块级新闻催化。
+
+### 黄金矿商（GDX）
+
+**归因类型：** 宏观变量
+
+**原因：** 黄金代理上涨1.44%、美债收益率上行与避险需求构成贵金属支撑，板块六只代表股全线上涨且涨幅均衡，当日金价评论为候选佐证，推断为宏观驱动而非公司事件。
+
+**证据：**
+- [Gold Prices Today: What The Precious Metal’s Latest Move Is Telling Investors - Yahoo Finance](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMlJYY2tnWXpEVURHV1dCSnpTSGl3dTRxcmZWalNibmgxSjVhZnRCRFVvemcza0g2c3prdUV6S3JKVVE5cEZhaUNVN2IwWVRKaUhXQkdoSHg3UDZDTnpVdmlXM09PNHpBejk0MmhVSkNkbW43QkJhSUcyVEFEc0RyT21TVWg1a25KbUhaOXdETE16endSNDBqenlaNFpTbHNVU3k5NQ?oc=5) （2026-12-31 15:11）
+
+### 锂与电池（LIT）
 
 **归因类型：** 弱证据待复核
 
-**原因：** 代表股3涨/3跌，领涨 WELL +0.82%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
+**原因：** 代表股5涨/1跌，领涨 LAC +5.22%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
 
-### 制药（XPH）
+### 金属与采矿（XME）
 
 **归因类型：** 政策催化
 
-**原因：** 行情事实为板块跌0.55%但代表股5涨1跌，BMY涨1.40%领涨；候选新闻US28-N2称联邦医疗保险降价将冲击15种药物约71亿美元收入；推断为药价政策利空压制权重股，与代表股普涨形成背离，需复核权重影响
+**原因：** 铜关税预期相关报道为候选政策线索，板块在代表股一涨五跌下仍收涨0.85%，推断由铜矿等权重股拉动并与铜矿业大涨呼应，并非全面景气普涨。
 
 **证据：**
-- [Medicare's Jan. 1 Ozempic Price Cut Hits Pharma For $7.1B Across 15 Drugs, Yet Many Seniors' Bills Won't Budge - Mena FN](https://news.google.com/rss/articles/CBMizgFBVV95cUxQd2pUMHc3bzdIRFozdFlMaXFyR0NGeEtYZTlDazhzT2ZpWHNEc2wwdnUwQkFQYnhOQkN0OUhVaEIzdWQ3Sk5LcVI0Y1lFSFR1czZIOEFpaTVGZ3Z0aDJYT0g2MmVtLTlCMFhVc1hPck1XWGRlWmJmUWNtSU5zZXVYc0RJWWtvQnFXdEl3d0xnd1dlazB0NzNPb2NfODg2TmtKVE92N2FfVGRhczRRTjY4Rm5zeDZCLThFTExGTE5lc0JLcnByeHB2dzNmQ1JoZw?oc=5) （2026-12-20 16:01）
+- [Copper Is Next. Here’s What Tariffs Did to Steel and Aluminum Stocks - 24/7 Wall St.](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTW03d0ZJNTNPV01ZVzUyZnJuRnNtcWJiSTVBVTlYb2czUFcyTU9PNlRnaDZVUWYxNDBNLXRic1hGb21lTWNZdEp0aXBPVDhzQ1Y0Smh5Zm4tVzdfaDJJV2NWd1F3TGlBVGNjdjIwYnJVWEpLU3Zfb3N2RWk2bFUxbTl5LUdmZnhVTjYteDRGZGdoc2xGWU1sSFlBMHM0YnhXcFVqRVNGbTRjU1NleG44?oc=5) （2026-12-31 12:02）
+- [Which Funds With Metals And Mining Exposure Differ Most On Trump Copper Tariffs? - Yahoo Finance](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR2N3TEMyTW9oZ0djbldSM2NZb244d09WdENhZWpKV0hIX0h5LS1rSFV5YnRVZks4M1NCVHB1WEVoekc0N0tUb2Ffb2tsakxRakZ5S09CUDlJWW9tdGNEek02eEVWV0JDa3JDYXNMNENXOFRpNDhfcDJNWTVTLUs5Mzh0OVhIT0VNWUF6WDBjRVo1OUQyLWFBaXRwc2toVXFjSFloQ2VRRjA?oc=5) （2026-12-31 13:07）
+
+### 铀与核电（URA）
+
+**归因类型：** 公司事件
+
+**原因：** 板块四涨两跌小幅收涨、铀矿个股领涨逾4%，加拿大矿企参与沙特反应堆竞标为公司层面候选利好，但前一交易日核电股下挫显示分化，行业性催化尚不明确。
+
+**证据：**
+- [Cameco (TSX:CCO) Has A New Reason To Watch Saudi's Two Reactor Bid - Simply Wall St](https://news.google.com/rss/articles/CBMixAFBVV95cUxOR01ydk5kbGJ1Uzc0TjBnTFRCZnYzNGdxU1l3UFRMRkxPdUI0dGFjR0R4QzZNb2h5MDBPWS1hbEZtZHlzb25wYVFMWm1NQXhTN280a1d0X3BOUEM2b1NEakxZOFV3VGxwRHhzTHdEcUp2NGxka1BUNzEycVVYWjNZcmV2SFBDTV9ZaXJ4VVVfNXNjbkt4aC1iVWs1c1ZhMkFSa0JZaGNUUUVwYnIxQ0lGd20zZDViLUx1WW9PZmVUaUdGLWNI0gHKAUFVX3lxTE9wb1Baa2ZrdFR3T2pNSktPemNfNDJ2QXBuN0Z5NllhUERPSm94bG5hTVV6dEVfc0s0eFdKVGJoRklTekVROWRkdk9xdWFTbkhib3BOZVdOSk14ZkluTXNxYjFVLWNSSWJJeFM1SUFzRTF4a0Z1bnExSXlXd1NtbDBkMEdEX21CWFRXSWVYeThtanNGMG9uVmZLUkpCYmRtVG5pQm95dUhvcWZQdHVBX2JROTdTbk11UWxvY1AwM0ZDbTdVbDZvMTF4NlE?oc=5) （2026-12-31 19:11）
+
+### 油气开采（XOP）
+
+**归因类型：** 宏观变量
+
+**原因：** 原油代理大涨4.56%提供能源价格支撑，但美国原油库存上升的候选新闻与板块代表股一涨五跌相印证，推断为油价上行与库存压力相互牵制下的结构性微涨。
+
+**证据：**
+- [Oil Price Risk Puts EOG Resources Stock And Energy Peers Back In Focus - Yahoo Finance](https://news.google.com/rss/articles/CBMihwFBVV95cUxOMjlIUnNabW0wbzU0dzhRVlFhOWxVNTNIZ3N4N2ZPaWgtWFM1WF9wWmw1SFFKSHhEdk5xZnhHazdIQjNQeVBwbk1Pc0dWVm5DVWxVbHlJQU5icUpDNGM4Q1pEaGRQd19mVFlDdFFrN1FnTDhfRV9jM2o1V3BGRVZtOFJEWlZlbU0?oc=5) （2026-12-31 15:10）
+- [US crude oil inventories up 1.2% in week ending Dec. 25 - Anadolu Ajansı](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVGJzeUdXV3ctalQ3VjFEdVBQZWhqbUw1aTIyWGZLQTZsQ0oxb3lCWnUzOGl2bzJxZW5YczF6SUVOVl9xdnZxWV9NNU0wSm5IdjBMV25DUGV3dFZJbGtxT3hYaWoxRS1LY2w3c0RJZ09KQkRUVFJ3Y1dWRkd4N0dvOHVQR09MMWtSSEtmTGN3TE51U3BteHJvLUJR?oc=5) （2026-12-31 07:50）
+
+### 大麻（MSOS）
+
+**归因类型：** 弱证据待复核
+
+**原因：** 代表股0涨/5跌，领涨 ACB +0.00%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
 
 ### 食品饮料（PBJ）
 
 **归因类型：** 弱证据待复核
 
-**原因：** 行情事实为板块跌0.67%、代表股3涨3跌，HRL涨0.55%领涨；当日无候选新闻；涨跌广度均衡但与指数跌幅不匹配，推断为权重股拖累或资金流出，缺乏可靠证据需复核
+**原因：** 代表股4涨/2跌，领涨 CAG +1.05%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
 
-### 银行（KBE）
+### 人工智能与机器人（BOTZ）
 
 **归因类型：** 弱证据待复核
 
-**原因：** 行情事实为板块跌0.68%但代表股5涨1跌，BAC涨0.73%领涨；候选新闻US30-N2与US30-N3涉及监管搁置流动性新规与估值具吸引力，方向偏利好；推断为权重股或资金流出导致指数回落，与广度及消息面背离，需复核
+**原因：** 代表股0涨/6跌，领涨 TSM -0.67%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
+
+### 电子游戏与电竞（ESPO）
+
+**归因类型：** 弱证据待复核
+
+**原因：** 代表股0涨/6跌，领涨 SONY -0.38%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
+
+### 电动车（DRIV）
+
+**归因类型：** 弱证据待复核
+
+**原因：** 代表股5涨/1跌，领涨 LI +2.39%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
+
+### 农业（MOO）
+
+**归因类型：** 弱证据待复核
+
+**原因：** 代表股4涨/2跌，领涨 FMC +2.85%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
+
+### 区块链与加密（BLOK）
+
+**归因类型：** 弱证据待复核
+
+**原因：** 代表股2涨/3跌，领涨 MSTR +2.69%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
+
+### 医疗提供商与服务（IHF）
+
+**归因类型：** 弱证据待复核
+
+**原因：** 代表股1涨/5跌，领涨 UNH +0.17%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
+
+### 银行（KBE）
+
+**归因类型：** 资金交易
+
+**原因：** 代表股零涨六跌、成交约4.16亿美元，银行股创2023年银行业危机以来最差月度表现的报道为候选线索，推断年末资金减配与美债收益率上行共同施压，因果待复核。
 
 **证据：**
-- [Bank regulators shelve liquidity rules overhaul - report (KBE) - Seeking Alpha](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzBQem4zdjBuSmQ1ZWJLMDVKSnVzNU9ZcHpMOEltazZqTktQOHhWejZjeFoyYWp5OEgteWdCd1NvcjJfdEVRd3RHWThkMU9oY2QweE9ueFZvbUVVSG0zZ1hzWlVZZVRXVm5wNGNod2N4M0NPTTFKelVfM041TFhUa21LcGsydWFTc2VlX01HdGE0X2psQ0Nr?oc=5) （2026-12-21 14:57）
-- [Markets have discounted bad news for bank stocks, creating attractive entry point – KBW’s Tom Michaud - Seeking Alpha](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWxjNUxHREUtZHdpNk92anh5dFA0TUVrbDJpS2VCSndCOFl6d3E3Mnlnd29FTUkwMWpYQk5CeThUWEcwOXRSYlBDRDNLT2lIM3lNV3VSa2FCNWJUbU5ZbGpWN3libV82cHRYR1BxdDRzVzk0TDhrZU52WGlneVYycU9zYTJOcExSY3EyMUhIOTQzakFpaFkzUnl1MVRqYnpvUXZnQ2RjcDNFeVFUYXNkVDZNeHpqM242SlBQWlVQZEQtUVBjbTFJ?oc=5) （2026-12-21 16:46）
+- [Regional Bank Stocks Are Having Their Worst Month Since the 2023 Banking Crisis - 24/7 Wall St.](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRm9taGlRTHVlS3FIM1V0c1ZoOHo4TWRnNGpEeUlSSGdna3ZuNWhjdThITXJpSVpiRk91ZlVBUXdnVGFESHZLbS0yeHp5d3oxUFgxSFhyZk5wZjJuMHdaWG52MDRVX2Y1SzBxaTZKdDNlX3BrZHQ2SDVCWVZYdmk4TmJZMG41UV9wUFZVLS1yLXBpTTZFM1Z3d1BseVdKWjFIdjVxS2JJTGRneWdWQmlTeklObmoxa3hIVzQzVkc3dmI?oc=5) （2026-12-30 20:02）
+
+### 油田服务（OIH）
+
+**归因类型：** 弱证据待复核
+
+**原因：** 代表股2涨/4跌，领涨 HP +1.30%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
+
+### 地区银行（KRE）
+
+**归因类型：** 资金交易
+
+**原因：** 代表股零涨六跌、成交约13.47亿美元，地区银行创2023年硅谷银行危机以来最差月度表现及交易基金走弱的报道为候选线索，推断资金撤离与利率上行叠加年末调仓，直接主因待复核。
+
+**证据：**
+- [Regional Bank Stocks' Worst Month Since SVB: Bankpocalypse or Buy? - State Street SPDR S&P Regional Banki - Benzinga](https://news.google.com/rss/articles/CBMiugFBVV95cUxPVi1EcW1ua3FleVkxM2ViNGZ5cEVxT1Z2X25PYkZNejBaX3VNRHJfeDRFUk5oWTBEWHhHU0JXMngzcDJyVl9fNVRQRDkzUkxvVmxVZDFSWnp4WGR5VzVRbjBUZTFOUTg5ZTVRVEZMWW9FQW1IVlM1bEJuampWelA4UHMtVFI5QzNsYUVYWkVfMjdYc0R2SHFqdEU4dm5ab3liSHNtbkxvZnplNktja1Ric0MtSHkwMHFBWUE?oc=5) （2026-12-31 14:59）
+- [Regional banking ETF KRE is on pace for its wor... - Pluang](https://news.google.com/rss/articles/CBMipAFBVV95cUxNenpnNHFjc29WbDhzR3NRcm53d1RuOWVSNnBxRkZONHBwcG40TlZVbzF6SlgxeHZIYWhfeU9HRWtOTE03N0xvNllVUE5zc2hZa0FKSUtvOEpvbk1rY1FvN1pzeEVnT0dIbkNfRUFiYzlBOVgyY1U4cHhVVVZCRkpoV1N5S0VpZmtVUVJ3NnhHaEdPcl9TVlFEemlWdU4xaFprSC04QQ?oc=5) （2026-12-30 20:24）
+
+### 医疗器械（XHE）
+
+**归因类型：** 弱证据待复核
+
+**原因：** 代表股2涨/4跌，领涨 BSX +1.26%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
+
+### 清洁能源（ICLN）
+
+**归因类型：** 弱证据待复核
+
+**原因：** 代表股1涨/5跌，领涨 FSLR +0.35%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
+
+### 生物科技（IBB）
+
+**归因类型：** 行情结构
+
+**原因：** 代表股0涨/6跌，板块下跌具备较好广度，领涨 VRTX -0.26%仅为相对抗跌/逆势个股；未识别到更强板块级新闻催化。
+
+### 保险（KIE）
+
+**归因类型：** 宏观变量
+
+**原因：** 美债价格下跌对应收益率上行、美元走强，市场关注鹰派联储纪要的报道为候选宏观线索，保险板块代表股零涨六跌，推断为利率压力下的估值承压。
+
+**证据：**
+- [ETF Areas in Focus Due to Hawkish Fed Minutes Anticipation - TradingView](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZW5xekV2d2FyY1BUUmN2UWI1U2U5b2sxLUNsRkZKTzVQV0VScWFrT3Z3akRDTjA5aGo2OGRZa2t0N0xBWW00cE9oMFN6OVUxbnhYdlJZX3dCMklFT2dTZklydzY0cjI2c1ZlU210VlVhMDlvQkVUYkNyVlFBRTJROWVvRDZvQkMzYkU4d3M3OXJyU3lsWHpGMUdlQnJ0OU5fQ2MweW92QUw4N290SkYzVXR0WUs?oc=5) （2026-12-30 12:08）
+
+### 互联网与数字媒体（FDN）
+
+**归因类型：** 政策催化
+
+**原因：** 加州未成年人在线安全法未被阻止的候选新闻构成平台监管压力线索，板块代表股一涨五跌、跌幅小于纳指，推断为个股监管与科技成长回调叠加，因果强度待复核。
+
+**证据：**
+- [Google, Meta and TikTok Fail to Block California Law on Youth Online Safety - TipRanks](https://news.google.com/rss/articles/CBMipwFBVV95cUxONUVxUFNCdjFmN0UwenM2RkpDYVVEVEJzU3R3YXZ3MjJ6NFFKOHpSZW5qN0hpR2lWMEtFNzBiY3UtOXVqLUowOFRoUVFXYzZOMXZfOFZwTnZES1hXTE91aDZtNmE4SHRoQVZvM1VEc3V4eFR2WWdsTm1Rc3ctMjJiQkg5WUx2dVhSR29ldDFkZDlaODlEYTR0aF84empYWVJza3YyV1BFOA?oc=5) （2026-12-31 06:55）
+
+### 制药（XPH）
+
+**归因类型：** 供需景气
+
+**原因：** 降价药、临床试验与专利悬崖构成行业基本面压力候选，板块代表股一涨五跌、跌幅0.67%，叠加大盘回调，报道属年度展望而非当日直接利空。
+
+**证据：**
+- [Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs - CNBC](https://news.google.com/rss/articles/CBMieEFVX3lxTFBGSDVlcnFGaWY5cGpCblBic1ktOWFra2Z3eERZaThjeUl0OVRCTkhhN29kMjJJaUt5eF85eDJCUFJyQUE0ei1sdnJLQ2J3eXd6eWZfNDBHUktpTHI0dUZPWXRKM1ZGVjJqS0Qwdk81UWtrdTA5Skh3SNIBfkFVX3lxTE0xamZPbUQxUHpLLS1rUks1UXpZajB6eTE0S2FfY1ZhQ3NqUzM1dXl4bkdaUHFDcUNvVVY2djhidUg3WmhBU3ozVGFjajNvamNaSGxISVR6cU1Rc0pPRUs3MDR4M1hRUGQ4RmRRVlo1NHAyOHdRZG9xckRlWjM3dw?oc=5) （2026-12-31 06:00）
+
+### 美国零售（XRT）
+
+**归因类型：** 宏观变量
+
+**原因：** 代表股零涨六跌、成交约4.52亿美元，物价挤压消费者的候选新闻与避险升温相印证，板块普跌亦与大盘风险偏好回落同步，直接归因仍待复核。
+
+**证据：**
+- [Prices Are Pinching Shoppers. Here Are 3 Consumer Staples Stocks to Buy for 2027. - Nasdaq](https://news.google.com/rss/articles/CBMipwFBVV95cUxPTUNROXg1bkZaSURJQVZ5NXRxbEM4OVNkcTV4Y2lEd2xheU54U20ybHAzQ1lfN0JhdEZCOEdLWTNOWUZhZDlwRmpjYU8zSFJneUExSkdNVmV0dVQ2bkZEYXR5SU9SanlUeUl4LTExcW85ZGI0Vk9jRU1HMkFsUHA0eTRTZWYyTXZ1ZTFsY2RRamxRV1dla1huZ1JfbTRfV1ZIOWtLSjVEVQ?oc=5) （2026-12-31 12:27）
+
+### 软件（IGV）
+
+**归因类型：** 行情结构
+
+**原因：** 网络安全全年强势而应用类软件走弱的结构分化报道为候选线索，当日代表股二涨四跌、指数跌0.82%，属板块内部分化叠加成长股回调，报道非当日直接利空。
+
+**证据：**
+- [Cybersecurity Stocks Averaged 66% Gains While Software ETF Fell About 9% - SaasRise](https://news.google.com/rss/articles/CBMifEFVX3lxTFBYc2YwSDRVbUFfa3M5bkVBbUc5bnItLXVSTjV4Z3lqd3VuUnNNbDNMVjlJbGJwbUFWQi1HZGVnamgwRTUtWDYwYnJtLTNfU0REV3hrVkJTZVZXVUIxRnBGSHM3RjRqckN1Ym12YzVKZFZYM0hnVkJ3bThMMVQ?oc=5) （2026-12-31 00:59）
+- [Cybersecurity stocks carry 2026 software sector while application firms fall - TechGig](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdHp4WDFiaFFYdFh1RXBPN1IxOXBfNFZPbmhzNG5YSXFWcjVzcjhsTUJzYVBnR2QwZ2hQZFBJdjhmbjVpdFlNQThuYUR5NHdfb243ZzhFTzlxemo3Yll4MkhYMlVMeklycWNWdUp1SXJaNzg3dldvanBvdlFfVGN4OXc2R2NGb0NWYXJEZzNVclIzVFFmUEFMWnJMNlRWQmRXTktIU1d3TzJGRHhpZ1IzTkNqMlV4NWxPMXVSbkpZZ2IxS1JDRDJBblA5MNIB0AFBVV95cUxOZnZiRWJibE96NmthdURvN3RrUmI5RlhaMWdDdXJpWUFoT0ZpYmFGNHg4UVhCTnlVYmNlVFA2U1B0SHR5cmZNdE5iTVcxZ3VvdUJ6dGI3S3pVRmZYR1BjTFBsZ3BQR1I0R1AxelpBNVZCT0I0ZXgxbkZRMUhXU3FGVmNXNG1IZ2NmMk1PZWNKd2NTT285UVNoZDgweFZ1RjFjTXdLVUY4aUM3X3BRU1dEWWxtODVsdWkwR1l2LXRPTXczWlpQTEVhYWM3N2pBVUNL?oc=5) （2026-12-31 03:48）
+
+### 太阳能（TAN）
+
+**归因类型：** 弱证据待复核
+
+**原因：** 代表股1涨/5跌，领涨 FSLR +0.35%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
+
+### 水资源（PHO）
+
+**归因类型：** 行情结构
+
+**原因：** 代表股0涨/6跌，板块下跌具备较好广度，领涨 AWK -0.52%仅为相对抗跌/逆势个股；未识别到更强板块级新闻催化。
+
+### 金融科技（FINX）
+
+**归因类型：** 弱证据待复核
+
+**原因：** 代表股1涨/5跌，领涨 FIS +0.08%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
+
+### 运输物流（IYT）
+
+**归因类型：** 供需景气
+
+**原因：** 运价见顶担忧与物流行业裁员逾1700人的候选新闻指向需求与盈利压力，板块代表股零涨六跌、跌幅大于大盘，推断年末资金减配周期运输，主因待复核。
+
+**证据：**
+- [Pangaea Logistics: Higher Freight Rates May No Longer Be Enough (NASDAQ:PANL) - Seeking Alpha](https://news.google.com/rss/articles/CBMipgFBVV95cUxPVTh3RzJ3ejZ5QTlnMW5zVmZQRFNxZHFwMzU0V1E5QU0xa0QxNG9nTTJqNGxycEFXazBFNGFiUG9pUFpOTFBkalNpeDRqQy0xV1A4TXZzUmlXeklHcVZIQVZIX1NYZXVGSDNMT0thZVR4LWI5b2RNSk1BY2xQcFFmdVJZbjB1c3F4LVZ5dTFjX1ZMc3RpYjZyX3YzOS1iZWVjb1NvMDRB?oc=5) （2026-12-31 20:30）
+- [Over 1,700 transportation, logistics-related workers laid off as 2027 looms - Yahoo Finance](https://news.google.com/rss/articles/CBMimAFBVV95cUxNZmxuWnpUYkw1UmtUMWZhOTN6UE1RMmpETVpES1IwV2JiQ3pROFF5UjNtWTZWNVJDLS14NVRRdFE0UFdhTVVuT19OT3BrdzV2NlNseFdjZVdjdXB1eXMyNnBwSktRSG9mdVlrVng1UERIOUR6YmlBUXVULTRYMEVUM0VENEdRZTVmaWMteUM1c205eDB4OExnbw?oc=5) （2026-12-30 19:01）
 
 ## 美股回落/弱势板块
 
 | 排名 | 板块 | 代理ETF | 数据日 | 涨跌幅 | 成交量 | 成交额(估) | 代表股涨跌 | 领涨股 | 归因类型 |
 |---:|---|---|---|---:|---:|---:|---|---|---|
-| 1 | 大麻 | MSOS | 2026-12-21 | -6.77% | 1338.32万 | 3319.04万美元 | 0涨/6跌 | 领涨 CRON -1.19% | 行情结构 |
-| 2 | 美国零售 | XRT | 2026-12-21 | -1.78% | 433.01万 | 3.66亿美元 | 1涨/5跌 | 领涨 AMZN +1.98% | 公司事件 |
-| 3 | 区块链与加密 | BLOK | 2026-12-21 | -1.29% | 24.41万 | 1087.16万美元 | 1涨/5跌 | 领涨 COIN +3.37% | 资金交易 |
-| 4 | 房屋建筑 | ITB | 2026-12-21 | -1.22% | 204.83万 | 1.71亿美元 | 0涨/6跌 | 领涨 NVR -0.46% | 供需景气 |
-| 5 | 半导体 | SMH | 2026-12-21 | -0.99% | 805.46万 | 37.53亿美元 | 3涨/3跌 | 领涨 AVGO +2.24% | 弱证据待复核 |
+| 1 | 航空 | JETS | 2026-12-31 | -3.56% | 281.40万 | 7625.81万美元 | 0涨/6跌 | 领涨 DAL -3.27% | 政策催化 |
+| 2 | 航空航天与军工 | ITA | 2026-12-31 | -1.87% | 125.10万 | 9186.12万美元 | 0涨/6跌 | 领涨 NOC -0.26% | 行情结构 |
+| 3 | 基建 | PAVE | 2026-12-31 | -1.62% | 152.26万 | 7836.80万美元 | 0涨/6跌 | 领涨 ACM -0.88% | 公司事件 |
+| 4 | 房屋建筑 | ITB | 2026-12-31 | -1.41% | 168.52万 | 1.36亿美元 | 0涨/6跌 | 领涨 LEN -0.15% | 行情结构 |
+| 5 | 半导体 | SMH | 2026-12-31 | -1.40% | 646.20万 | 27.85亿美元 | 0涨/6跌 | 领涨 TSM -0.67% | 政策催化 |
 
 
-### 大麻（MSOS）
+### 航空（JETS）
+
+**归因类型：** 政策催化
+
+**原因：** 新安全法规要求2031年前升级机队的候选新闻构成直接资本开支压力，板块代表股零涨六跌、跌幅3.56%居前且领跌股跌逾3%；原油代理大涨4.56%带来的燃料成本压力属宏观推断，报道为候选证据。
+
+**证据：**
+- [United Airlines Stock Falls as New Safety Law Mandates Aircraft Upgrades by 2031 - Benzinga](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNU0IwMk5qbnVhUzBBeVh3YUVudlZLZG9WTnk0Z3ZwWlRvWUxCak0zRFM3aHVkeDA0Ym9rd0tXaTZKQWxfT3I1T1dKUjFxYXhFTG1keVBSNkQtN2xUVVY2MkhkbDVYQUozQ0QtUndDOVYtXzQ1bE5Tbzl5aUQ1NXZuUHozU0pLOVB6QVd2M2F0cEE5T01Fd3BYVTVoaFotb1VtM3FxS2dvZF9sN083c3pycS1UMHdaeThLdmtVVkFkdDBzV284QUxMNGFoRmdIV05uZk5hWUtUYVU?oc=5) （2026-12-31 13:41）
+
+### 航空航天与军工（ITA）
 
 **归因类型：** 行情结构
 
-**原因：** 代表股0涨/6跌，板块下跌具备较好广度，领涨 CRON -1.19%仅为相对抗跌/逆势个股；未识别到更强板块级新闻催化。
+**原因：** 代表股0涨/6跌，板块下跌具备较好广度，领涨 NOC -0.26%仅为相对抗跌/逆势个股；未识别到更强板块级新闻催化。
 
-### 美国零售（XRT）
+### 基建（PAVE）
 
 **归因类型：** 公司事件
 
-**原因：** 行情事实为板块跌1.78%、代表股1涨5跌，仅AMZN涨1.98%，其余普遍走弱；候选新闻USW2-N4称Five Below股价下跌、USW2-N3指亚马逊放开外部AI购物机器人；推断为传统零售个股承压与电商竞争担忧拖累板块，资金向AMZN集中
+**原因：** 建材龙头业绩超预期但出货增长不及预期的候选新闻反映基建需求担忧，板块代表股零涨六跌跌1.62%，叠加利率上行与大盘普跌，个股事件是否为主因待复核。
 
 **证据：**
-- [Five Below Shares Decline in Tuesday Trading Session on Wall Street - 재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUdXlua0d4dWtHRHJaZloyYlE4TU9aRkhzdEdBVVRMbDNQck41OHhhUWJWOTM4dVhmZFEtcWlaTEhTTUIwVVBBN1pMYWlRUHRDemR4Z2tZa1poUlgtaGExRU1n?oc=5) （2026-12-21 15:08）
-- [Amazon ends ban on outside AI shopping bots with Instinct (AMZN) - Seeking Alpha](https://news.google.com/rss/articles/CBMimwFBVV95cUxQREh4RGk4bWNlNVdQeVM1VzVOU2RaamdQYkZtbUU4Q1M5bDA3eUZVREV4ZlUwY0gwY3ZpZXVic1VfUWtLa3Vpb3ZoRXdQekw1cXk1SVdRUGtjZ0xuNGg2aGl6dHRXOWtpbmJRM3RCa2RMck8yRmhVTUJ0dS1SOTFtYVlYNXh2eVAxNm5Uck1WRXNEenAydFp1N0VZVQ?oc=5) （2026-12-21 16:25）
-
-### 区块链与加密（BLOK）
-
-**归因类型：** 资金交易
-
-**原因：** 行情事实为板块跌1.29%、代表股1涨5跌，仅COIN涨3.37%；候选新闻USW3-N1称比特币ETF空头仓位创纪录、看空押注上升，USW3-N3指参议院确认SEC与CFTC提名人；推断为空头压力与监管不确定性压制区块链板块，COIN逆势上涨形成分化
-
-**证据：**
-- [Bitcoin ETF short interest hits record high as bearish bets rise - Seeking Alpha](https://news.google.com/rss/articles/CBMipAFBVV95cUxORExoQmdZZjhIaE9rWDdMbkU5bGo5a0hpM25MdGNQdEFQV1BjZThUdW9idlhDMElacjlTdFZtb3p6ZkxjWjJ0RWJwdjdZVTNQZWZkc09rNUNpQVBUblV3d2taUFRoVm9JblNFVGRFMDFmQmx3MXZ3UE1iYXphRUZCeTJPeWRPQk1jVGxILVc3Tm91NDVWR3hyVXpuajgtdWc5SVlNSA?oc=5) （2026-12-21 13:55）
-- [U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules - CoinDesk](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMXMwSEptMkNZWWJKaEl6SzVfX3RGLUNwbFhDSXl5MkREdUZKTHN2QWhOZk5wVmxidmdZdkdmdkJlbm5GY1FidFI1TkRrV2R0VW95TTd2VlBSdnJEWk5SVnJqR0d4bkc4N1A3RVJoTXNId3lBZUNiazZNMTZ5VVBjOXJTMGJRMkc5VUdPQ2tjanZWQ3kwcHpCVHZVd3czYVpOM05nNklUeklFSkFJVzhrSkRsdjNhaTQ?oc=5) （2026-12-20 22:21）
+- [Vulcan Materials (VMC) Declined Despite EPS Beat as Shipment Growth Lags Expectations - Yahoo Finance](https://news.google.com/rss/articles/CBMipAFBVV95cUxPbWduN2hNaU1jRy1hQ2I1NzZreUpqejBndGpTOHNVRXRZam1PdTNVRTBEY0dYVkNVbWtQQ1RrdFNoVkRDdG9ocXEzRUZiaDdROFlHR3dQLXpjdUlydElDTk9kbjRGQWIwNFE4RjZQVGlabmQ2NmltMVFCWHVXbGgxX0hLLUd1RFllYXYxRk96NkRrd2ktMzFGVE01b1NvU2hsaVlSZQ?oc=5) （2026-12-30 16:32）
 
 ### 房屋建筑（ITB）
 
-**归因类型：** 供需景气
+**归因类型：** 行情结构
 
-**原因：** 行情事实为板块跌1.22%、代表股0涨6跌，NVR跌0.46%跌幅最小；候选新闻USW4-N2称建筑商销售快速下滑、房市陷入深度冻结，USW4-N4亦称房市寒意；推断为住房需求疲软与高房贷利率压制房屋建筑股，引发板块普跌
-
-**证据：**
-- [Housing market in ‘deep freeze’ as builders’ sales drop fast in Las Vegas - Las Vegas Review-Journal](https://news.google.com/rss/articles/CBMixAFBVV95cUxOVDkzRHk4Wm5iVmNEMXZmOEhVRkxfazU0SHZQQUU1UWZEUVNPMUxXSTAwYlVHYkxxUm9xS3JIaGNOeVdLaG1IV09GZk41QXFQVGdjM0lHd1pvMTdELUUxMnZ4OEtBOVRZc2k5OU1OSHVYMnN5eExrZm9ObEtXdUNaSS1EdTdtYXJ5UDFUN2RlcFdHbTVSakdLVEU3aURRdGVQZXJWOWZXUThiZWk2U29ZUHdiTHJRdnpvU2xUa1JnZmN5cVBj?oc=5) （2026-12-21 17:53）
-- [A Frosty Housing Market - Seeking Alpha](https://news.google.com/rss/articles/CBMickFVX3lxTE9mUEpDQm1ad3BlUjNES090OE9GeHp3bFRnVWZBX0ROTDJnUlZuN0xLS3JSSXhHWW9mZl9LQVBPQVcyTHIybGpmLXY0M1YtUElaUktST0ZjNEhycHpfc3VlLUVUUlNJTHh0UzRET3lmZVR1UQ?oc=5) （2026-12-20 17:50）
+**原因：** 代表股0涨/6跌，板块下跌具备较好广度，领涨 LEN -0.15%仅为相对抗跌/逆势个股；未识别到更强板块级新闻催化。
 
 ### 半导体（SMH）
 
-**归因类型：** 弱证据待复核
+**归因类型：** 政策催化
 
-**原因：** 代表股3涨/3跌，领涨 AVGO +2.24%；未识别到可靠新闻证据，且未满足结构归因规则，需复核。
+**原因：** 半导体代表股零涨六跌、成交约27.85亿美元，跌幅与纳指回调一致；出口管制不确定性的候选报道与人工智能需求未变的表态并存，推断以高位获利回吐和大盘调整为主，政策影响待复核。
+
+**证据：**
+- [China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives (SMH) - Seeking Alpha](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTWU2NjVrb29MbmhvN2M5RTdLMkZta2FvR0Z0MUc1Z0c5dTkxQWRicjkxS2NnVkdiV29FZDUtWWJ4S1JWckQxdEIxMHZsSmZCV3Jyb2MxSDYzd3BvX1pRX1RxOTFrekpYQ05CVGRhSEZ1bHBBSDhRc2g1VXdyQWxGT0h2MXR1VHBLVFJraFlPdXRRd0h0NFM4RXdkbHotaEp5aEdwUHZ2UmVSOS15SEVWMm4wdlI0ems?oc=5) （2026-12-31 16:55）
 
 ---
 
