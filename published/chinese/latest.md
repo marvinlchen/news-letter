@@ -1,16 +1,16 @@
-# 每日专业 Topic 新闻：2026-12-31
+# 每日专业 Topic 新闻：2027-01-01
 
 > 生成模式：`codebuddy`。新闻链接可能受订阅或付费墙限制。
 
 ## 宏观经济 Top 3
 
-### 1. 中国全年GDP预计约148万亿元
+### 1. 硬件产品成为出口增长引擎
 
-- **原标题：** China's GDP projected to reach around 148 trillion yuan: Xi - China Daily
+- **原标题：** Hardware engine drives export growth - China Daily
 - **来源：** China Daily
-- **发布时间：** 2026-12-31T11:13:45+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE5IR1l5WDlJUG5UWmZsRU13a3Bia2IzaHplWTRRaGYwTzN4TFo4NTFyM2tuaXB2UXRnSzBNY1lPdEFfUmszSVJ4Y3Y1MXZ0TndSOU1rV3NBNlk1bnBaM01XcmtVQy1KdWxHdFE0MEYtMVAxN2loTWR6MXJ3YzdtUQ?oc=5)
-- **摘要：** 据中国日报12月31日报道，中国国内生产总值预计将达到约148万亿元。该表述涉及全年经济总量规模，但报道未提供同比增速、核算口径、预测来源及分产业数据，具体增长幅度和相关细节仍不明确，需以后续披露的官方统计为准。
+- **发布时间：** 2026-12-31T23:27:49+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ra2s4ekdnUkZ4RTdsa0tNTVJEaWRRS3I5eVBMbFNUZ1prWk5LblpDaHM3SUkybGh4YWpRX29ic3NCQ01kckFkUmtkcndlNG1QMUtldFdWTlR0UTFlX1owdGwxTmdHeDIyRDhQbWtUZ0JVdzJyNVRyQklZYjctZw?oc=5)
+- **摘要：** 中国日报在2026年12月31日刊发报道，题为《硬件产品成为出口增长引擎》，称硬件产品拉动出口增长。候选材料仅包含标题与来源信息，未披露具体统计月份、出口增速、涉及品类、拉动幅度及对比数据，相关口径和后续趋势目前尚不明确。
 
 ## 航运 Top 3
 
@@ -48,13 +48,13 @@
 
 ### 中国 Top 3
 
-#### 1. 武汉技术支撑中亚首条无人驾驶轻轨
+#### 1. 硬件产品拉动中国出口增长
 
-- **原标题：** Wuhan tech powers Central Asia's first driverless light rail - China Daily
+- **原标题：** Hardware engine drives export growth - China Daily
 - **来源：** China Daily
-- **发布时间：** 2026-12-31T08:45:07+00:00
-- **原文：** [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE5rM19wOVVTSW9UbFpoSmdIM2s0NXN6cGJuakMzRmJadGJPdUtDYWtKZ1pXUXdZQVpMekxxOW96VG5IWHdXOHpEeGVFWm1jMFdtcUVQM1FqVGdJaUF5VTZYNDA4VXhvZUdVMzY3LUI0WGxmT1BDcE1HZkNCUU5oQQ?oc=5)
-- **摘要：** 据中国日报12月31日报道，来自武汉的技术支撑中亚首条无人驾驶轻轨线路，显示武汉相关技术已应用于中亚轨道交通项目。报道未披露项目所在国家、线路长度、投资规模、合同金额及运营时间表，相关商业化收益与后续拓展计划尚不明确。
+- **发布时间：** 2026-12-31T23:27:49+00:00
+- **原文：** [查看原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ra2s4ekdnUkZ4RTdsa0tNTVJEaWRRS3I5eVBMbFNUZ1prWk5LblpDaHM3SUkybGh4YWpRX29ic3NCQ01kckFkUmtkcndlNG1QMUtldFdWTlR0UTFlX1owdGwxTmdHeDIyRDhQbWtUZ0JVdzJyNVRyQklZYjctZw?oc=5)
+- **摘要：** 中国日报2026年12月31日报道称，硬件产品成为出口增长引擎，这一消息涉及中国对外贸易的增长动力。由于候选材料只有标题，具体出口规模、同比增幅、主要硬件品类、统计区间及政策或需求背景均未提供，其对经济增长和产业链的实际影响目前无法进一步确认。
 
 ### 美国 Top 3
 
